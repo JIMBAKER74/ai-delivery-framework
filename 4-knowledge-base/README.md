@@ -6,6 +6,8 @@ One place that says what is true now and where everything is, so a session start
 
 The knowledge base (`kb/`) holds the current truth. It doesn't hold questions, drafts, plans or history.
 
+It is also how a session finds its way in. An agent tool assumes it's standing in one codebase and guesses the rest. The kb replaces the guess: it names the project's structure, its documents, its codebases and the other repositories it touches, and maps each. The project's README points to it, and the owner's first message points to it. Nothing depends on which instruction file a tool happens to load.
+
 ## The parts
 
 | File | Its one job | Changes |
@@ -28,7 +30,7 @@ Don't map anything until you've done the first three steps. A map drawn before t
 5. **Write the hub** from the [template](../templates/KB_INDEX.md): the domain table, the start-here table, the rules below.
 6. **Write a map for each dense domain** from the [template](../templates/MAP.md). One row per thing someone would look for: its ID, what it is, its path, its state, and who else uses it. Write paths in backticks so the check can read them.
 7. **Write the focus page** from the [template](../templates/FOCUS.md). Use the owner's words for the goals, quoted with the date.
-8. **Point the agent at it.** The first lines of `AGENTS.md` say: read `kb/KB_INDEX.md`, then `kb/FOCUS.md`.
+8. **Point every reader at it.** The project's `README.md` says the kb is the place to start ([template](../templates/PROJECT_README.md)); the first lines of `AGENTS.md` say read `kb/KB_INDEX.md`, then `kb/FOCUS.md`; and the prompts name both. A codebase or a folder that lives outside this repository gets a row in the hub's domain table, with where it is.
 
 ## The rules
 

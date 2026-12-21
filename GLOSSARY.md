@@ -20,7 +20,7 @@
 | **One home** | A file or fact lives in one place, with the team that changes it. Others link to it | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Focus page** | The one page that says what matters now and what waits on the owner | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Question** | Something only the owner can decide, written with a recommendation and a default | [5-decisions](5-decisions/README.md) |
-| **Default** | What happens if the owner doesn't answer. It lets a question close itself | [5-decisions](5-decisions/README.md) |
+| **Default** | What the agent does meanwhile if the owner doesn't answer. The question stays open | [5-decisions](5-decisions/README.md) |
 | **Concern** | A risk, with what would happen, what would be done, and by when | [5-decisions](5-decisions/README.md) |
 | **Decision** | An answer that outlasts the round, recorded with the owner's words | [5-decisions](5-decisions/README.md) |
 | **Rule** | A numbered statement of how the product must behave, quoting the owner | [5-decisions](5-decisions/README.md) |
@@ -32,4 +32,9 @@
 | **Points** | Units of effort on the project's own relative scale. Never hours or days | [6-effort](6-effort/README.md) |
 | **Ledger** | The table of estimates and actuals, by product and feature | [6-effort](6-effort/README.md) |
 | **Unplanned share** | The part of delivered points that was in no estimate | [6-effort](6-effort/README.md) |
-| **File check, agent task, set-up test** | The three kinds of check on whether the framework is being kept | [8-checks](8-checks/README.md) |
+| **File check** | A script that reads the project's files and says whether they're being kept | [8-checks](8-checks/README.md) |
+| **Eval** | A situation put to the agent that can be replayed, a grader for what it writes, and a pass rate that's run again when something changes | [9-evals](9-evals/README.md) |
+| **Case, grader, run** | The three parts of an eval: the situation and its files; the script or rubric that marks the answer; one attempt, recorded | [9-evals](9-evals/README.md) |
+| **Framework** | A set of instructions for creating and running a project: its decisions, communications, file structure and what each piece is for. This repo | [README](README.md) |
+| **Template** | A file to copy, holding its shape and nothing else. The framework includes some; it isn't one | [templates](templates/README.md) |
+| **Project record** | One project's account of how it was run and what happened, such as a published spec. Not instructions | [README](README.md#status-and-known-gaps) |

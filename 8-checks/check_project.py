@@ -108,6 +108,24 @@ def check_start_files(root, agents, questions, ledger, kb, hub=None, focus=None,
         report("PASS", "start-files", "all nine are here")
 
 
+# ---------------------------------------------------------------- the README sends a reader to the kb
+def check_readme(root, kb, index):
+    readme = first_existing(root, ["README.md", "readme.md", "README"])
+    if not readme:
+        report("FAIL", "readme-points-to-kb", "no README.md at the top: a person or an agent opening the folder has nowhere to start")
+        return
+    text = read(readme)
+    names = {"KB_INDEX.md"}
+    if index:
+        names.add(os.path.basename(index))
+    if kb:
+        names.add(os.path.relpath(kb, root).replace(os.sep, "/") + "/")
+    if any(n in text for n in names):
+        report("PASS", "readme-points-to-kb", "the README sends a reader to the knowledge base")
+    else:
+        report("FAIL", "readme-points-to-kb", "the README doesn't name the knowledge base (" + " or ".join(sorted(names)) + "): add the 'Start here' lines")
+
+
 # ---------------------------------------------------------------- agent file
 def check_agent_file(agents):
     if not agents:
@@ -115,8 +133,6 @@ def check_agent_file(agents):
     text = read(agents)
     lines = text.splitlines()
     problems = []
-    if len(lines) > 120:
-        problems.append(f"{len(lines)} lines: it's meant to be a map of about a hundred")
     m = re.search(r"^(Framework|Method):.*$", text, re.M)
     if not m:
         problems.append("no 'Framework:' (or 'Method:') line naming the version it was set up from")
@@ -132,7 +148,7 @@ def check_agent_file(agents):
     if problems:
         report("FAIL", "agent-file-is-a-map", "; ".join(problems))
     else:
-        report("PASS", "agent-file-is-a-map", f"{len(lines)} lines, version named, Always list written")
+        report("PASS", "agent-file-is-a-map", f"version named, Always list written; {len(lines)} lines long")
 
 
 # ---------------------------------------------------------------- questions
@@ -189,6 +205,8 @@ def response_state(block):
     rest = " ".join(l.strip() for l in lines[i + 1:] if l.strip())
     if after.startswith("_(open)_"):
         return "open", len(idx)
+    if after.startswith("_(obsolete"):
+        return "answered", len(idx)
     if after or (rest and not rest.startswith("**Round")):
         return "answered", len(idx)
     if rest.startswith("**Round"):
@@ -200,11 +218,10 @@ def check_questions(root, questions, since=None):
     if not questions:
         return
     total = unshaped = older = 0
-    unshaped_ids, marker_problems, old_open, unmarked, unread = [], [], [], [], []
+    unshaped_ids, marker_problems, open_now, unmarked, unread = [], [], [], [], []
     for path in questions:
         rel = os.path.relpath(path, root)
         qs, rounds = parse_questions(path)
-        newest = max(rounds) if rounds else None
         raw = read(path)
         if not qs and long_enough(raw):
             unread.append(rel)
@@ -234,8 +251,7 @@ def check_questions(root, questions, since=None):
                 if "Question:" not in body or "Default" not in body:
                     unshaped += 1
                     unshaped_ids.append(f"{rel} {q['id']}")
-                if newest is not None and q["round"] is not None and newest - q["round"] >= 2:
-                    old_open.append(f"{q['id']} (Round {q['round']})")
+                open_now.append((q["id"], q["round"]))
     if unread:
         report("FAIL", "questions-shaped",
                "could not read any question in " + ", ".join(unread) + f': it looks for headings like "### {PREFIX}12." or '
@@ -259,13 +275,15 @@ def check_questions(root, questions, since=None):
     if unmarked:
         report("NOTE", "open-is-marked-open",
                f"{len(unmarked)} unanswered question(s) have a bare marker, not '_(open)_': " + ", ".join(unmarked[:8]))
-    share = len(old_open) / total
-    detail = f"{len(old_open)} of {total} questions are open and two or more rounds old ({share:.0%})"
-    if share >= 0.10:
-        report("FAIL", "questions-closing", detail + ": close each by its default, or ask again what still matters. "
-               + ", ".join(old_open[:12]))
+    # How many are open, and how far back they go. Never a failure: whether an old question is
+    # obsolete takes a read of it with the owner, and how long is too long is the project's call.
+    if open_now:
+        rounds_back = sorted({r for _, r in open_now if r is not None})
+        span = f"; they go back to Round {rounds_back[0]}" if rounds_back else ""
+        report("NOTE", "open-questions", f"{len(open_now)} of {total} questions are open{span}. "
+               "Read them through with the owner when that's too many for this project")
     else:
-        report("PASS", "questions-closing", detail)
+        report("NOTE", "open-questions", f"none of {total} questions is open")
 
 
 # ---------------------------------------------------------------- ledger
@@ -445,6 +463,7 @@ def main():
         sys.exit(f"Not found: {named}")
 
     check_start_files(root, agents, questions, ledger, kb, hub, focus, index)
+    check_readme(root, kb, index)
     check_agent_file(agents)
     check_questions(root, questions, a.since_round)
     # A spoke's rows may be kept in the hub's ledger: read that one when this repository has none.

@@ -66,7 +66,7 @@ A sub-agent is a helper a session starts for one task. It sees only its brief.
 - Every open note names who it waits on.
 - No team's last round changed files in another team's folder.
 - A fact used by two teams exists in one place.
-- For a team whose notes haven't been read in two rounds, the hub says so in its report.
+- The hub's report names any team whose notes have gone unread.
 - A team that took over a folder has a first-round page that says, part by part, where each was seen.
 - Every suspended rule has a decision row and an end.
 - Every script that reaches into another team's folder or product is named in a contract or a map row.

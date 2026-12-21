@@ -28,10 +28,9 @@ Get a project to the point where an agent can work in it across many sessions wi
        LESSONS.md         mistakes worth remembering
        ASSUMPTIONS.md     what the agent assumed when it filled a gap
        maps/              where things are, once there's enough to map
-     team_feedback/       what a team writes that isn't for publishing; listed in .gitignore
    ```
 
-   Add the line `team_feedback/` to `.gitignore` before the first file goes in it ([README](../README.md#team-feedback)).
+   Then give the project's `README.md` its "Start here" lines ([template](../templates/PROJECT_README.md)): what the project is, that the knowledge base is in `kb/`, and which file to read first. A person or an agent who opens the folder knowing nothing reads the README, and the README sends them to the kb.
 
    `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
 
@@ -50,7 +49,7 @@ Get a project to the point where an agent can work in it across many sessions wi
 
 5. **Ask for estimates before the first build or draft.** The agent splits the work by product and by feature, gives each piece points, and marks it required or under consideration ([6-effort](../6-effort/README.md)).
 
-6. **Confirm the agent loads its instructions.** Open a fresh session and, without pointing at any file, ask what this project must always have. If it can't say, the file isn't being read. Some agent tools read a file of their own name first, and skip `AGENTS.md` when one of theirs exists in the folder or in any folder above it. The usual fix is the tool's own file, holding one line that imports `AGENTS.md`.
+6. **Confirm a new session finds its way in from the files, not from the tool.** Agent tools load instruction files by their own rules, which assume one repository is one codebase and which differ and change; a project inside another folder can get a parent's rules, or none. Don't build on that. Open a fresh session, give it only the first prompt, and ask what this project must always have and where its documents and code are. It should answer from `AGENTS.md` and the kb. If it can't, fix the README's "Start here" lines and the kb index, not the tool's settings.
 
 7. **Before the first push anywhere,** check whether the repository is public or private, and run the public check if it's public ([8-checks](../8-checks/README.md)).
 
@@ -98,6 +97,6 @@ And by eye:
 | You answer most questions in a word or a sentence | Questions arrive as menus, or bundle three decisions | Ask for them again: one matter, a pick, a default |
 | A new session carries on without a recap from you | You're re-explaining the project each session | Ask what it read first; fix the kb index and focus page |
 | The same misunderstanding doesn't come back | You're restating a rule you already gave | A lesson, and a rule with a check if it can have one |
-| Open questions close, by answer or by default | Open questions pile up | A pass that closes each by its default, or asks again what still matters |
+| Open questions get answered, or are marked obsolete when you review them | Open questions pile up unread | Read them through together: answer, ask again in today's terms, or mark obsolete with the reason. How long is too long is your call, not a fixed number of rounds |
 | "Done" says where it was seen | "It works" fails when you try it yourself, with every test passing | Ask where it was seen, as whom, and what that depended on |
-| A fresh session can say what the project must always have | It can't, or it recites a different project's rules | The instruction file isn't loaded, or one above it is: see step 6 |
+| A fresh session can say what the project must always have | It can't, or it recites a different project's rules | It's reading a tool-loaded file from somewhere else. Name this project's files in the first prompt: see step 6 |

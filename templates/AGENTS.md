@@ -2,7 +2,7 @@
 
 Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name].
 
-*A map, not a manual. Keep it under about a hundred lines. If your agent tool loads a different file name, use that name.*
+*A map, not a manual: short enough to read at the start of every session. The project's README and the first prompt point here; don't rely on a tool loading it by itself.*
 
 ## Before you do anything
 

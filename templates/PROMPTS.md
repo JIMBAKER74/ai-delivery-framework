@@ -5,7 +5,7 @@
 ## The first session
 
 ```text
-This project uses the AI Delivery Framework. Read AGENTS.md, then kb/KB_INDEX.md.
+This project uses the AI Delivery Framework. Its files are in [folder]. Read README.md, then AGENTS.md, then kb/KB_INDEX.md. Don't rely on what your tool loaded by itself.
 
 Today is discovery. Don't build or draft anything yet.
 1. Read everything in this folder and [any other folders or links]. Write what you found in docs/DISCOVERY.md.
@@ -34,5 +34,5 @@ Before building: split the work by product and by feature in docs/EFFORT.md. Giv
 ## When a session should take up a team's work
 
 ```text
-You are the [team name] team on this project. Your folder is [folder]. Read kb/WAYS_OF_WORKING.md first, then your team's kb and questions file, then the notes addressed to your team.
+You are the [team name] team on this project. The project is in [folder], and your folder is [folder]. Read kb/WAYS_OF_WORKING.md first, then your team's kb and questions file, then the notes addressed to your team.
 ```

@@ -2,7 +2,9 @@
 
 **How to set up and run a project where AI agents do most of the work and a person owns the decisions: the files, the working rhythm, the teams, the knowledge base, the estimates and the checks.**
 
-*Draft 0.1, December 2026. In review by the teams that use it. Not yet a released version: see [status](#status-and-known-gaps).*
+*Draft 0.1, December 2026. Still being formalized, and in review by the teams that use it: see [status](#status-and-known-gaps).*
+
+**It's a framework, not a template.** It's a set of instructions: how to create a project, the decisions it needs, how the people and agents on it communicate, the file structure, and what each piece is for. It includes templates to copy. Copying them isn't the same as using it.
 
 It covers software products first, and document and research projects too. It scales from one person with one agent in one repository to several teams across several repositories.
 
@@ -24,7 +26,7 @@ For one person and one agent. About an hour, most of it answering the agent's fi
    mkdir -p docs kb/maps && cp ../ai-delivery-framework/templates/AGENTS.md . && cp ../ai-delivery-framework/templates/{PRODUCT,QUESTIONS,EFFORT}.md docs/ && cp ../ai-delivery-framework/templates/{KB_INDEX,FOCUS,DECISIONS,LESSONS,ASSUMPTIONS}.md kb/
    ```
 
-2. Fill in the bracketed parts of `AGENTS.md`: the project's name, you as the owner, and the two short lists, **Always** and **Never**. If your agent tool loads a different file name, rename it.
+2. Fill in the bracketed parts of `AGENTS.md`: the project's name, you as the owner, and the two short lists, **Always** and **Never**. Add the "Start here" lines to your project's `README.md` ([template](templates/PROJECT_README.md)), so a person or an agent opening the folder is sent to the knowledge base.
 3. Start a session with the first prompt in [`templates/PROMPTS.md`](templates/PROMPTS.md). The agent reads what exists, writes the product in a page, and asks you questions before it builds anything.
 4. Answer in `docs/QUESTIONS.md`. Start the next session with the round prompt from the same page.
 5. Before the first build or draft, ask for estimates in `docs/EFFORT.md`.
@@ -40,6 +42,16 @@ The full walk-through, and what to add as the project grows, is in [`0-start/`](
 - **You see scope growing while you can still choose.** New work is estimated before it starts and flagged the round it appears.
 - **It won't fix what the model believes.** An agent brings beliefs from its training about platforms, stores, laws and audiences, and states them as facts. The framework makes them visible and gives you the place to overrule them. It takes someone who knows the field to do it.
 
+## Where a session starts
+
+Agent tools load instruction files by rules of their own. Those rules assume a repository is one codebase, they differ from tool to tool, and they change. A folder inside another project, a document project, or a project spread over several repositories gets the wrong file, or none. So this framework doesn't build on them:
+
+- **The project's `README.md` says where the knowledge base is.**
+- **The knowledge base names and maps everything:** the structure, the documents, the codebases, the other repositories, and who owns each ([4-knowledge-base](4-knowledge-base/README.md)).
+- **The owner's first message to a session names its team and points it there** ([prompts](templates/PROMPTS.md)).
+
+If your tool also loads `AGENTS.md` by itself, that's a convenience. Nothing here depends on it.
+
 ## How it's laid out
 
 Each folder answers one question. Read `0-start` first; read the rest when you need them.
@@ -54,11 +66,12 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | [`5-decisions/`](5-decisions/README.md) | How are questions, decisions, rules, assumptions and lessons kept? |
 | [`6-effort/`](6-effort/README.md) | How is work estimated and measured? |
 | [`7-quality/`](7-quality/README.md) | What counts as done, and what is never traded away? |
-| [`8-checks/`](8-checks/README.md) | How do I know the framework is being kept? |
+| [`8-checks/`](8-checks/README.md) | Are the project's files being kept? |
+| [`9-evals/`](9-evals/README.md) | Does the agent do the right thing when it's put to the test? |
 | [`adapt/`](adapt/README.md) | How does it change for documents, and for one team or many? |
 | [`templates/`](templates/README.md) | The files to copy, with nothing in them but their shape |
 
-Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [EVIDENCE.md](EVIDENCE.md) (where it comes from), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 **Every page has the same four parts,** so a person or an agent always knows where to look:
 
@@ -75,30 +88,21 @@ Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered
 python3 ../ai-delivery-framework/8-checks/check_project.py .
 ```
 
-Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, questions are shaped and closing, the ledger is kept, the agent's instructions are still a map, and every path the knowledge base names is on disk. What it can't check, and the tasks to put to an agent instead, are in [`8-checks/`](8-checks/README.md).
-
-## Team feedback
-
-*New in this draft: added for the review of Draft 0.1, and not yet used through a release.*
-
-Every project that uses this framework, this repo included, keeps a folder called `team_feedback/` at its top and lists it in `.gitignore`. It's where a team writes what isn't for publishing: a review in its own words, a conversation with the owner worth keeping, the private detail behind a change it proposes. The folder sits beside the work, and git never carries it, so it can't go out with a push.
-
-- **Set it up.** Add the line `team_feedback/` to `.gitignore` before the first file is written. Then confirm it: `git check-ignore -q team_feedback/x && echo ignored`.
-- **What goes in.** One file per team, named for the team. It may name projects, people and products, because it stays private.
-- **What doesn't.** Anything the work runs on. A decision, a rule, a question for the owner, a lesson and a note to another team each have their own file ([5-decisions](5-decisions/README.md), [3-teams](3-teams/README.md)). If another session has to read it to do its work, it doesn't belong in a folder git doesn't carry.
-- **How feedback reaches the pages.** As a contribution in the form in [CONTRIBUTING.md](CONTRIBUTING.md), with the private names taken out. The file in `team_feedback/` stays where it is.
-- **What ignoring costs.** The folder isn't in a clone, a worktree or a cloud session, and no push backs it up. Keep a copy some other way, or make the folder a private repository of its own.
-- **Check it.** `git ls-files team_feedback` prints nothing.
+Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, the README sends a reader to the knowledge base, questions are shaped, the ledger is kept, the agent's instructions are still a map, and every path the knowledge base names is on disk. What a file check can't see is tested by putting situations to the agent: [`9-evals/`](9-evals/README.md).
 
 ## Status and known gaps
 
-**Draft 0.1.** The practices come from shipped work ([evidence](EVIDENCE.md)); this arrangement of them is new and is being reviewed by the teams using it. Expect the first few commits to move things.
+**Draft 0.1. The framework is still being formalized.** It's in use on projects now, and the teams using it are reviewing this first written version. Expect the first few commits to move things.
 
 - **One voice for decisions.** It assumes the owner answers every question. Several decision-makers aren't covered.
-- **The lifecycle's gates are new.** The phases are how the projects ran; writing down what must be true to leave each one came afterwards.
-- **The knowledge-base maps are in their first trial** on a document project. The software projects kept theirs by other means.
-- **The check script covers the files, not the behaviour.** The agent tasks are run by hand.
+- **The check script covers the files, not the behaviour.** The evals that test behaviour are described, and two cases ship with graders; running them is by hand.
 - **Not covered:** regulated work that needs formal sign-off, and teams of people who each direct their own agents on one codebase.
+
+A public record of one project run this way, with its results: [tws-ai-spec](https://github.com/JIMBAKER74/tws-ai-spec).
+
+## Feedback
+
+One team keeps these pages and makes every change to them. The teams that use the framework send it feedback as notes, the same way teams talk on any project run this way ([3-teams](3-teams/README.md)). Their notes sit in `team_feedback/`, a folder of this repo that git ignores, because they name private projects. How to write one is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contributing
 
@@ -106,4 +110,4 @@ A change starts from something that happened on a project. See [CONTRIBUTING.md]
 
 ## License
 
-Text is under CC BY 4.0 ([LICENSE](LICENSE)). Everything in `templates/`, `8-checks/` and `tools/` is under the MIT License ([LICENSE-TEMPLATES](LICENSE-TEMPLATES)), so you can copy it into your own projects.
+Text is under CC BY 4.0 ([LICENSE](LICENSE)). Everything in `templates/`, `8-checks/`, `9-evals/` and `tools/` is under the MIT License ([LICENSE-TEMPLATES](LICENSE-TEMPLATES)), so you can copy it into your own projects.

@@ -29,6 +29,6 @@ The shape of a round. Copy this block for each new round, above the last one, an
 **Response:** _(open)_
 
 After an answer, add under it:  **Round [N].** [what was done with it: the decision, rule or change it became]
-A question closed by its default reads:  **Response:** _(closed by its default, [date])_
+A question found obsolete in a review reads:  **Response:** _(obsolete, [date]: [the reason])_
 An answer given in conversation is written in and marked:  *(from chat)*
 -->

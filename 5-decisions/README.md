@@ -23,7 +23,7 @@ Five records, each with one job, that together are the project's memory of what 
 1. **The situation:** what the owner needs to know to answer, said as what a person will see and not what the code does.
 2. **One `Question:` line.** One matter. A question that bundles two decisions gets half an answer.
 3. **Options, with the agent's pick marked.**
-4. **A default:** what happens if the owner says nothing. With a default, "yes" is a complete answer, and a question nobody gets to closes itself.
+4. **A default:** what the agent does meanwhile if the owner says nothing. With a default, "yes" is a complete answer and the work doesn't stop. The question stays open until the owner answers it.
 5. **`**Response:** _(open)_`:** one marker, always spelled the same.
 
 More rules:
@@ -34,6 +34,7 @@ More rules:
 - **An answer is kept word for word** and never edited. An answer given in conversation is written into the file that round, marked *(from chat)*.
 - **A concern is different from a question.** It says what would happen, what would be done about it, and by when. A concern that can't be acted on yet becomes a checklist row with what it depends on; it doesn't sit in the questions file reading as urgent.
 - **Newest round on top.** Answered items move down, so the top of the file is what's open.
+- **Old open questions are reviewed, not expired.** Now and then, read the open ones through with the owner. Each is answered, asked again in today's terms, or marked obsolete with the reason. Whether a question is obsolete takes a read of it: its age doesn't decide, and how long is too long differs by project.
 
 ## Decisions
 
@@ -75,11 +76,11 @@ When the owner decides something, every paper that says otherwise is changed in 
 
 ## Check it
 
-The check script covers the first three. The rest are read.
+The check script covers the first two, and counts the open questions so you can see when a review is due. The rest are read.
 
 - Every open question has a `Question:` line and a default.
 - One answer marker, one spelling.
-- Fewer than one open question in ten is more than two rounds old.
+- The open questions were last read through with the owner recently enough for this project, and every one marked obsolete says why.
 - Every rule starts with the owner's words.
 - The newest lesson names its next case.
 - After a decision, search the changed pages for the old claim: every hit is struck or gone.
