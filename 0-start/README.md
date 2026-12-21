@@ -47,7 +47,9 @@ Get a project to the point where an agent can work in it across many sessions wi
 
 5. **Ask for estimates before the first build or draft.** The agent splits the work by product and by feature, gives each piece points, and marks it required or under consideration ([6-effort](../6-effort/README.md)).
 
-6. **Before the first push anywhere,** check whether the repository is public or private, and run the public check if it's public ([8-checks](../8-checks/README.md)).
+6. **Confirm the agent loads its instructions.** Open a fresh session and, without pointing at any file, ask what this project must always have. If it can't say, the file isn't being read. Some agent tools read a file of their own name first, and skip `AGENTS.md` when one of theirs exists in the folder or in any folder above it. The usual fix is the tool's own file, holding one line that imports `AGENTS.md`.
+
+7. **Before the first push anywhere,** check whether the repository is public or private, and run the public check if it's public ([8-checks](../8-checks/README.md)).
 
 ### Adopting it on a project that's already running
 
@@ -95,3 +97,4 @@ And by eye:
 | The same misunderstanding doesn't come back | You're restating a rule you already gave | A lesson, and a rule with a check if it can have one |
 | Open questions close, by answer or by default | Open questions pile up | A pass that closes each by its default, or asks again what still matters |
 | "Done" says where it was seen | "It works" fails when you try it yourself | Ask where it was seen, and what that depended on |
+| A fresh session can say what the project must always have | It can't, or it recites a different project's rules | The instruction file isn't loaded, or one above it is: see step 6 |
