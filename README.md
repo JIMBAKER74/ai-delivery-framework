@@ -77,6 +77,19 @@ python3 ../ai-delivery-framework/8-checks/check_project.py .
 
 Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, questions are shaped and closing, the ledger is kept, the agent's instructions are still a map, and every path the knowledge base names is on disk. What it can't check, and the tasks to put to an agent instead, are in [`8-checks/`](8-checks/README.md).
 
+## Team feedback
+
+*New in this draft: added for the review of Draft 0.1, and not yet used through a release.*
+
+Every project that uses this framework, this repo included, keeps a folder called `team_feedback/` at its top and lists it in `.gitignore`. It's where a team writes what isn't for publishing: a review in its own words, a conversation with the owner worth keeping, the private detail behind a change it proposes. The folder sits beside the work, and git never carries it, so it can't go out with a push.
+
+- **Set it up.** Add the line `team_feedback/` to `.gitignore` before the first file is written. Then confirm it: `git check-ignore -q team_feedback/x && echo ignored`.
+- **What goes in.** One file per team, named for the team. It may name projects, people and products, because it stays private.
+- **What doesn't.** Anything the work runs on. A decision, a rule, a question for the owner, a lesson and a note to another team each have their own file ([5-decisions](5-decisions/README.md), [3-teams](3-teams/README.md)). If another session has to read it to do its work, it doesn't belong in a folder git doesn't carry.
+- **How feedback reaches the pages.** As a contribution in the form in [CONTRIBUTING.md](CONTRIBUTING.md), with the private names taken out. The file in `team_feedback/` stays where it is.
+- **What ignoring costs.** The folder isn't in a clone, a worktree or a cloud session, and no push backs it up. Keep a copy some other way, or make the folder a private repository of its own.
+- **Check it.** `git ls-files team_feedback` prints nothing.
+
 ## Status and known gaps
 
 **Draft 0.1.** The practices come from shipped work ([evidence](EVIDENCE.md)); this arrangement of them is new and is being reviewed by the teams using it. Expect the first few commits to move things.
