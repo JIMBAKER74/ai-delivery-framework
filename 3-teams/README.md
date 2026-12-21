@@ -30,11 +30,15 @@ Each split has a cost: more notes, more places for a decision to be missed. Don'
 3. **Give each team its own questions file,** with its own number series, and its own kb folder with the same parts as every other team's.
 4. **The owner's first message to a session names its team.** A session that isn't sure asks before it works.
 5. **Where two teams build against each other, write the contract** ([template](../templates/CONTRACT.md)): what each side provides, in enough detail to build against. Once a need is written there, assume the other side will do it.
+6. **When a team takes over a folder someone else has been changing, its first round builds nothing new.** It runs the thing, and writes where each part stands as seen, what it couldn't confirm, and what the papers say that the thing doesn't do. A session forked or continued from another team's conversation says in its first report which team it is now. What it remembers of the other team's work is that team's, to be read in the files.
 
 ## The rules between teams
 
 - **Another team's folder is not changed.** A fault found there is told to that team, not fixed.
 - **The contract is the boundary.** A team doesn't read another team's internals to work out what to expect, and doesn't advise on them. It states what it needs and reports only failures it has tested.
+- **Reading to reuse is different from reading to build against.** Before building a part, look for a team that has already built it, here or on a sister project. Read it, copy what fits, and say in the round's record what was taken and from where. The copy is yours from then on. Their folder is not changed, and you still don't advise on it.
+- **A tool one team runs against another team's product is a user of that product.** What it relies on (a page, a sign-in, a file's shape) is a row in the contract, or in the map's "Also used by". The team that owns the product runs the tool, as it is, before it removes anything a row names.
+- **A rule between teams is suspended only by the owner's decision, and the decision says until when:** who works in whose folder, who keeps that team's papers current meanwhile, and what ends it. When it ends, the team that takes the folder back does a takeover round (step 6 above).
 - **Teams don't assign each other work.** A request for work goes to the owner. A team may tell another a fact, ask it a question, or record a need in the contract.
 - **One fact, one home.** The team that has to change a fact when it changes owns it. Others link to it. The owner of a fact tells its users when it changes: what changed, from what to what, and where the record is.
 - **A note says the situation first,** then the one thing asked or told, and whether an answer is needed. It goes in a file the other team reads at the start of a round ([template](../templates/TEAM_NOTES.md)), one file per direction, newest first. A message sent between sessions is a convenience; the file is the record.
@@ -63,3 +67,6 @@ A sub-agent is a helper a session starts for one task. It sees only its brief.
 - No team's last round changed files in another team's folder.
 - A fact used by two teams exists in one place.
 - For a team whose notes haven't been read in two rounds, the hub says so in its report.
+- A team that took over a folder has a first-round page that says, part by part, where each was seen.
+- Every suspended rule has a decision row and an end.
+- Every script that reaches into another team's folder or product is named in a contract or a map row.

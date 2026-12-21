@@ -10,6 +10,8 @@ Make "done" mean the same thing to the owner and the agent, and keep the few thi
 - **A claim carries evidence the agent didn't write.** "Done", "tested" and "ready" point to a device, a built file, a console, an outside body's answer. An agent's report about its own work isn't evidence of it.
 - **A result says what it depended on.** If it only passes under the agent's own setup, the setup is named, because the owner won't have it.
 - **Someone other than the builder sees it** before it's called shipped: the owner, another team, a second reader.
+- **Seen as whom.** A page or a screen is seen once for each kind of person who can reach it: signed out, signed in, each role. The report says which. A link that answers is not a link that works: follow it as that person and look at where you land.
+- **A copy made from the thing is checked itself.** An export, a staged copy or a build is opened after it's made. Passing the source doesn't pass the copy.
 - **Check outcomes, not reports.** Prefer a check on the delivered thing (the last event received from each released build; the figure recomputed from its script) over reading what was said about it.
 - **A number is done** when the rule that made it, the script, and the snapshot it was taken from are written beside it.
 - **Not seen by the agent is not "seen by nobody".** The owner looks at things without saying so. Ask what they saw.
@@ -23,6 +25,7 @@ The owner writes, before any design, the short list of what the product must alw
 - **No agent removes, switches off or weakens an item on its own reading** of a store's rules, a law, or good practice. It asks, with the cost of removing beside the risk of keeping, and keeps the item while the question waits.
 - An outside rule decides the **form** an item takes. It doesn't decide **whether**.
 - Something missing is a gap, said by name the round it's found. A gap is never written down as a rule.
+- **An item that seems not to apply to one product is still listed for it,** with what stands in its place and who said so, or "not decided" and the question's number. "Not applicable" is the agent's reading until the owner says it.
 
 An agent tuned toward caution reads every rule at its strictest and will take out what a project needs and call it compliance. This list is what stops that.
 
@@ -51,9 +54,10 @@ Read every removed line beside what replaced it. The owner's words, rules, and f
 
 ## Set it up
 
-1. Write the always-list first.
-2. Add "where seen" to how the agent reports (the `AGENTS.md` template has it).
-3. Add the release checklist when the first release is in sight.
+1. Write the always-list first, before the agent reads anything else about the product.
+2. **Name the place where the owner sees each product before it's released** (a device, a local address, a staged copy): what it is, how new it is, who keeps it up. One row per product in `docs/PRODUCT.md`. If the owner isn't at that machine, the report carries a picture or a link they can open from where they are.
+3. Add "where seen" to how the agent reports (the `AGENTS.md` template has it).
+4. Add the release checklist when the first release is in sight.
 
 ## Keep it
 
@@ -63,5 +67,7 @@ The agent, every round: reports with where each thing was seen. Every release: t
 
 - Every ticked checklist row says where it was seen.
 - The newest report separates seen, believed and not done.
-- Every always-list item has a line in the newest release report.
+- Every always-list item has a line in the newest release report, for every product. None says "not applicable" without the owner's words.
+- Every product has a place where the owner sees it. Open the newest report away from the machine: can each "seen" be looked at?
+- Pick one page from the last round. Does the report say as whom it was seen?
 - Pick one "done" from the last round and look at the thing itself.

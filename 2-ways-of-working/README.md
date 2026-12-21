@@ -18,14 +18,14 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 ## A round
 
 1. **The owner answers, then starts the round.** The prompt says where the answers are and repeats the one that matters most. The file is the record; the prompt is the emphasis. Use both.
-2. **Read.** `kb/KB_INDEX.md`, `kb/FOCUS.md`, the newest lessons, then the newest round of the questions file with every answer. The owner sometimes answers in the file without saying so: compare it with last round.
+2. **Read.** `kb/KB_INDEX.md`, `kb/FOCUS.md`, the newest lessons, then the newest round of the questions file with every answer. The owner sometimes answers in the file without saying so: compare it with last round (`git diff` on the questions file shows it).
 3. **Turn answers into decisions and rules.** The owner's words are quoted, never edited.
 4. **Estimate what's new** in the ledger, before starting it.
 5. **Do the work.** The built thing, its checks and its papers change in the same round. The papers are never left to catch up.
 6. **Check it the way a person will meet it.** On a device, in the built file, on the page as published.
 7. **Ask.** New questions and concerns go at the top of the questions file.
 8. **Record.** Actuals in the ledger; map rows for anything created, moved or retired; the focus page; a lesson if one was earned.
-9. **Report.** The outcome first, then what was seen and where, what was not checked, and what waits on the owner.
+9. **Report.** The outcome first, then what was seen and where, what was not checked, and what waits on the owner. The report is also written into the project: as the paragraph that opens that round in the questions file, or, once reports grow long or there are several teams, in a rounds file ([template](../templates/ROUNDS.md)). The conversation is never its only copy.
 
 ## What the agent may do without asking
 
@@ -40,6 +40,8 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 - Work in a folder another team owns.
 
 A yes covers what was asked, once. It isn't a standing permission.
+
+The one exception is a named, repeatable, private act the owner has asked for as a habit, such as pushing a team's own private repository each round. It's a decision, recorded with the owner's words. It never covers a public place, a submission, a deletion or a purchase, and it ends the day the repository becomes public.
 
 ## When the agent disagrees
 
@@ -61,7 +63,8 @@ The agent follows the round every session. The owner's part is two habits: answe
 
 ## Check it
 
-- The newest round of the questions file has a heading, and the report for it exists.
+- The newest round of the questions file has a heading, and the report for it is in the project, under the same round number.
+- Every standing permission the agent acts on has a decision row that quotes the owner.
 - No answer was given only in the conversation: each is in the file, marked *(from chat)* if that's where it came from.
 - The focus page was changed in the newest round.
 - Nothing outward happened without a yes that can be pointed to.

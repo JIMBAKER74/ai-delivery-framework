@@ -37,7 +37,7 @@ Don't map anything until you've done the first three steps. A map drawn before t
 - **"Also used by."** Each map row names the domains that depend on it, so the owner of the row knows who to tell.
 - **An ID is never reused.** A retired node keeps its row, marked retired, with where its content went.
 - **The kb says what is true now.** How it came to be true is in the rounds, the lessons and git.
-- **Shared facts go in the kb, not in an agent's memory.** A memory belongs to one session's tool; the kb is read by all of them.
+- **Shared facts go in the kb, not in an agent's memory.** An agent tool's memory may be loaded by other teams' sessions, and by other projects'. Each note says which project and which team it is for, and a session ignores notes addressed to another team. Facts about the product never live only there.
 - **The project's rules live in the project's own folder.** Don't rely on a file in a parent folder being loaded.
 
 ## Keep it

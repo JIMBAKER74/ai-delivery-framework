@@ -17,7 +17,7 @@
 - Another team's folder is not changed. A fault found there is told to that team.
 - One fact, one place. Link to it.
 - A question for the owner goes in the team's own questions file.
-- Nothing is pushed, published or sent outside the project without the owner's yes in that round.
+- Nothing published, submitted or sent outside the project, and nothing pushed to a public place, without the owner's yes in that round. A push to the project's own private remote follows the owner's standing rule, if there is one, quoted in `kb/DECISIONS.md`.
 - Teams don't assign each other work. A request for work goes to the owner.
 - [project-specific rule]
 

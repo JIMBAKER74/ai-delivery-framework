@@ -28,5 +28,8 @@ One of these projects is published in full: **[tws-ai-spec](https://github.com/J
 | The knowledge-base hub, maps and IDs as laid out here; the focus page | First trial, on the document project |
 | The lifecycle's written gates | New in this draft |
 | The check script | New in this draft; tested on made-up projects and one real one |
+| The takeover round, a suspended rule's end, a tool as a user of another team's product, reading to reuse | From one multi-team project's review of this draft; in use there, not yet through a release |
+| Seen as whom; the place where the owner sees each product; the rounds file | From the same review; in use on that project |
+| The `team_feedback/` folder | New in this draft |
 
 A page says so where its practice is newer than the shipped work.

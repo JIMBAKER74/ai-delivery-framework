@@ -8,6 +8,13 @@ Options, each optional; without them the usual places are searched:
     --questions PATH    a questions file; may be repeated (default: docs/QUESTIONS.md, QUESTIONS.md, or any *QUESTIONS*.md)
     --ledger PATH       the effort ledger                 (default: docs/EFFORT.md, kb/EFFORT.md, EFFORT.md)
     --kb PATH           the knowledge base folder         (default: kb)
+    --focus PATH        the focus page                    (default: FOCUS.md in the kb folder)
+    --index PATH        the knowledge base's index        (default: KB_INDEX.md in the kb folder)
+    --hub PATH          the hub's folder, when this repository is one of several: a starting
+                        file kept at the hub counts as found, and the run says which
+    --question-prefix X the letter your question numbers start with (default: Q, as in Q12)
+    --since-round N     check only questions asked in Round N or later: the round the project
+                        took up the framework. Older questions are counted and left alone
 
 Each check prints PASS, FAIL or NOTE with its name. A NOTE is something to read; it never
 fails the run. The exit code is 1 if any check fails. What these checks can't see is in
@@ -21,6 +28,7 @@ import re
 import sys
 
 RESULTS = []
+LEDGER_PLACES = ["docs/EFFORT.md", "kb/EFFORT.md", "EFFORT.md"]
 
 
 def report(level, name, detail=""):
@@ -70,23 +78,32 @@ def col(header, *names):
 
 
 # ---------------------------------------------------------------- start files
-def check_start_files(root, agents, questions, ledger, kb):
-    missing = []
-    if not agents:
-        missing.append("the agent's instruction file (AGENTS.md)")
-    if not first_existing(root, ["docs/PRODUCT.md", "PRODUCT.md", "kb/PRODUCT.md"]):
-        missing.append("PRODUCT.md")
-    if not questions:
-        missing.append("a questions file")
-    if not ledger:
-        missing.append("the effort ledger (EFFORT.md)")
+def check_start_files(root, agents, questions, ledger, kb, hub=None, focus=None, index=None):
+    missing, at_hub = [], []
+
+    def need(label, found, candidates):
+        if found:
+            return
+        if hub and first_existing(hub, candidates):
+            at_hub.append(label)
+        else:
+            missing.append(label)
+
+    need("the agent's instruction file (AGENTS.md)", agents, ["AGENTS.md"])
+    product = ["docs/PRODUCT.md", "PRODUCT.md", "kb/PRODUCT.md"]
+    need("PRODUCT.md", first_existing(root, product), product)
+    need("a questions file", questions, ["docs/QUESTIONS.md", "QUESTIONS.md"])
+    need("the effort ledger (EFFORT.md)", ledger, LEDGER_PLACES)
+    given = {"KB_INDEX.md": index, "FOCUS.md": focus}
     for name in ["KB_INDEX.md", "FOCUS.md", "DECISIONS.md", "LESSONS.md", "ASSUMPTIONS.md"]:
-        found = kb and (first_existing(kb, [name, name.lower()]) or
-                        first_existing(root, [name, "docs/" + name]))
-        if not found:
-            missing.append("kb/" + name)
+        found = given.get(name) or (kb and first_existing(kb, [name, name.lower()])) or \
+            first_existing(root, [name, "docs/" + name])
+        need("kb/" + name, found, ["kb/" + name, "kb/" + name.lower(), name, "docs/" + name])
+    hub_part = ("; kept at the hub: " + ", ".join(at_hub)) if at_hub else ""
     if missing:
-        report("FAIL", "start-files", "missing: " + "; ".join(missing))
+        report("FAIL", "start-files", "missing: " + "; ".join(missing) + hub_part)
+    elif at_hub:
+        report("PASS", "start-files", f"all nine: {9 - len(at_hub)} here" + hub_part)
     else:
         report("PASS", "start-files", "all nine are here")
 
@@ -119,8 +136,20 @@ def check_agent_file(agents):
 
 
 # ---------------------------------------------------------------- questions
-Q_HEAD = re.compile(r"^(?:#{2,4}\s+|\*\*)(Q\d+)[.\s:*]")
-ANY_HEAD = re.compile(r"^(?:#{1,4}\s+\S|\*\*[QC]\d+[.\s:*])")
+PREFIX = "Q"  # the letter question numbers start with; --question-prefix changes it
+
+
+def q_head():
+    return re.compile(r"^(?:#{2,4}\s+|\*\*)(" + re.escape(PREFIX) + r"\d+)[.\s:*]")
+
+
+def any_head():
+    return re.compile(r"^(?:#{1,4}\s+\S|\*\*(?:" + re.escape(PREFIX) + r"|C)\d+[.\s:*])")
+
+
+def long_enough(text):
+    """True when a file holds enough that reading nothing from it is a fault, not an empty start."""
+    return len([l for l in text.splitlines() if l.strip()]) > 20
 ROUND_HEAD = re.compile(r"^#{1,3}\s+Round\s+(\d+)", re.I)
 RESPONSE = re.compile(r"^\*\*Response:\**\s*(.*)$")
 WRONG_MARKERS = re.compile(r"^\*\*(Answer|Reponse|Responce|Reply|Response\*\*:|Resp)\b", re.I)
@@ -130,6 +159,7 @@ def parse_questions(path):
     """Return (questions, round_numbers). Each question: id, round, block lines."""
     text = re.sub(r"<!--.*?-->", "", read(path), flags=re.S)
     questions, rounds, current_round, block = [], [], None, None
+    Q_HEAD, ANY_HEAD = q_head(), any_head()
     for line in text.splitlines():
         r = ROUND_HEAD.match(line)
         if r:
@@ -166,20 +196,31 @@ def response_state(block):
     return "unmarked", len(idx)
 
 
-def check_questions(root, questions):
+def check_questions(root, questions, since=None):
     if not questions:
         return
-    total = unshaped = 0
-    unshaped_ids, marker_problems, old_open, unmarked = [], [], [], []
+    total = unshaped = older = 0
+    unshaped_ids, marker_problems, old_open, unmarked, unread = [], [], [], [], []
     for path in questions:
         rel = os.path.relpath(path, root)
         qs, rounds = parse_questions(path)
         newest = max(rounds) if rounds else None
         raw = read(path)
+        if not qs and long_enough(raw):
+            unread.append(rel)
+        line_round = None
         for n, line in enumerate(raw.splitlines(), 1):
+            r = ROUND_HEAD.match(line)
+            if r:
+                line_round = int(r.group(1))
+            if since is not None and (line_round is None or line_round < since):
+                continue
             if WRONG_MARKERS.match(line):
                 marker_problems.append(f"{rel}:{n} '{line.strip()[:30]}'")
         for q in qs:
+            if since is not None and (q["round"] is None or q["round"] < since):
+                older += 1
+                continue
             total += 1
             state, count = response_state(q)
             body = "\n".join(q["lines"])
@@ -195,8 +236,16 @@ def check_questions(root, questions):
                     unshaped_ids.append(f"{rel} {q['id']}")
                 if newest is not None and q["round"] is not None and newest - q["round"] >= 2:
                     old_open.append(f"{q['id']} (Round {q['round']})")
+    if unread:
+        report("FAIL", "questions-shaped",
+               "could not read any question in " + ", ".join(unread) + f': it looks for headings like "### {PREFIX}12." or '
+               f'"**{PREFIX}12. ". If yours start with another letter, name it with --question-prefix')
+        if total == 0:
+            return
+    if older:
+        report("NOTE", "questions-before-adoption", f"{older} question(s) from before Round {since} were counted and not checked")
     if total == 0:
-        report("NOTE", "questions-shaped", "no questions yet")
+        report("NOTE", "questions-shaped", "no questions yet" if not older else f"no questions yet from Round {since} on")
         return
     if unshaped_ids:
         report("FAIL", "questions-shaped",
@@ -272,7 +321,7 @@ def resolves(root, base, tok):
     return False
 
 
-def check_kb(root, kb, questions):
+def check_kb(root, kb, questions, focus=None):
     if not kb or not os.path.isdir(kb):
         return
     maps = sorted(glob.glob(os.path.join(kb, "maps", "*.md")))
@@ -313,7 +362,7 @@ def check_kb(root, kb, questions):
             report("FAIL", "kb-nothing-unmapped", "UNMAPPED: " + "; ".join(unmapped[:15]))
         else:
             report("PASS", "kb-nothing-unmapped", "every top-level file and folder of a mapped folder has a row")
-    focus = first_existing(kb, ["FOCUS.md", "focus.md"])
+    focus = focus or first_existing(kb, ["FOCUS.md", "focus.md"])
     if focus and questions:
         newest_q = max(questions, key=os.path.getmtime)
         if os.path.getmtime(newest_q) - os.path.getmtime(focus) > 6 * 3600:
@@ -324,10 +373,13 @@ def check_kb(root, kb, questions):
     lessons = first_existing(kb, ["LESSONS.md", "lessons.md"]) or first_existing(root, ["LESSONS.md"])
     if lessons:
         text = re.sub(r"<!--.*?-->", "", read(lessons), flags=re.S)
-        blocks = re.split(r"^###\s+L-?\d+", text, flags=re.M)[1:]
+        blocks = re.split(r"^(?:###\s+|\*\*)L-?\d+", text, flags=re.M)[1:]
         bad = sum(1 for b in blocks[:10] if not re.search(r"how it was found|found by|what happened", b, re.I)
                   or not re.search(r"from now on|rule|what we do", b, re.I))
-        if not blocks:
+        if not blocks and long_enough(text):
+            report("FAIL", "lessons-shaped", f"could not read any lesson in {os.path.relpath(lessons, root)}: "
+                   'it looks for headings like "### L-3" or "**L-3. "')
+        elif not blocks:
             report("NOTE", "lessons-shaped", "no lessons yet")
         elif bad:
             report("FAIL", "lessons-shaped", f"{bad} of the newest {min(10, len(blocks))} lessons lack how it was found, or the rule from now on")
@@ -358,7 +410,14 @@ def main():
     ap.add_argument("--questions", action="append")
     ap.add_argument("--ledger")
     ap.add_argument("--kb")
+    ap.add_argument("--focus")
+    ap.add_argument("--index")
+    ap.add_argument("--hub")
+    ap.add_argument("--question-prefix", default="Q")
+    ap.add_argument("--since-round", type=int)
     a = ap.parse_args()
+    global PREFIX
+    PREFIX = a.question_prefix
     root = os.path.abspath(a.project)
     if not os.path.isdir(root):
         sys.exit(f"Not a folder: {root}")
@@ -372,21 +431,25 @@ def main():
         return os.path.abspath(p)
     agents = full(a.agents) if a.agents else first_existing(root, ["AGENTS.md"])
     kb = full(a.kb) if a.kb else first_existing(root, ["kb"])
-    ledger = full(a.ledger) if a.ledger else first_existing(root, ["docs/EFFORT.md", "kb/EFFORT.md", "EFFORT.md"])
+    ledger = full(a.ledger) if a.ledger else first_existing(root, LEDGER_PLACES)
+    focus = full(a.focus) if a.focus else None
+    index = full(a.index) if a.index else None
+    hub = full(a.hub) if a.hub else None
     if a.questions:
         questions = [full(q) for q in a.questions]
     else:
         one = first_existing(root, ["docs/QUESTIONS.md", "QUESTIONS.md"])
         questions = [one] if one else sorted(
             p for p in glob.glob(os.path.join(root, "*QUESTIONS*.md")) + glob.glob(os.path.join(root, "docs", "*QUESTIONS*.md")))
-    for named in [q for q in questions if not os.path.exists(q)] + [x for x in (agents, ledger, kb) if x and not os.path.exists(x)]:
+    for named in [q for q in questions if not os.path.exists(q)] + [x for x in (agents, ledger, kb, focus, index, hub) if x and not os.path.exists(x)]:
         sys.exit(f"Not found: {named}")
 
-    check_start_files(root, agents, questions, ledger, kb)
+    check_start_files(root, agents, questions, ledger, kb, hub, focus, index)
     check_agent_file(agents)
-    check_questions(root, questions)
-    check_ledger(root, ledger, questions)
-    check_kb(root, kb, questions)
+    check_questions(root, questions, a.since_round)
+    # A spoke's rows may be kept in the hub's ledger: read that one when this repository has none.
+    check_ledger(root, ledger or (hub and first_existing(hub, LEDGER_PLACES)), questions)
+    check_kb(root, kb, questions, focus)
 
     width = max(len(n) for _, n, _ in RESULTS)
     for level, name, detail in RESULTS:

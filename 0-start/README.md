@@ -28,11 +28,14 @@ Get a project to the point where an agent can work in it across many sessions wi
        LESSONS.md         mistakes worth remembering
        ASSUMPTIONS.md     what the agent assumed when it filled a gap
        maps/              where things are, once there's enough to map
+     team_feedback/       what a team writes that isn't for publishing; listed in .gitignore
    ```
+
+   Add the line `team_feedback/` to `.gitignore` before the first file goes in it ([README](../README.md#team-feedback)).
 
    `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
 
-2. **Write the two lists in `AGENTS.md` yourself.** They're the only part the agent must not draft.
+2. **Write the two lists in `AGENTS.md` yourself, before the agent reads anything else.** They're the only part the agent must not draft, and requirements written before them can already have ruled an item out.
    - **Always:** what the product must always have. For an app that has to earn: usage analytics, crash reports that reach you, and income. For a document project: nothing published without your yes, and your facts taken from a verified record.
    - **Never:** secrets in tracked files, anything sent or published without your yes, changes to what another team owns.
 
@@ -56,11 +59,11 @@ Get a project to the point where an agent can work in it across many sessions wi
 The same files, filled from what exists instead of from nothing. Allow a full round.
 
 1. **The agent gathers the owner's standing rules** from wherever they are now (old instructions, answers, notes) into the Always and Never lists, each with where the owner said it. **The owner confirms or replaces them.** The agent gathers; it doesn't invent.
-2. **Keep the questions file you have.** Don't renumber it. From the next round on, new questions take the shape in the template.
+2. **Keep the questions file you have.** Don't renumber it. From the next round on, new questions take the shape in the template. Tell the check which round that is and what letter your numbers start with (`--since-round`, `--question-prefix`), so it reads the new ones and leaves the old ones alone.
 3. **Write the focus page first,** before any map. It's the page that pays back soonest: the goals in the owner's words, and which open questions hold one.
 4. **Map what exists** ([4-knowledge-base](../4-knowledge-base/README.md)): measure the domains, then one row per thing someone would look for. Move nothing yet. A map of where things are comes before any tidying.
 5. **Start the ledger from today.** Don't estimate work that's already done. Say in its header when it started.
-6. **Run the check** and treat the first run's failures as the to-do list.
+6. **Run the check** and treat the first run's failures as the to-do list. If it says it could not read a file that isn't empty, fix how it's run before anything else: a check that reads a kept project as empty gets switched off.
 
 ### What to add, and when
 
@@ -96,5 +99,5 @@ And by eye:
 | A new session carries on without a recap from you | You're re-explaining the project each session | Ask what it read first; fix the kb index and focus page |
 | The same misunderstanding doesn't come back | You're restating a rule you already gave | A lesson, and a rule with a check if it can have one |
 | Open questions close, by answer or by default | Open questions pile up | A pass that closes each by its default, or asks again what still matters |
-| "Done" says where it was seen | "It works" fails when you try it yourself | Ask where it was seen, and what that depended on |
+| "Done" says where it was seen | "It works" fails when you try it yourself, with every test passing | Ask where it was seen, as whom, and what that depended on |
 | A fresh session can say what the project must always have | It can't, or it recites a different project's rules | The instruction file isn't loaded, or one above it is: see step 6 |

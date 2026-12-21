@@ -29,11 +29,24 @@ A product with separately built parts: apps, a server, a website, each in its ow
 
 - **Add:** a **hub repository** that holds the papers no single codebase owns: the product page, the cross-team index, the contracts, the release gate, the notes between teams. The code repositories sit beside it or inside it as their own repositories. A hub team owns it.
 - **Each code repository** carries its own `AGENTS.md`, its own always-list and its own kb, so it's complete if opened alone. It doesn't rely on anything being loaded from the hub.
+- **Which of the nine starting files each repository keeps:**
+
+  | File | One per repository | One at the hub, linked from each repository's instructions |
+  |---|---|---|
+  | The agent's instructions, with the always-list | yes | |
+  | The questions file | yes | |
+  | Decisions, lessons, assumptions | yes | |
+  | The focus page | a paragraph of its own | the project's goals |
+  | The kb index | its own | the index that joins them |
+  | The product page | | yes |
+  | The effort ledger | | yes, with a team column; each team writes its own rows |
+
+  Tell the check script where the hub is (`--hub`), and it counts a file kept there as found.
 - **Talk:** contracts are the interface. A team reads the contract, not the other team's code. Notes go in the hub, one file per direction.
 - **Releases:** each product versions on its own. The contract's version, not the app's, decides what works with what.
 - **What breaks first:**
   - A rule that lives in the hub isn't loaded by a session opened in a code repository. So what must always hold is copied into each repository's own instructions, and a check compares the copies.
-  - A path that reaches from one repository into another breaks when either moves. Keep such paths few and in one place, and write them so a check can read them.
+  - A path that reaches from one repository into another breaks when either moves. Paths to a neighbour live in one file per repository, and everything else names the neighbour by a short name that file explains. A whole path from the top of your machine can't go on a public page at all.
   - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads.
   - The hub starts managing the spokes. It shouldn't: it owns what's shared and the gate, not their work.
 
@@ -45,10 +58,12 @@ Not covered yet. Everything above depends on one voice answering. With several d
 
 When a project or a repository moves to a new folder:
 
-1. Search every paper and script for the old path, including paths written as code. A link check finds links; it doesn't find paths in scripts or in prose.
-2. Stop anything running from the old place.
-3. Open a session in the new place and confirm which instruction files it loads.
-4. Tell every team that reads from the old place, in one note: where it was, where it is, what you checked.
+1. **Before the move, stop what runs from the old place,** and write down what was running. A server left running keeps answering from a folder that has gone, and nothing looks wrong until someone opens a page.
+2. Search every paper and script for the old path, in this project and in every project that names it, including paths written as code and commands written out for the owner. A link check finds links; it doesn't find paths in scripts or in prose.
+3. Put each path to a neighbour in the one file its repository keeps for them. After the next move, one line changes.
+4. Open a session in the new place and confirm which instruction files it loads.
+5. Start what was stopped, and open one page or run one command from each.
+6. Tell every team that reads from the old place, in one note: where it was, where it is, what you checked. A conversation that was open during the move still holds the old folder: the owner attaches the new one, and that session checks its paths before its first command.
 
 ## Set it up
 
@@ -63,3 +78,4 @@ The hub (or the one agent, at shape 1) re-reads this page when a new team or rep
 - Does every folder have exactly one owning team?
 - Opened alone, does each repository tell an agent everything it must always hold?
 - Is there any team that exists only as a conversation, with no folder and no files?
+- Search the project for whole paths to a neighbour: are the hits in one file per repository?

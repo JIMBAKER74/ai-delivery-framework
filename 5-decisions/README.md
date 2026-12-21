@@ -71,7 +71,7 @@ Copy the five templates. Delete nothing from their headers until the agent has u
 | Assumptions | The agent | The moment it assumes |
 | Lessons | The agent, on the owner's signal or its own | The round the mistake is found |
 
-When the owner decides something, every paper that says otherwise is changed in the same round. Search for the old claim before closing it.
+When the owner decides something, every paper that says otherwise is changed in the same round. Search for the old claim before closing it. A note above the old text doesn't change it: strike the lines that no longer hold, or move them to an archive, in the same round. Keep the owner's own words.
 
 ## Check it
 
@@ -82,4 +82,5 @@ The check script covers the first three. The rest are read.
 - Fewer than one open question in ten is more than two rounds old.
 - Every rule starts with the owner's words.
 - The newest lesson names its next case.
+- After a decision, search the changed pages for the old claim: every hit is struck or gone.
 - Pick one thing the agent built last round that nobody specified: is its assumption in the log?

@@ -45,6 +45,11 @@ stop "server access"    'cPanel|\bssh |/home/[a-z]|public_html'
 stop "path on the author's machine" '/Users/|~/\.[a-z]+/|C:\\\\'
 stop "package id"       '\bcom\.[a-z0-9]+\.[a-z0-9.]+'
 
+# The team feedback folder is private. It is safe only while git ignores it and tracks none of it.
+if [ -n "$(git ls-files team_feedback 2>/dev/null)" ] || { [ -d team_feedback ] && ! git check-ignore -q team_feedback/x 2>/dev/null; }; then
+  printf '\n[STOP: team_feedback/ is tracked, or not ignored]\nList team_feedback/ in .gitignore, and remove what is tracked with: git rm -r --cached team_feedback\n'; stops=$((stops + 1))
+fi
+
 # Commit hashes: 7 to 40 hex characters with at least one digit and one letter a-f.
 # Public hashes (none yet) can be listed in ALLOW_HASHES, separated by spaces.
 ALLOW_HASHES=""

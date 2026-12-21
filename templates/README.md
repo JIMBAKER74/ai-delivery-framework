@@ -19,4 +19,5 @@ The files to copy. Each holds its shape and nothing else: replace the bracketed 
 | [WAYS_OF_WORKING.md](WAYS_OF_WORKING.md) | `kb/` | The second team | [3-teams](../3-teams/README.md) |
 | [TEAM_NOTES.md](TEAM_NOTES.md) | `docs/notes/<FROM>_TO_<TO>.md` | The second team | [3-teams](../3-teams/README.md) |
 | [CONTRACT.md](CONTRACT.md) | where both teams read it | Two teams build against each other | [3-teams](../3-teams/README.md) |
+| [ROUNDS.md](ROUNDS.md) | `docs/` | Reports grow long, or the second team | [2-ways-of-working](../2-ways-of-working/README.md) |
 | [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) | `docs/` | A release or publication is in sight | [7-quality](../7-quality/README.md) |

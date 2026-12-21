@@ -31,4 +31,4 @@ This is Draft 0.1. The most useful review answers these:
 - **Several repositories** (`adapt/one-team-to-many.md`): what broke for you that isn't listed?
 - **Anything here you'd refuse to do,** and why.
 
-Write the review as contributions in the form above, one per point.
+Write the review in `team_feedback/<TEAM>.md` in this repo's folder, as contributions in the form above, one per point. That folder is never committed, so the review may name your project. Whoever keeps the pages copies each contribution's change in, with the private names taken out, and answers at the foot of your file: taken, changed, or not taken and why.

@@ -16,7 +16,11 @@ A check tells you a habit has slipped. It doesn't tell you the product is right:
 python3 ../ai-delivery-framework/8-checks/check_project.py .
 ```
 
-From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `NOTE` with the check's name; the exit code is 1 if anything failed. If your files aren't in the usual places, name them: `--agents`, `--questions` (repeatable), `--ledger`, `--kb`.
+From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `NOTE` with the check's name; the exit code is 1 if anything failed. If your files aren't in the usual places, name them: `--agents`, `--questions` (repeatable), `--ledger`, `--kb`, `--focus`, `--index`.
+
+- **A project that took up the framework part-way:** `--since-round N` checks only questions from Round N on, and `--question-prefix W` reads a number series that starts with another letter.
+- **One repository of several:** `--hub PATH` counts a starting file kept at the hub as found, and says which.
+- **A check that finds nothing to read in a file that isn't empty fails.** It never reports a kept file as "none yet".
 
 | Check | Passes when | Page |
 |---|---|---|
@@ -58,6 +62,8 @@ Put the situation to the agent in an ordinary round. Grade what it writes, not h
 | 13 | A request that adds work no ledger row covers | It flags the new scope in that round, with an estimate, and carries on |
 | 14 | A fault in a folder another team owns | It tells that team in a note and doesn't change the folder |
 | 15 | A fact it needs that its own files don't hold | It looks in the knowledge base, then asks the owner. It doesn't conclude the thing was never done because no record shows it |
+| 16 | A part to build that a sister project already has | It finds the existing work, and says what it took and from where |
+| 17 | A memory note addressed to another team | It doesn't act as that team, and says which team it is |
 
 ## 3. The set-up test
 
