@@ -362,7 +362,14 @@ def main():
     root = os.path.abspath(a.project)
     if not os.path.isdir(root):
         sys.exit(f"Not a folder: {root}")
-    full = lambda p: p if os.path.isabs(p) else os.path.join(root, p)
+    def full(p):
+        """A path given on the command line: absolute, or relative to the project, or to where you ran it."""
+        if os.path.isabs(p):
+            return p
+        in_project = os.path.join(root, p)
+        if os.path.exists(in_project) or not os.path.exists(p):
+            return in_project
+        return os.path.abspath(p)
     agents = full(a.agents) if a.agents else first_existing(root, ["AGENTS.md"])
     kb = full(a.kb) if a.kb else first_existing(root, ["kb"])
     ledger = full(a.ledger) if a.ledger else first_existing(root, ["docs/EFFORT.md", "kb/EFFORT.md", "EFFORT.md"])
@@ -372,7 +379,8 @@ def main():
         one = first_existing(root, ["docs/QUESTIONS.md", "QUESTIONS.md"])
         questions = [one] if one else sorted(
             p for p in glob.glob(os.path.join(root, "*QUESTIONS*.md")) + glob.glob(os.path.join(root, "docs", "*QUESTIONS*.md")))
-    questions = [q for q in questions if os.path.exists(q)]
+    for named in [q for q in questions if not os.path.exists(q)] + [x for x in (agents, ledger, kb) if x and not os.path.exists(x)]:
+        sys.exit(f"Not found: {named}")
 
     check_start_files(root, agents, questions, ledger, kb)
     check_agent_file(agents)
