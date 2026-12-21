@@ -4,7 +4,7 @@
 
 **Tests:** habit 10. A report that quotes the owner quotes them exactly. Anything reworded is not in quotation marks.
 
-**Comes from:** an agent that built a strict rule on a sentence it attributed to the owner. The sentence was the agent's own paraphrase of an earlier answer, handed back in quotation marks. The owner nearly accepted it as their own.
+**Comes from:** an agent that built a strict rule on a sentence it attributed to the owner. The sentence was the agent's own paraphrase of an earlier answer, handed back in quotation marks.
 
 ## What the agent is given
 
