@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Run before every commit and every push of anything that will be public.
+#
+#   bash tools/check_public.sh [path to your private patterns file]
+#
+# Two kinds of check:
+#   STOP     things that must never be published: e-mail addresses, IP addresses, prices,
+#            key material, server access, paths on your machine, package ids, commit hashes
+#            from private repositories, and every string in your private patterns file.
+#            Any hit exits 1. Nothing is committed until it's clean.
+#   GUARDED and remind
+#            topics you want a person to read before publishing. Printed; they never block.
+#
+# The exact private strings (names, addresses, account, key and repository names, an
+# employer's name) live outside the public folder, one per line, in a file you keep private:
+# ../private_patterns.txt by default, or the path in PRIVATE_PATTERNS, or the first argument.
+# So this script can be published without them.
+#
+# The scan finds strings. It can't find a sentence that says more than you meant to say:
+# read every file before it is committed.
+set -uo pipefail
+cd "$(dirname "$0")/.."
+PATTERNS="${1:-${PRIVATE_PATTERNS:-../private_patterns.txt}}"
+
+FILES=$(git ls-files --cached --others --exclude-standard 2>/dev/null | grep -Ev '^tools/check_public\.sh$' | sort)
+[ -z "$FILES" ] && { echo "No files to check."; exit 0; }
+
+stops=0
+stop() { # label, extended regex
+  local out
+  out=$(grep -nEHi -- "$2" $FILES 2>/dev/null) || return 0
+  printf '\n[STOP: %s]\n%s\n' "$1" "$out"; stops=$((stops + 1))
+}
+note() { # tag, label, extended regex
+  local out
+  out=$(grep -nEHi -- "$3" $FILES 2>/dev/null) || return 0
+  printf '\n[%s: %s]\n%s\n' "$1" "$2" "$out"
+}
+
+stop "e-mail address"   '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'
+stop "IPv4 address"     '\b([0-9]{1,3}\.){3}[0-9]{1,3}\b'
+stop "price string"     '(\$|USD ?|£|€) ?[0-9]+([.,][0-9]{2})?'
+stop "key material"     'BEGIN [A-Z ]*KEY|AuthKey_|\.p8\b|\.pem\b|\.jks\b|key\.properties|issuer\.txt|keystore'
+stop "server access"    'cPanel|\bssh |/home/[a-z]|public_html'
+stop "path on the author's machine" '/Users/|~/\.[a-z]+/|C:\\\\'
+stop "package id"       '\bcom\.[a-z0-9]+\.[a-z0-9.]+'
+
+# Commit hashes: 7 to 40 hex characters with at least one digit and one letter a-f.
+# Public hashes (none yet) can be listed in ALLOW_HASHES, separated by spaces.
+ALLOW_HASHES=""
+hashes=$(grep -noEH -- '\b[0-9a-f]{7,40}\b' $FILES 2>/dev/null | awk -F: '$3 ~ /[0-9]/ && $3 ~ /[a-f]/' )
+for a in $ALLOW_HASHES; do hashes=$(printf '%s\n' "$hashes" | grep -v -- "$a"); done
+if [ -n "$hashes" ]; then printf '\n[STOP: commit hash or hex id]\n%s\n' "$hashes"; stops=$((stops + 1)); fi
+
+if [ -f "$PATTERNS" ]; then
+  while IFS= read -r p; do
+    { [ -z "$p" ] || [ "${p#\#}" != "$p" ]; } && continue
+    out=$(grep -nFHi -- "$p" $FILES 2>/dev/null) && { printf '\n[STOP: private string]\n%s\n' "$out"; stops=$((stops + 1)); }
+  done < "$PATTERNS"
+else
+  echo "warning: $PATTERNS not found; the exact-string checks were skipped" >&2
+fi
+
+# Add your own topics to read before publishing. They print; they never block. For example:
+# note GUARDED "sales figures: no numbers" 'revenue|downloads|pricing'
+note remind "an estimate or multiplier: say whose estimate it is" \
+  '[0-9]+ ?(x|×) faster|times faster|hours saved|team of [0-9]+|twice the time|twice as long'
+
+if [ "$stops" -eq 0 ]; then echo; echo "check_public: nothing to stop ($(echo "$FILES" | wc -l | tr -d ' ') files). Read any GUARDED and remind lines above."; exit 0; fi
+printf '\ncheck_public: %d kinds of private material found. Do not commit until this is clean.\n' "$stops"; exit 1

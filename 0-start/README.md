@@ -1,0 +1,97 @@
+# Start a project
+
+## Purpose
+
+Get a project to the point where an agent can work in it across many sessions without you repeating yourself: nine small files, a first round of questions answered, and estimates before anything is built.
+
+## Set it up
+
+**What you need:** a folder for the project (a git repository is best: it gives you history for free), an AI agent that can read and write files in it, and an hour.
+
+**One project, one top folder.** Don't start a project inside another project's repository. Rules that a parent folder supplies stop applying the day the project moves, and nothing tells you.
+
+### Day one
+
+1. **Copy the starting files** (the command is in the [README](../README.md#quick-start)).
+
+   ```text
+   your-project/
+     AGENTS.md            the agent's instructions: a map, and the rules that never bend
+     docs/
+       PRODUCT.md         the product in a page
+       QUESTIONS.md       the agent asks, you answer
+       EFFORT.md          estimates before, actuals after
+     kb/
+       KB_INDEX.md        start here: what is true now, and where things are
+       FOCUS.md           what matters now, and what waits on you
+       DECISIONS.md       what you decided, in your words
+       LESSONS.md         mistakes worth remembering
+       ASSUMPTIONS.md     what the agent assumed when it filled a gap
+       maps/              where things are, once there's enough to map
+   ```
+
+   `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
+
+2. **Write the two lists in `AGENTS.md` yourself.** They're the only part the agent must not draft.
+   - **Always:** what the product must always have. For an app that has to earn: usage analytics, crash reports that reach you, and income. For a document project: nothing published without your yes, and your facts taken from a verified record.
+   - **Never:** secrets in tracked files, anything sent or published without your yes, changes to what another team owns.
+
+3. **Run the first session** with the first prompt in [`templates/PROMPTS.md`](../templates/PROMPTS.md). The agent:
+   - reads everything that exists (old code, notes, research) and writes what it found;
+   - writes the product in a page, with a **not-yet** list, so a gap is never mistaken for a decision;
+   - asks its questions in `docs/QUESTIONS.md` and builds nothing yet.
+
+   If the project copies another one, every rule and mechanic carried over is an assumption until you confirm it for this product. The agent writes each one in `kb/ASSUMPTIONS.md`.
+
+4. **Answer in the file.** Then start the next session with the round prompt, which says you've answered and repeats the answer that matters most.
+
+5. **Ask for estimates before the first build or draft.** The agent splits the work by product and by feature, gives each piece points, and marks it required or under consideration ([6-effort](../6-effort/README.md)).
+
+6. **Before the first push anywhere,** check whether the repository is public or private, and run the public check if it's public ([8-checks](../8-checks/README.md)).
+
+### Adopting it on a project that's already running
+
+The same files, filled from what exists instead of from nothing. Allow a full round.
+
+1. **The agent gathers the owner's standing rules** from wherever they are now (old instructions, answers, notes) into the Always and Never lists, each with where the owner said it. **The owner confirms or replaces them.** The agent gathers; it doesn't invent.
+2. **Keep the questions file you have.** Don't renumber it. From the next round on, new questions take the shape in the template.
+3. **Write the focus page first,** before any map. It's the page that pays back soonest: the goals in the owner's words, and which open questions hold one.
+4. **Map what exists** ([4-knowledge-base](../4-knowledge-base/README.md)): measure the domains, then one row per thing someone would look for. Move nothing yet. A map of where things are comes before any tidying.
+5. **Start the ledger from today.** Don't estimate work that's already done. Say in its header when it started.
+6. **Run the check** and treat the first run's failures as the to-do list.
+
+### What to add, and when
+
+Add a piece when the failure it prevents shows up. Not before.
+
+| When this happens | Add this | Page |
+|---|---|---|
+| An answer settles how the product behaves | A numbered rule that quotes you, in `kb/rules/` | [5-decisions](../5-decisions/README.md) |
+| You can't find things, or a folder passes about 15 files | A map in `kb/maps/`, and an index in the folder | [4-knowledge-base](../4-knowledge-base/README.md) |
+| A second agent builds another part | A team for each part, and a contract between them | [3-teams](../3-teams/README.md) |
+| A release or a publication is coming | A checklist in the order it can be done | [7-quality](../7-quality/README.md) |
+| Rules you settled keep breaking | Tests or checks that name the rule they guard | [7-quality](../7-quality/README.md) |
+| One questions file is holding several products | One questions file per product or team | [3-teams](../3-teams/README.md) |
+
+## Keep it
+
+- **You:** answer in the file; start each round with a prompt that points at your answers; say "make sure we don't do that again" when a mistake is worth a lesson.
+- **The agent:** reads the kb index, the focus page and the newest round before it works; keeps every file in the list above current in the round the fact changes.
+
+## Check it
+
+After the first two rounds, from the project's folder:
+
+```bash
+python3 ../ai-delivery-framework/8-checks/check_project.py .
+```
+
+And by eye:
+
+| Working | Not working | What to do |
+|---|---|---|
+| You answer most questions in a word or a sentence | Questions arrive as menus, or bundle three decisions | Ask for them again: one matter, a pick, a default |
+| A new session carries on without a recap from you | You're re-explaining the project each session | Ask what it read first; fix the kb index and focus page |
+| The same misunderstanding doesn't come back | You're restating a rule you already gave | A lesson, and a rule with a check if it can have one |
+| Open questions close, by answer or by default | Open questions pile up | A pass that closes each by its default, or asks again what still matters |
+| "Done" says where it was seen | "It works" fails when you try it yourself | Ask where it was seen, and what that depended on |

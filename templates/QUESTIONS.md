@@ -1,0 +1,34 @@
+# [Project or team]: questions and concerns
+
+*Only what needs the owner's decision, or stands in the way. Newest round on top. No status, plans or summaries: those go in `docs/PRODUCT.md`, `docs/EFFORT.md` and `kb/FOCUS.md`. One number series for questions (Q1, Q2…) and one for concerns (C1, C2…); a number is never reused. Next: Q[n], C[n].*
+
+<!--
+The shape of a round. Copy this block for each new round, above the last one, and fill it in.
+
+## Round [N], [date]
+
+**This round:** [two or three lines: what was done, what was seen, what waits on the owner.]
+
+### Q[n]. [The question in a line]
+
+[The situation: what the owner needs to know to answer, as what a person will see.]
+
+**Question:** [one matter]
+- A. [option] *(my pick)*
+- B. [option]
+
+**Default:** [what happens if the owner says nothing]
+
+**Response:** _(open)_
+
+### C[n]. [The concern in a line]
+
+**What would happen:** [what a person would see, with numbers where there are any]
+**What we'd do, and by when:** [the action, who does it, and the step it must come before]
+
+**Response:** _(open)_
+
+After an answer, add under it:  **Round [N].** [what was done with it: the decision, rule or change it became]
+A question closed by its default reads:  **Response:** _(closed by its default, [date])_
+An answer given in conversation is written in and marked:  *(from chat)*
+-->

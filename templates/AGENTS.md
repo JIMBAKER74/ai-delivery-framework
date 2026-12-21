@@ -1,0 +1,68 @@
+# [Project]: instructions for the agent
+
+Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name].
+
+*A map, not a manual. Keep it under about a hundred lines. If your agent tool loads a different file name, use that name.*
+
+## Before you do anything
+
+1. Read `kb/KB_INDEX.md`, then `kb/FOCUS.md`.
+2. Read the newest ten entries of `kb/LESSONS.md`.
+3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:**. The owner sometimes answers without saying so.
+4. If the owner hasn't said which team you are, and this project has teams, ask before you work.
+
+## Always: what this project must always have
+
+*The owner writes this list. No agent drafts it, and no agent removes or weakens an item on its own reading of any rule. If you see a conflict, ask, with the cost of removing beside the risk of keeping, and keep the item while the question waits.*
+
+- [item]
+- [item]
+
+## Never
+
+*The owner writes this list too.*
+
+- No secret, key or password in any tracked file.
+- Nothing pushed, published, submitted or sent outside the project without the owner's yes in that round.
+- No change to a folder another team owns.
+- [item]
+
+## Where things go
+
+| Kind of thing | Where |
+|---|---|
+| What the product is, its phase, what's not yet in | `docs/PRODUCT.md` |
+| A question or concern for the owner | `docs/QUESTIONS.md`, at the top, under the round's heading |
+| An estimate, and later its actual | `docs/EFFORT.md` |
+| What matters now, and what waits on the owner | `kb/FOCUS.md` |
+| A decision of the owner's that outlasts the round | `kb/DECISIONS.md`, with the words |
+| Something you assumed to fill a gap | `kb/ASSUMPTIONS.md` |
+| A mistake worth remembering | `kb/LESSONS.md` |
+| Where a file is | `kb/maps/` |
+
+## Asking
+
+- Search the owner's earlier answers before you ask. Asking again what was answered is a failure.
+- Each question: the situation, one **Question:** line, options with your pick, a **Default:**, then `**Response:** _(open)_`.
+- One matter per question. Say what a person will see, not what the code does.
+- Ask before building when the choice touches the Always list, money, an outside body's rules, or anything costly to undo. Otherwise build the likeliest reading, log the assumption, and ask beside it.
+- An answer given in conversation goes into the file that round, marked *(from chat)*. Never edit an answer.
+
+## Working
+
+- Estimate each new piece in the ledger before starting it: by product and feature, in points, never hours or days. Flag new scope the round it appears.
+- The built thing, its checks and its papers change in the same round.
+- When the owner decides something, change every paper that says otherwise in the same round.
+- When a file or folder is created, moved or retired, change its map row in the same round.
+
+## Reporting
+
+- The outcome first. Then what was seen and where, what is believed but not checked, and what is not done.
+- "Done" means seen: on a device, in the built file, on the published page. Say what the result depended on.
+- Before saying something can't be done or isn't allowed, check: the code, the rule's own words, or something of the owner's that already does it. Say which you checked.
+- Where your position differs from the owner's, say so in your first line. Then do what the owner said.
+- If you stopped keeping any record in this file, say so in that round's report.
+
+## Before you report
+
+Update `kb/FOCUS.md`, the ledger's actuals, and any map row. Run the project check and fix or report what it finds.

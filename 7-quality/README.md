@@ -1,0 +1,67 @@
+# Quality: what counts as done, and what is never traded away
+
+## Purpose
+
+Make "done" mean the same thing to the owner and the agent, and keep the few things the product must always have from being removed by a careful-sounding argument.
+
+## Done means seen
+
+- **A box is ticked only for something seen:** on a device, in the built file read back by a tool, on the published page. "It built" and "the test passed" are not "done".
+- **A claim carries evidence the agent didn't write.** "Done", "tested" and "ready" point to a device, a built file, a console, an outside body's answer. An agent's report about its own work isn't evidence of it.
+- **A result says what it depended on.** If it only passes under the agent's own setup, the setup is named, because the owner won't have it.
+- **Someone other than the builder sees it** before it's called shipped: the owner, another team, a second reader.
+- **Check outcomes, not reports.** Prefer a check on the delivered thing (the last event received from each released build; the figure recomputed from its script) over reading what was said about it.
+- **A number is done** when the rule that made it, the script, and the snapshot it was taken from are written beside it.
+- **Not seen by the agent is not "seen by nobody".** The owner looks at things without saying so. Ask what they saw.
+
+## The always-list
+
+The owner writes, before any design, the short list of what the product must always have. For an app that has to earn, that's usually: usage analytics, crash reports and logs that reach the owner, and income. For a document project: nothing published without the owner's yes, and facts taken from a verified record.
+
+- It sits in `docs/PRODUCT.md` and in `AGENTS.md`, and at the top of every brief to a sub-agent.
+- It's checked in the delivered thing, every release, and confirmed working afterwards by something seen arriving.
+- **No agent removes, switches off or weakens an item on its own reading** of a store's rules, a law, or good practice. It asks, with the cost of removing beside the risk of keeping, and keeps the item while the question waits.
+- An outside rule decides the **form** an item takes. It doesn't decide **whether**.
+- Something missing is a gap, said by name the round it's found. A gap is never written down as a rule.
+
+An agent tuned toward caution reads every rule at its strictest and will take out what a project needs and call it compliance. This list is what stops that.
+
+## Facts and guesswork
+
+| A fact | Guesswork |
+|---|---|
+| A result on a real device | The agent's reading of a rule or guideline |
+| A decision by the body that rules on it, about this project's own work | An article, or a research note |
+| The project's own data | What the model "knows" |
+| What the owner saw | A sub-agent's summary |
+
+Guesswork is labelled and nothing is built on it alone. "It can't be done" and "the rules don't allow it" are checked before they're accepted: against the code, against something of the owner's that already does it, or by trying it. An outside body's approval of the project's own work outranks a reading of its guidelines. A refusal is usually part of the process: make the smallest reasonable change and resubmit.
+
+## Rules and their checks
+
+Once rules exist ([5-decisions](../5-decisions/README.md)), a test or check names the rules it guards, and a short script lists the rules nothing guards. Write that script when rules start breaking.
+
+## The release checklist
+
+When a release or a publication is coming, one list holds what is left, in the order it can be done, with what each step depends on and where each done step was seen ([template](../templates/RELEASE_CHECKLIST.md)). It holds no decisions (those are questions) and no build work (that's a round). The always-list is its first rows.
+
+## When work is consolidated or removed
+
+Read every removed line beside what replaced it. The owner's words, rules, and facts about what a released version holds are moved, never cut. A tidy-up is its own commit.
+
+## Set it up
+
+1. Write the always-list first.
+2. Add "where seen" to how the agent reports (the `AGENTS.md` template has it).
+3. Add the release checklist when the first release is in sight.
+
+## Keep it
+
+The agent, every round: reports with where each thing was seen. Every release: the always-list checked in the delivered thing. The owner: uses the thing, and says what they saw.
+
+## Check it
+
+- Every ticked checklist row says where it was seen.
+- The newest report separates seen, believed and not done.
+- Every always-list item has a line in the newest release report.
+- Pick one "done" from the last round and look at the thing itself.

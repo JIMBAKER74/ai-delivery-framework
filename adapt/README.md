@@ -1,0 +1,8 @@
+# Adapting it
+
+The framework's parts stay the same for every project. What changes is which of them carry the weight, what "seen" means, and how much structure the size of the project needs.
+
+| Your project | Read |
+|---|---|
+| Writing, research, analysis, a job search: the output is documents | [Software and documents](software-and-documents.md) |
+| One agent or several; one repository or several | [One team to many](one-team-to-many.md) |

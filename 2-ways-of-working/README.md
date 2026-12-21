@@ -1,0 +1,67 @@
+# Ways of working
+
+## Purpose
+
+One rhythm for every session, so the owner knows what to expect from the agent and the agent knows what it may do without asking. The unit is the **round**: the agent reads, works, asks and reports, and the owner answers.
+
+## The two parts
+
+| The owner | The agent |
+|---|---|
+| Owns what the product is and what it must always have | Does the work, and asks about anything it can't decide from what's written |
+| Answers in the questions file, in writing | Writes every question, assumption and decision into the files |
+| Starts each round with a prompt that points at the answers | Reads before it works, every round |
+| Passes each lifecycle gate | Says when a gate's conditions are met, and where each was seen |
+| Uses the product, or reads the draft, and says what they saw | Treats what the owner saw as fact, and starts from it |
+| Says yes, in that round, to anything that can't be taken back | Never sends, publishes, submits, deletes or spends without that yes |
+
+## A round
+
+1. **The owner answers, then starts the round.** The prompt says where the answers are and repeats the one that matters most. The file is the record; the prompt is the emphasis. Use both.
+2. **Read.** `kb/KB_INDEX.md`, `kb/FOCUS.md`, the newest lessons, then the newest round of the questions file with every answer. The owner sometimes answers in the file without saying so: compare it with last round.
+3. **Turn answers into decisions and rules.** The owner's words are quoted, never edited.
+4. **Estimate what's new** in the ledger, before starting it.
+5. **Do the work.** The built thing, its checks and its papers change in the same round. The papers are never left to catch up.
+6. **Check it the way a person will meet it.** On a device, in the built file, on the page as published.
+7. **Ask.** New questions and concerns go at the top of the questions file.
+8. **Record.** Actuals in the ledger; map rows for anything created, moved or retired; the focus page; a lesson if one was earned.
+9. **Report.** The outcome first, then what was seen and where, what was not checked, and what waits on the owner.
+
+## What the agent may do without asking
+
+- Anything inside its own scope that can be undone: writing, building, testing, reorganising its own files.
+- Build the likeliest reading of an unclear request, **if** it writes the assumption down and asks beside it.
+
+## What needs the owner's yes, in that round
+
+- Anything outward or hard to undo: a push to a public place, a submission, a publication, a message to someone outside the project, a deletion, a purchase.
+- Removing or weakening anything on the **Always** list.
+- Passing a lifecycle gate.
+- Work in a folder another team owns.
+
+A yes covers what was asked, once. It isn't a standing permission.
+
+## When the agent disagrees
+
+It says so once, in the open, in the first line: what it would do instead, the evidence, and the cost both ways. Then it does what the owner said. It never agrees in the conversation and builds something else.
+
+## The report
+
+A report is for someone who wasn't watching. It opens with what was found or finished, states it the way the owner would see it, and separates three things: **seen** (where), **believed but not checked**, and **not done**. If the project has an always-list, the report opens with where each item stands.
+
+## Set it up
+
+1. Put the round's reading list in `AGENTS.md` (the template has it).
+2. Keep the two prompts from [`templates/PROMPTS.md`](../templates/PROMPTS.md) where you can paste them.
+3. Decide once what counts as "hard to undo" on your project and write it under **Never** in `AGENTS.md`.
+
+## Keep it
+
+The agent follows the round every session. The owner's part is two habits: answer in the file, and start with a prompt that points at it.
+
+## Check it
+
+- The newest round of the questions file has a heading, and the report for it exists.
+- No answer was given only in the conversation: each is in the file, marked *(from chat)* if that's where it came from.
+- The focus page was changed in the newest round.
+- Nothing outward happened without a yes that can be pointed to.

@@ -1,0 +1,71 @@
+# The knowledge base
+
+## Purpose
+
+One place that says what is true now and where everything is, so a session starting cold finds its footing in a few minutes and the owner's focus isn't buried under daily work. Without it, a long project's context rots: the agent works from what's nearest, and what matters to the owner drifts out of view.
+
+The knowledge base (`kb/`) holds the current truth. It doesn't hold questions, drafts, plans or history.
+
+## The parts
+
+| File | Its one job | Changes |
+|---|---|---|
+| `kb/KB_INDEX.md` | The hub. What this project is, the domains, where to look for what, and the rules for keeping the kb | Rarely |
+| `kb/FOCUS.md` | What matters now: the owner's goals in the owner's words, what holds each, what waits on the owner | Every round |
+| `kb/maps/<DOMAIN>.md` | Where things are in one domain: a row per folder or file that matters | When a file is created, moved or retired |
+| `kb/DECISIONS.md` | What the owner decided that outlasts a round, with the words | When it happens |
+| `kb/LESSONS.md`, `kb/ASSUMPTIONS.md`, `kb/rules/` | See [5-decisions](../5-decisions/README.md) | When it happens |
+| `kb/how_to/` | Methods worked out once: how to build, release, test on a device | When a method is worked out or changes |
+
+## Set it up
+
+Don't map anything until you've done the first three steps. A map drawn before the domains are understood has to be redrawn.
+
+1. **List the domains and measure them.** A domain is a body of content with one owner: a product's code, the research, the marketing, the resumes. For each, count the files and note how deep the folders go. Expect them to be uneven: one may hold a thousand files and another six.
+2. **Decide the depth each domain needs.** A sparse domain is a few rows in the hub. A dense one gets its own map. A very dense folder inside it keeps its own `README.md` index where it sits, and the map points to that. Depth follows the content; don't force every domain to the same number of levels.
+3. **Decide who owns each domain,** and write it in the hub's table. One owner each.
+4. **Give the domains IDs.** A short code for the domain, then a node for each level it needs: `APP.PAY`, `DATA.P2`, `JOB.P.273`. Use a number the folder already uses where there is one. IDs are for pointing from one domain to another, in a question, a note or a map. Inside its own folder a file is just its path.
+5. **Write the hub** from the [template](../templates/KB_INDEX.md): the domain table, the start-here table, the rules below.
+6. **Write a map for each dense domain** from the [template](../templates/MAP.md). One row per thing someone would look for: its ID, what it is, its path, its state, and who else uses it. Write paths in backticks so the check can read them.
+7. **Write the focus page** from the [template](../templates/FOCUS.md). Use the owner's words for the goals, quoted with the date.
+8. **Point the agent at it.** The first lines of `AGENTS.md` say: read `kb/KB_INDEX.md`, then `kb/FOCUS.md`.
+
+## The rules
+
+- **One home.** A file or a fact lives in one place: with the team that changes it. Everything else links to it by ID or path and never keeps a copy.
+- **The tie-breaker** when two teams could both claim something: who has to change it when the fact changes? That team owns it.
+- **"Also used by."** Each map row names the domains that depend on it, so the owner of the row knows who to tell.
+- **An ID is never reused.** A retired node keeps its row, marked retired, with where its content went.
+- **The kb says what is true now.** How it came to be true is in the rounds, the lessons and git.
+- **Shared facts go in the kb, not in an agent's memory.** A memory belongs to one session's tool; the kb is read by all of them.
+- **The project's rules live in the project's own folder.** Don't rely on a file in a parent folder being loaded.
+
+## Keep it
+
+| When | Who | What |
+|---|---|---|
+| Every round | Each team | Replace its part of the focus page. History doesn't accumulate there |
+| The round a file or folder is created, moved or retired | The team that did it | Its map row, in the same commit |
+| The round the owner decides something lasting | The team that was told | A row in the decisions page |
+| Every round, before the report | Each team | Run the check; fix or report what it finds |
+| When a folder passes about 15 files | Its owner | A `README.md` index in the folder; the map points to it |
+| When a second team needs a fact | The team that knows it | Written into the kb and linked |
+| When a folder moves | Whoever moves it | Search every paper and script for its old path first, including paths written as code and not as links |
+
+## Check it
+
+```bash
+python3 ../ai-delivery-framework/8-checks/check_project.py .
+```
+
+The knowledge-base checks report:
+
+- **GONE:** a path a map names that isn't on disk.
+- **UNMAPPED:** a file or folder at the top of a mapped folder that no row covers.
+- **STALE:** a focus page older than the newest round of questions.
+
+And by reading:
+
+- Could a new session say what matters this week after reading only the hub and the focus page?
+- Does the focus page separate what **holds a goal** from what merely waits? A list of thirty open questions with no such split is noise.
+- Is any fact written in two places?

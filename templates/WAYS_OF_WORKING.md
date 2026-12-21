@@ -1,0 +1,28 @@
+# [Project]: ways of working
+
+*How the teams work, with the owner and with each other. Short on purpose. Last changed [date].*
+
+## The teams
+
+*A team is a scope, a folder and its files. A conversation is not the team.*
+
+| Team | Owns | Asks the owner in | Its rounds are recorded in | Its kb |
+|---|---|---|---|---|
+| [team] | `[folder/]`: [what] | `[file]` | `[file]` | `[folder/kb/]` |
+
+**The hub:** [team], which owns [the shared index, the product page, the release gate].
+
+## Rules every team keeps
+
+- Another team's folder is not changed. A fault found there is told to that team.
+- One fact, one place. Link to it.
+- A question for the owner goes in the team's own questions file.
+- Nothing is pushed, published or sent outside the project without the owner's yes in that round.
+- Teams don't assign each other work. A request for work goes to the owner.
+- [project-specific rule]
+
+## Between teams
+
+- **A fact another team uses:** when it changes, its owner tells each user: what changed, from what to what, and where the record is.
+- **A note** goes in `docs/notes/[FROM]_TO_[TO].md`: the situation first, then the one thing told or asked.
+- **Where two teams build against each other,** the contract is `[file]`.

@@ -1,0 +1,28 @@
+# [Product] [version]: release checklist
+
+*What is left, in the order it can be done, with what each step depends on. No decisions here (those are questions) and no build work (that's a round). A box is ticked only for something seen, and the row says where.*
+
+## What the product must always have
+
+*The always-list, checked in the thing that will be delivered.*
+
+| | Item | Checked in | Seen where | ☐ |
+|---|---|---|---|---|
+| 1 | [item from the always-list] | [the built file / the page] | [device, tool, console] | ☐ |
+
+## The steps
+
+| | Step | Depends on | Who | Seen where | ☐ |
+|---|---|---|---|---|---|
+| 1 | [step] | [step n / the owner's yes / an outside review] | [owner / team] | | ☐ |
+
+## After release
+
+| | Check | Seen where | ☐ |
+|---|---|---|---|
+| 1 | It's live where it was meant to be | | ☐ |
+| 2 | The first sign of real use has arrived | | ☐ |
+
+## Waiting, not effort
+
+*What was waited on, and for how long, kept apart from the ledger.*

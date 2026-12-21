@@ -1,0 +1,22 @@
+# Templates
+
+The files to copy. Each holds its shape and nothing else: replace the bracketed parts and delete the italic notes once you've read them. None contains example content you have to remove.
+
+| Template | Copy to | When | Page |
+|---|---|---|---|
+| [AGENTS.md](AGENTS.md) | the project's top folder (or the name your agent tool loads) | Day one | [0-start](../0-start/README.md) |
+| [PRODUCT.md](PRODUCT.md) | `docs/` | Day one | [1-lifecycle](../1-lifecycle/README.md) |
+| [QUESTIONS.md](QUESTIONS.md) | `docs/` | Day one | [5-decisions](../5-decisions/README.md) |
+| [EFFORT.md](EFFORT.md) | `docs/` | Day one | [6-effort](../6-effort/README.md) |
+| [KB_INDEX.md](KB_INDEX.md) | `kb/` | Day one | [4-knowledge-base](../4-knowledge-base/README.md) |
+| [FOCUS.md](FOCUS.md) | `kb/` | Day one | [4-knowledge-base](../4-knowledge-base/README.md) |
+| [DECISIONS.md](DECISIONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
+| [LESSONS.md](LESSONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
+| [ASSUMPTIONS.md](ASSUMPTIONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
+| [PROMPTS.md](PROMPTS.md) | keep it where you can paste from it | Day one | [2-ways-of-working](../2-ways-of-working/README.md) |
+| [MAP.md](MAP.md) | `kb/maps/<DOMAIN>.md` | When there's enough to map | [4-knowledge-base](../4-knowledge-base/README.md) |
+| [RULE.md](RULE.md) | `kb/rules/` | The first answer that settles behaviour | [5-decisions](../5-decisions/README.md) |
+| [WAYS_OF_WORKING.md](WAYS_OF_WORKING.md) | `kb/` | The second team | [3-teams](../3-teams/README.md) |
+| [TEAM_NOTES.md](TEAM_NOTES.md) | `docs/notes/<FROM>_TO_<TO>.md` | The second team | [3-teams](../3-teams/README.md) |
+| [CONTRACT.md](CONTRACT.md) | where both teams read it | Two teams build against each other | [3-teams](../3-teams/README.md) |
+| [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) | `docs/` | A release or publication is in sight | [7-quality](../7-quality/README.md) |
