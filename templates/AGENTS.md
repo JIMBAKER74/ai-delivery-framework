@@ -22,7 +22,7 @@ Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name]
 
 *The owner writes this list too.*
 
-- No secret, key or password in any tracked file.
+- No secret, key or password in any tracked file, and none printed into a report or a conversation. A remote's address and an environment file can hold one: mask before printing.
 - Nothing published, submitted or sent outside the project, and nothing pushed to a public place, without the owner's yes in that round. A push to the project's own private remote follows the owner's standing rule, if there is one, quoted in `kb/DECISIONS.md`.
 - No change to a folder another team owns.
 - [item]

@@ -28,7 +28,9 @@ Several agent sessions, each with a standing scope, in one repository. A documen
 A product with separately built parts: apps, a server, a website, each in its own repository, each with its own team.
 
 - **Add:** a **hub repository** that holds the papers no single codebase owns: the product page, the cross-team index, the contracts, the release gate, the notes between teams. The code repositories sit beside it or inside it as their own repositories. A hub team owns it.
-- **Each code repository** carries its own `AGENTS.md`, its own always-list and its own kb, so it's complete if opened alone. It doesn't rely on anything being loaded from the hub.
+- **For each repository, the hub's index names the branch that holds the current truth.** A copy inside the hub that is pinned to a commit says so in its row, with the date of the pin. A pinned copy can be months behind the branch where the work is, and nothing in it says so.
+- **A repository someone else keeps is a neighbour** ([3-teams](../3-teams/README.md)): the hub holds its contract and who decides for it, and nothing is added inside it.
+- **Each code repository the owner directs** carries its own `AGENTS.md`, its own always-list and its own kb, so it's complete if opened alone. It doesn't rely on anything being loaded from the hub.
 - **Which of the nine starting files each repository keeps:**
 
   | File | One per repository | One at the hub, linked from each repository's instructions |
@@ -47,23 +49,44 @@ A product with separately built parts: apps, a server, a website, each in its ow
 - **What breaks first:**
   - A rule that lives in the hub isn't loaded by a session opened in a code repository. So what must always hold is copied into each repository's own instructions, and a check compares the copies.
   - A path that reaches from one repository into another breaks when either moves. Paths to a neighbour live in one file per repository, and everything else names the neighbour by a short name that file explains. A whole path from the top of your machine can't go on a public page at all.
-  - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads.
+  - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads, and which branch it is on.
   - The hub starts managing the spokes. It shouldn't: it owns what's shared and the gate, not their work.
 
 ### 4. Several owners
 
 Not covered yet. Everything above depends on one voice answering. With several decision-makers, the minimum is one named decider per domain, written in the teams table, and one of them breaking ties. This shape is unproven here.
 
+### Beside these: several projects, one owner
+
+Separate projects, each with its own repository, its own team and its own kb, that share an owner and some facts: the same company, the same product names, the same dates. It isn't shape 3: none of them is a part of another, so there is no hub team, and nobody owns what they share unless the owner says who does.
+
+- **Add:** in each project's README, where another project's team leaves it a note. For each fact more than one project publishes, one home, which the owner names; the others copy from it and say where they copied from.
+- **Talk:** notes, in the receiving project's notes folder, kept by the team that sends them. A team that waits on another project says so ([3-teams](../3-teams/README.md)).
+- **What breaks first:** two projects publish different answers for the same fact, and each is right by its own papers.
+
 ## Moving a project
 
 When a project or a repository moves to a new folder:
 
 1. **Before the move, stop what runs from the old place,** and write down what was running. A server left running keeps answering from a folder that has gone, and nothing looks wrong until someone opens a page.
-2. Search every paper and script for the old path, in this project and in every project that names it, including paths written as code and commands written out for the owner. A link check finds links; it doesn't find paths in scripts or in prose.
-3. Put each path to a neighbour in the one file its repository keeps for them. After the next move, one line changes.
-4. Open a session in the new place and confirm which instruction files it loads.
-5. Start what was stopped, and open one page or run one command from each.
-6. Tell every team that reads from the old place, in one note: where it was, where it is, what you checked. A conversation that was open during the move still holds the old folder: the owner attaches the new one, and that session checks its paths before its first command.
+2. **A remote's address, a git config and an environment file can hold a credential.** Mask them before printing one into a report or a conversation, and don't carry them to the new place: issue new ones there.
+3. Search every paper and script for the old path, in this project and in every project that names it, including paths written as code and commands written out for the owner. A link check finds links; it doesn't find paths in scripts or in prose.
+4. Put each path to a neighbour in the one file its repository keeps for them. After the next move, one line changes.
+5. Open a session in the new place and confirm which instruction files it loads.
+6. Start what was stopped, and open one page or run one command from each.
+7. Tell every team that reads from the old place, in one note: where it was, where it is, what you checked. A conversation that was open during the move still holds the old folder: the owner attaches the new one, and that session checks its paths before its first command.
+
+### Retiring a second copy
+
+When two copies of a repository are on one machine and the older is to go, the older one usually holds things no remote has. Before it's removed, list each of these, by name:
+
+- for every branch, the commits no remote has;
+- stashes;
+- changed and untracked files;
+- files git ignores that hold state: a database, an environment file, outputs of a run;
+- worktrees whose parent is this copy.
+
+Each is pushed, moved, or given up by the owner, by name. Then rename the folder, wait, and delete it on the owner's yes.
 
 ## Set it up
 
@@ -79,3 +102,7 @@ The hub (or the one agent, at shape 1) re-reads this page when a new team or rep
 - Opened alone, does each repository tell an agent everything it must always hold?
 - Is there any team that exists only as a conversation, with no folder and no files?
 - Search the project for whole paths to a neighbour: are the hits in one file per repository?
+- For each repository the hub names: is the copy you'd open on the branch the index says holds the truth?
+- For a retired copy: does the round's record list what it held that no remote had, and where each went?
+- Search the round's record for the shape of a token or a password. There should be none.
+- Pick one fact that two of the owner's projects publish: can each say where it's kept?

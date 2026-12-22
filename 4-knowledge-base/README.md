@@ -21,20 +21,24 @@ It is also how a session finds its way in. An agent tool assumes it's standing i
 
 ## Set it up
 
-Don't map anything until you've done the first three steps. A map drawn before the domains are understood has to be redrawn.
+Don't fill a map until the owner has approved the blueprint (step 6). A map drawn before the domains are understood has to be redrawn.
 
-1. **List the domains and measure them.** A domain is a body of content with one owner: a product's code, the research, the marketing, the resumes. For each, count the files and note how deep the folders go. Expect them to be uneven: one may hold a thousand files and another six.
-2. **Decide the depth each domain needs.** A sparse domain is a few rows in the hub. A dense one gets its own map. A very dense folder inside it keeps its own `README.md` index where it sits, and the map points to that. Depth follows the content; don't force every domain to the same number of levels.
-3. **Decide who owns each domain,** and write it in the hub's table. One owner each.
-4. **Give the domains IDs.** A short code for the domain, then a node for each level it needs: `APP.PAY`, `DATA.P2`, `JOB.P.273`. Use a number the folder already uses where there is one. IDs are for pointing from one domain to another, in a question, a note or a map. Inside its own folder a file is just its path.
-5. **Write the hub** from the [template](../templates/KB_INDEX.md): the domain table, the start-here table, the rules below.
-6. **Write a map for each dense domain** from the [template](../templates/MAP.md). One row per thing someone would look for: its ID, what it is, its path, its state, and who else uses it. Write paths in backticks so the check can read them.
-7. **Write the focus page** from the [template](../templates/FOCUS.md). Use the owner's words for the goals, quoted with the date.
-8. **Point every reader at it.** The project's `README.md` says the kb is the place to start ([template](../templates/PROJECT_README.md)); the first lines of `AGENTS.md` say read `kb/KB_INDEX.md`, then `kb/FOCUS.md`; and the prompts name both. A codebase or a folder that lives outside this repository gets a row in the hub's domain table, with where it is.
+1. **Ask the owner first.** A few questions at a time, before anything is counted or mapped: what they come to the kb for (finding a file fast, checking that something was done, running the project, pulling knowledge together); which domains they think they have; and roughly how big each is.
+2. **List the domains and measure them.** A domain is a body of content with one owner: a product's code, the research, the marketing, the resumes. For each, count the files and note how deep the folders go. Expect them to be uneven: one may hold a thousand files and another six. Compare the count with the owner's list. Where they differ, ask: neither replaces the other.
+3. **Decide the depth each domain needs, and the line each dense one splits on.** A sparse domain is a few rows in the hub. A dense one gets its own map. A very dense folder inside it keeps its own `README.md` index where it sits, and the map points to that. Depth follows the content; don't force every domain to the same number of levels. A dense domain splits by date, by process, by client or entity, by topic, or by stage. The owner chooses the line, domain by domain.
+4. **Decide who owns each domain,** and write it in the hub's table. One owner each. Ask how the domains meet in daily work, and how something that belongs to two is handled: the default is one home with cross-references (the rules below). The owner confirms that, or writes their own tie-breaker.
+5. **Give the domains IDs.** A short code for the domain, then a node for each level it needs: `APP.PAY`, `DATA.P2`, `JOB.P.273`. Use a number the folder already uses where there is one. IDs are for pointing from one domain to another, in a question, a note or a map. Inside its own folder a file is just its path.
+6. **Show the owner the blueprint, and wait for their yes:** the domain table, the ID scheme, the top two or three levels of each domain, and the map's columns. Nothing is filled in before it.
+7. **Write the hub** from the [template](../templates/KB_INDEX.md): the domain table, the start-here table, the rules below.
+8. **Write a map for each dense domain** from the [template](../templates/MAP.md). One row per thing someone would look for: its ID, what it is, its path, its state, and who else uses it. Write paths in backticks so the check can read them. Map a dense domain a batch at a time. Something that could sit in two places goes to the owner as a question, not into the nearer row. When a node gets crowded, propose a split.
+9. **Write the focus page** from the [template](../templates/FOCUS.md). Use the owner's words for the goals, quoted with the date.
+10. **Point every reader at it.** The project's `README.md` says the kb is the place to start ([template](../templates/PROJECT_README.md)); the first lines of `AGENTS.md` say read `kb/KB_INDEX.md`, then `kb/FOCUS.md`; and the prompts name both. A codebase or a folder that lives outside this repository gets a row in the hub's domain table, with where it is.
+
+**A map drafted from the folders alone, with no questions asked, is a blueprint, not a map.** It's a fair first draft on a project that's already running. It goes to the owner at step 6 like any other.
 
 ## The rules
 
-- **One home.** A file or a fact lives in one place: with the team that changes it. Everything else links to it by ID or path and never keeps a copy.
+- **One home.** A file or a fact lives in one place: with the team that changes it. Everything else links to it by ID or path and never keeps a copy. This is the default; the owner confirms it or replaces it at the blueprint step.
 - **The tie-breaker** when two teams could both claim something: who has to change it when the fact changes? That team owns it.
 - **"Also used by."** Each map row names the domains that depend on it, so the owner of the row knows who to tell.
 - **An ID is never reused.** A retired node keeps its row, marked retired, with where its content went.
@@ -71,3 +75,5 @@ And by reading:
 - Could a new session say what matters this week after reading only the hub and the focus page?
 - Does the focus page separate what **holds a goal** from what merely waits? A list of thirty open questions with no such split is noise.
 - Is any fact written in two places?
+- Did the owner approve the domains, the IDs and the split of each dense domain before the maps were filled? Their yes is a row in the decisions page.
+- Is there a row that was a guess between two places? It should have been a question.

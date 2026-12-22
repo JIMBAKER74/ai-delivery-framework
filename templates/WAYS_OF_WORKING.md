@@ -12,6 +12,8 @@
 
 **The hub:** [team], which owns [the shared index, the product page, the release gate].
 
+**Neighbours** *(parts someone else keeps; nothing is added inside them)*: [part]: [who decides for it]; its contract is `[file]`.
+
 ## Rules every team keeps
 
 - Another team's folder is not changed. A fault found there is told to that team.
@@ -24,5 +26,6 @@
 ## Between teams
 
 - **A fact another team uses:** when it changes, its owner tells each user: what changed, from what to what, and where the record is.
+- **A wait on another team:** the waiting team says so in a note the day the wait starts, and the other team tells it when the thing is published, finished or moved.
 - **A note** goes in `docs/notes/[FROM]_TO_[TO].md`: the situation first, then the one thing told or asked.
 - **Where two teams build against each other,** the contract is `[file]`.

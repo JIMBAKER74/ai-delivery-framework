@@ -4,6 +4,16 @@ Newest first. Each entry says what changed and what prompted it.
 
 ## Draft 0.1, December 2026
 
+- From three more teams' reviews (a live website kept by one team; a document project; a product with a hub, several repositories and one kept by someone else):
+  - **A team that waits says so.** An owner of a fact can tell only the users it knows about. The waiting team sends a note the day the wait starts, and the focus page has a place for waits on a team or an event.
+  - **A neighbour is not a team.** A part someone else keeps gets a contract and a named decider at the hub, and nothing added inside it.
+  - **Several projects with one owner and no hub:** a short shape of its own. A fact two projects publish has one home, which the owner names.
+  - **A hub names each repository's current branch,** and a copy pinned to a commit says so.
+  - **Moving a project:** credentials in a remote's address or an environment file are masked and not carried over. A list for retiring a second copy of a repository.
+  - **The knowledge base starts with the owner:** a few questions before anything is counted, the line each dense domain splits on, a blueprint the owner approves before maps are filled, mapping in batches, and asking instead of guessing between two places.
+  - **The release gate covers the papers:** the README and kb describe the thing as released, and build-only papers are archived.
+  - **The always-list has an example for a website.**
+  - **The check reads a round from anywhere in a heading,** and no longer counts older questions under a plain heading as the newest round's. Three layouts are kept as test files.
 - From the owner's review of the draft:
   - **It says what it is.** A framework: instructions for creating and running a project. It includes templates; it isn't one. Its status is "still being formalized". The evidence page is gone: the pages are offered as they are.
   - **Where a session starts.** Not from whichever instruction file an agent tool loads by itself: those rules assume one repository is one codebase, and they differ and change. The project's README points to the knowledge base, the knowledge base names and maps everything, and the first prompt names the files. A README template was added, and a check that the README points to the kb.

@@ -10,6 +10,8 @@ A team is **a scope, a folder, and its files**: its questions file, its part of 
 
 What a session knows that isn't in the team's files is lost when it ends. If a second team needs a fact, it's written into the knowledge base, not passed along in conversation.
 
+**A part of the product kept by someone else is a neighbour, not a team.** A library another person writes, a service another company runs, a repository whose owner isn't yours: nothing is added inside it, and it isn't given the starting files. The hub holds its contract, the notes to it, a row naming who decides for it, and a table of which of its files does the job of which of yours.
+
 ## When to split
 
 Stay with one agent until one of these is true:
@@ -41,6 +43,7 @@ Each split has a cost: more notes, more places for a decision to be missed. Don'
 - **A rule between teams is suspended only by the owner's decision, and the decision says until when:** who works in whose folder, who keeps that team's papers current meanwhile, and what ends it. When it ends, the team that takes the folder back does a takeover round (step 6 above).
 - **Teams don't assign each other work.** A request for work goes to the owner. A team may tell another a fact, ask it a question, or record a need in the contract.
 - **One fact, one home.** The team that has to change a fact when it changes owns it. Others link to it. The owner of a fact tells its users when it changes: what changed, from what to what, and where the record is.
+- **The team that waits says so, the day the wait starts.** It sends a note naming what it waits for and what it will do when that arrives. The other team adds it to "Also used by", and tells it when the thing is published, finished or moved, not only when a fact changes. An owner of a fact can tell only the users it knows about.
 - **A note says the situation first,** then the one thing asked or told, and whether an answer is needed. It goes in a file the other team reads at the start of a round ([template](../templates/TEAM_NOTES.md)), one file per direction, newest first. A message sent between sessions is a convenience; the file is the record.
 - **An item leaves the active notes by handshake:** one side marks it for archive, the other agrees or keeps it.
 - **Before building something a note sends to another team, read that team's file first.** Never change the shape of what was agreed without saying so.
@@ -70,3 +73,5 @@ A sub-agent is a helper a session starts for one task. It sees only its brief.
 - A team that took over a folder has a first-round page that says, part by part, where each was seen.
 - Every suspended rule has a decision row and an end.
 - Every script that reaches into another team's folder or product is named in a contract or a map row.
+- Every placeholder in the delivered thing ("coming soon", "to be announced") has a row under "Waiting on another team or an event" on the focus page. Search the delivered thing for the words.
+- Every repository and service in the teams table names who decides for it, and no round changed a file in one the owner doesn't direct.

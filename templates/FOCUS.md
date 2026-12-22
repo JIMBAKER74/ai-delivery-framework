@@ -20,6 +20,14 @@
 
 **These don't hold a goal:** [how many, and that each stands on its default.]
 
+## Waiting on another team or an event
+
+*A wait is told to whoever has the thing, the day it starts. Each placeholder in what's delivered ("coming soon") has a row here.*
+
+| What we wait for | Who has it | Told them when, and where | What we do the day it comes |
+|---|---|---|---|
+| [the thing] | [team, person or event] | [date; the note or message] | [the change, and where] |
+
 ## Each team, now
 
 **[Team]** ([its folder]; asks the owner in [its questions file])

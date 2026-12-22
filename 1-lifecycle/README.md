@@ -14,7 +14,7 @@ The phases apply to each **product** (or each deliverable in a document project)
 | **2. Prototype** | The cheapest version that shows the idea working. Requirements are still moving | The owner has used it, or read it. Every piece is marked **required** or **under consideration**. What was learned is in the product page |
 | **3. Estimate** | The work is split by product and feature, and each piece gets points | Every required piece has an estimate. The owner has cut or kept each piece under consideration. If there's a date, it's the owner's |
 | **4. Build** | Rounds of work. Answers become rules; rules get checks | Every required piece is seen working by someone other than the agent that built it. No open question holds the release |
-| **5. Release** | The checklist, in the order it can be done. Submission, review, publication | It's live where it was meant to be, and the first sign of real use has been seen arriving |
+| **5. Release** | The checklist, in the order it can be done. Submission, review, publication | It's live where it was meant to be, and the first sign of real use has been seen arriving. The README's first paragraph and the kb describe the thing as released, and papers that served only the build are moved to an archive |
 | **6. Operate** | Updates, faults, what the data shows | (It doesn't leave. Each update goes back through 3 to 5) |
 
 For a document project the same phases read: gather and ask · a first draft or outline · plan the pieces · write and review · publish · correct and update ([adapt](../adapt/software-and-documents.md)).
@@ -38,3 +38,4 @@ For a document project the same phases read: gather and ask · a first draft or 
 - No piece of work in the build phase lacks an estimate.
 - Nothing is in release with an open question marked as holding it.
 - The last gate passed has the owner's yes written in `kb/DECISIONS.md`.
+- After each release, read the README's first paragraph beside the delivered thing. Does it describe what is live, or what was planned?

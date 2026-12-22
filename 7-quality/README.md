@@ -18,7 +18,7 @@ Make "done" mean the same thing to the owner and the agent, and keep the few thi
 
 ## The always-list
 
-The owner writes, before any design, the short list of what the product must always have. For an app that has to earn, that's usually: usage analytics, crash reports and logs that reach the owner, and income. For a document project: nothing published without the owner's yes, and facts taken from a verified record.
+The owner writes, before any design, the short list of what the product must always have. For an app that has to earn, that's usually: usage analytics, crash reports and logs that reach the owner, and income. For a website: usage analytics, seen arriving; one answer for each fact, the same on every page; and the addresses and files others depend on keep answering. For a document project: nothing published without the owner's yes, and facts taken from a verified record. These are examples. The list is the owner's.
 
 - It sits in `docs/PRODUCT.md` and in `AGENTS.md`, and at the top of every brief to a sub-agent.
 - It's checked in the delivered thing, every release, and confirmed working afterwards by something seen arriving.
