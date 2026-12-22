@@ -1,3 +1,4 @@
 # Team feedback: what a team writes that is not for publishing. Never committed.
 # What it is for and how it is kept: README.md, "Team feedback".
 team_feedback/
+__pycache__/

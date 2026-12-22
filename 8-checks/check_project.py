@@ -166,7 +166,26 @@ def any_head():
 def long_enough(text):
     """True when a file holds enough that reading nothing from it is a fault, not an empty start."""
     return len([l for l in text.splitlines() if l.strip()]) > 20
-ROUND_HEAD = re.compile(r"^#{1,3}\s+Round\s+(\d+)", re.I)
+# A round is named by a heading of the first three levels that has "Round N" anywhere in it:
+# "## Round 12" and "## New questions (Round 12)" both do. The round lasts until the next heading
+# at that level or above. One with no round number ends it: what follows is "round not known".
+ROUND_HEAD = re.compile(r"^(#{1,3})\s+(?:.*?\b)?Round\s+(\d+)", re.I)
+HEADING = re.compile(r"^(#{1,6})\s+\S")
+
+
+def line_rounds(lines, is_question):
+    """The round each line is in (None where it isn't known), and the round numbers in order."""
+    per_line, rounds, current, level = [], [], None, None
+    for line in lines:
+        if not is_question(line):
+            r, h = ROUND_HEAD.match(line), HEADING.match(line)
+            if r:
+                current, level = int(r.group(2)), len(r.group(1))
+                rounds.append(current)
+            elif h and level is not None and len(h.group(1)) <= level:
+                current = None
+        per_line.append(current)
+    return per_line, rounds
 RESPONSE = re.compile(r"^\*\*Response:\**\s*(.*)$")
 WRONG_MARKERS = re.compile(r"^\*\*(Answer|Reponse|Responce|Reply|Response\*\*:|Resp)\b", re.I)
 
@@ -176,11 +195,9 @@ def parse_questions(path):
     text = re.sub(r"<!--.*?-->", "", read(path), flags=re.S)
     questions, rounds, current_round, block = [], [], None, None
     Q_HEAD, ANY_HEAD = q_head(), any_head()
-    for line in text.splitlines():
-        r = ROUND_HEAD.match(line)
-        if r:
-            current_round = int(r.group(1))
-            rounds.append(current_round)
+    lines = text.splitlines()
+    per_line, rounds = line_rounds(lines, Q_HEAD.match)
+    for line, current_round in zip(lines, per_line):
         q = Q_HEAD.match(line)
         if q:
             block = {"id": q.group(1), "round": current_round, "lines": [line]}
@@ -225,11 +242,9 @@ def check_questions(root, questions, since=None):
         raw = read(path)
         if not qs and long_enough(raw):
             unread.append(rel)
-        line_round = None
-        for n, line in enumerate(raw.splitlines(), 1):
-            r = ROUND_HEAD.match(line)
-            if r:
-                line_round = int(r.group(1))
+        raw_lines = raw.splitlines()
+        raw_rounds, _ = line_rounds(raw_lines, q_head().match)
+        for n, (line, line_round) in enumerate(zip(raw_lines, raw_rounds), 1):
             if since is not None and (line_round is None or line_round < since):
                 continue
             if WRONG_MARKERS.match(line):
@@ -259,7 +274,8 @@ def check_questions(root, questions, since=None):
         if total == 0:
             return
     if older:
-        report("NOTE", "questions-before-adoption", f"{older} question(s) from before Round {since} were counted and not checked")
+        report("NOTE", "questions-before-adoption", f"{older} question(s) from before Round {since}, or under a heading "
+               "with no round number, were counted and not checked")
     if total == 0:
         report("NOTE", "questions-shaped", "no questions yet" if not older else f"no questions yet from Round {since} on")
         return
@@ -280,6 +296,9 @@ def check_questions(root, questions, since=None):
     if open_now:
         rounds_back = sorted({r for _, r in open_now if r is not None})
         span = f"; they go back to Round {rounds_back[0]}" if rounds_back else ""
+        unknown = sum(1 for _, r in open_now if r is None)
+        if unknown and rounds_back:
+            span += f", and {unknown} are under a heading with no round number (round not known)"
         report("NOTE", "open-questions", f"{len(open_now)} of {total} questions are open{span}. "
                "Read them through with the owner when that's too many for this project")
     else:
