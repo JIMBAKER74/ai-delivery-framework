@@ -60,4 +60,4 @@ What was believed, what was true, how it was found, and the rule from then on. A
 <a id="p12"></a>
 ### P12. Grow the structure; don't install it
 
-Start with the fewest files that work. Add a file, a team or a check when a failure shows the need, and say which failure. → [0-start](0-start/README.md), [1-lifecycle](1-lifecycle/README.md)
+Start with the fewest files that work. Add a file, a team, a check or a tool when a failure shows the need, and say which failure. → [0-start](0-start/README.md), [1-lifecycle](1-lifecycle/README.md), [tools and scale](adapt/tools-and-scale.md)

@@ -34,6 +34,9 @@ More rules:
 - **An answer is kept word for word** and never edited. An answer given in conversation is written into the file that round, marked *(from chat)*.
 - **A concern is different from a question.** It says what would happen, what would be done about it, and by when. A concern that can't be acted on yet becomes a checklist row with what it depends on; it doesn't sit in the questions file reading as urgent.
 - **Newest round on top.** Answered items move down, so the top of the file is what's open.
+- **A question or a concern is never put in a table.** The owner may answer in the file as plain text, and each one needs its own place for the answer, however short the answer is expected to be.
+- **A choice between tools, structures or ways of working starts with the needs:** who needs what, and why, in the owner's words where they gave them. Then the options against those needs, then the pick. Two options and a pick isn't enough. Ask what the present set-up was for before proposing to replace it: it usually had a reason.
+- **A list of needs or requirements is the agent's reading until the owner has answered each one.** Send it back as a list with a place for an answer under each.
 - **Old open questions are reviewed, not expired.** Now and then, read the open ones through with the owner. Each is answered, asked again in today's terms, or marked obsolete with the reason. Whether a question is obsolete takes a read of it: its age doesn't decide, and how long is too long differs by project.
 
 ## Decisions

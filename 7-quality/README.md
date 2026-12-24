@@ -27,6 +27,16 @@ The owner writes, before any design, the short list of what the product must alw
 - Something missing is a gap, said by name the round it's found. A gap is never written down as a rule.
 - **An item that seems not to apply to one product is still listed for it,** with what stands in its place and who said so, or "not decided" and the question's number. "Not applicable" is the agent's reading until the owner says it.
 
+**The list can differ by the kind of product, and the owner says which kind each one is.** One owner's, as an example:
+
+| Kind of product | Usage analytics | Crash or error reports | Income |
+|---|---|---|---|
+| A public product that has to earn | yes | yes | yes |
+| A company's own public website | yes | yes | none of its own, and no ads: its income is the products it presents |
+| An internal tool | lighter, the more so when it's small | yes | never |
+
+The kind is written in the product page beside the phase, so the list for a product isn't argued again each round.
+
 An agent tuned toward caution reads every rule at its strictest and will take out what a project needs and call it compliance. This list is what stops that.
 
 ## Facts and guesswork

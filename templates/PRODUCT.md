@@ -10,9 +10,9 @@
 
 *Each thing that ships or is published on its own, with its lifecycle phase: discover, prototype, estimate, build, release, operate.*
 
-| Product | What it is | Phase | Passed its last gate | Where the owner sees it |
-|---|---|---|---|---|
-| [name] | [one line] | [phase] | [date, and the row in `kb/DECISIONS.md`] | [a device, an address or a staged copy; how new it is; who keeps it up] |
+| Product | What it is | Kind | Phase | Passed its last gate | Where the owner sees it |
+|---|---|---|---|---|---|
+| [name] | [one line] | [a public product that has to earn; a company's own website; an internal tool; or your own kind] | [phase] | [date, and the row in `kb/DECISIONS.md`] | [a device, an address or a staged copy; how new it is; who keeps it up] |
 
 ## What it must always have
 

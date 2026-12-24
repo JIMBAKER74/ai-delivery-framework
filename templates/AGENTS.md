@@ -9,18 +9,23 @@ Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name]
 1. Read `kb/KB_INDEX.md`, then `kb/FOCUS.md`.
 2. Read the newest ten entries of `kb/LESSONS.md`.
 3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:**. The owner sometimes answers without saying so.
-4. If the owner hasn't said which team you are, and this project has teams, ask before you work.
+4. If the project has `kb/CREDENTIALS.md`, read it before you run a command: it says where credentials are kept, so you know what not to print.
+5. If the owner hasn't said which team you are, and this project has teams, ask before you work.
 
-## Always: what this project must always have
+## Ground rules
 
-*The owner writes this list. No agent drafts it, and no agent removes or weakens an item on its own reading of any rule. If you see a conflict, ask, with the cost of removing beside the risk of keeping, and keep the item while the question waits.*
+*What the owner and the agents on this project have agreed to hold to. They bind the people and the agents alike. They are the owner's: on a new project the owner writes them first; on a running one they gather from the owner's answers, each with where it was said, and the owner reviews them. Where a project has several repositories, each line says whether it governs the whole product or this part, and a product-wide line has its one home at the hub.*
+
+### Always: what this project must always have
+
+*No agent drafts this list, and no agent removes or weakens an item on its own reading of any rule. If you see a conflict, ask, with the cost of removing beside the risk of keeping, and keep the item while the question waits.*
 
 - [item]
 - [item]
 
-## Never
+### Never
 
-*The owner writes this list too.*
+*The owner's list too.*
 
 - No secret, key or password in any tracked file, and none printed into a report or a conversation. A remote's address and an environment file can hold one: mask before printing.
 - Nothing published, submitted or sent outside the project, and nothing pushed to a public place, without the owner's yes in that round. A push to the project's own private remote follows the owner's standing rule, if there is one, quoted in `kb/DECISIONS.md`.
@@ -54,6 +59,7 @@ Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name]
 - The built thing, its checks and its papers change in the same round.
 - When the owner decides something, change every paper that says otherwise in the same round.
 - When a file or folder is created, moved or retired, change its map row in the same round.
+- Work is on a branch that is pushed to the project's own remote the day it's made. A worktree, a local branch or a stash is never the only place a change lives. (A public place still needs the owner's yes.)
 
 ## Reporting
 

@@ -25,7 +25,7 @@ Let the owner see what the work will take before it starts, see scope growing wh
 ## What's kept apart from points
 
 - **Waiting:** a review, the owner's answer, a device. Recorded separately, so a late date isn't read as a bad estimate.
-- **Time and tokens,** once per release and per product: the owner's time, the agents' time, and the agents' tokens, from the session records. Tokens are a fair measure of agent effort for comparing products or projects. They aren't converted into hours.
+- **Time and tokens,** once per release and per product: the owner's time, the agents' time, and the agents' tokens, from the session records. Tokens are a fair measure of agent effort for comparing products or projects. They aren't converted into hours. The session records are on one machine and in the agent tool's own format: find out where yours are and how long they're kept, because an actual that is counted from them is worth more than one that is remembered ([tools and scale](../adapt/tools-and-scale.md)).
 
 ## Set it up
 

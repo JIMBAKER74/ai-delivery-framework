@@ -29,6 +29,9 @@ A product with separately built parts: apps, a server, a website, each in its ow
 
 - **Add:** a **hub repository** that holds the papers no single codebase owns: the product page, the cross-team index, the contracts, the release gate, the notes between teams. The code repositories sit beside it or inside it as their own repositories. A hub team owns it.
 - **For each repository, the hub's index names the branch that holds the current truth.** A copy inside the hub that is pinned to a commit says so in its row, with the date of the pin. A pinned copy can be months behind the branch where the work is, and nothing in it says so.
+- **A pin can be on purpose: the product team's statement of what is released.** If it is, say so. It then moves only in a hub commit that does nothing else and adds a row to the release record, and a checkout that has left its pin is a question for the product team (should the pin move?), not a fault.
+- **Say which branch is the release, and how work reaches it.** A main branch that isn't the release, and nobody having said so, is a common cause of two teams meaning different things by "current".
+- **Where the product's output is data that decisions are made from, a release is the build that made the data,** with the code, the settings and the inputs it used. The pinned commits are one part of that record.
 - **A repository someone else keeps is a neighbour** ([3-teams](../3-teams/README.md)): the hub holds its contract and who decides for it, and nothing is added inside it.
 - **Each code repository the owner directs** carries its own `AGENTS.md`, its own always-list and its own kb, so it's complete if opened alone. It doesn't rely on anything being loaded from the hub.
 - **Which of the nine starting files each repository keeps:**
@@ -104,5 +107,6 @@ The hub (or the one agent, at shape 1) re-reads this page when a new team or rep
 - Search the project for whole paths to a neighbour: are the hits in one file per repository?
 - For each repository the hub names: is the copy you'd open on the branch the index says holds the truth?
 - For a retired copy: does the round's record list what it held that no remote had, and where each went?
+- Is any work on one machine only: a commit no remote has, a changed file in a worktree, a stash? The check script lists them (`work-on-one-machine`).
 - Search the round's record for the shape of a token or a password. There should be none.
 - Pick one fact that two of the owner's projects publish: can each say where it's kept?

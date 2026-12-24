@@ -4,6 +4,17 @@ Newest first. Each entry says what changed and what prompted it.
 
 ## Draft 0.1, December 2026
 
+- From the owner's request, and a product team's second and third rounds of review:
+  - **Tools and scale:** a page on the delivery record (what was said, decided, changed and what it cost, and the links between them), six questions a project should be able to answer, and four ways to keep the record: by hand, with small scripts, with tools that exist, with one tool. What decides the level is scale, where the people are, and how much the owner wants to know. A tool helps; the framework doesn't depend on one.
+  - **Ground rules:** the Always and Never lists are agreements that bind people and agents alike. On a running project they gather from the owner's answers.
+  - **The always-list can differ by the kind of product,** with one owner's as an example: a public product that has to earn, a company's own website, an internal tool.
+  - **Work is where the owner can see it:** on a branch pushed the day it's made. The check lists work that is on one machine only.
+  - **Credentials by name:** a page that lists each one and where it's kept, never the value, read before any command is run.
+  - **A hub's pin can be a statement of the release,** and for a product whose output is data, the release is the build that made the data.
+  - **Whose a repository is, is asked,** not read from its history.
+  - **A choice between tools starts with the needs,** and a list of needs is the agent's reading until the owner has answered each.
+  - **A question or a concern is never put in a table.** The check fails one that is.
+  - **A regulated product:** a first page.
 - From three more teams' reviews (a live website kept by one team; a document project; a product with a hub, several repositories and one kept by someone else):
   - **A team that waits says so.** An owner of a fact can tell only the users it knows about. The waiting team sends a note the day the wait starts, and the focus page has a place for waits on a team or an event.
   - **A neighbour is not a team.** A part someone else keeps gets a contract and a named decider at the hub, and nothing added inside it.

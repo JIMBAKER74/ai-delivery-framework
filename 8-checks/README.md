@@ -26,6 +26,7 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `agent-file-is-a-map` | The agent's instructions name the framework version and the owner has written the Always list. It also prints the file's length, as a note: a map that has grown into a manual stops being read, and how long is too long is yours to judge | [0-start](../0-start/README.md) |
 | `questions-shaped` | Every open question has a `Question:` line and a default | [5-decisions](../5-decisions/README.md) |
 | `one-answer-marker` | Every question has exactly one `**Response:**` line, and no other spelling is used | [5-decisions](../5-decisions/README.md) |
+| `questions-not-in-tables` | No question or concern is asked in a table row: the owner may answer in the file as plain text, and each needs its own place for the answer | [5-decisions](../5-decisions/README.md) |
 | `open-is-marked-open` | *(a note)* Unanswered questions read `_(open)_`, not a bare marker | [5-decisions](../5-decisions/README.md) |
 | `open-questions` | *(a note)* How many questions are open and how far back they go. It never fails: whether an old question is obsolete takes a read of it, and how many is too many is the project's call | [5-decisions](../5-decisions/README.md) |
 | `ledger-kept` | The ledger has rows; each has a product and points, never hours or days; every shipped piece has an actual | [6-effort](../6-effort/README.md) |
@@ -34,6 +35,7 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `focus-is-current` | The focus page is as new as the newest questions file | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `lessons-shaped` | The newest lessons say how each was found and what changed | [5-decisions](../5-decisions/README.md) |
 | `one-owner-per-folder` | No folder is owned by two teams | [3-teams](../3-teams/README.md) |
+| `work-on-one-machine` | *(a note)* In a git repository: commits no remote has, files changed and not committed in this folder or any worktree, and stashes. It fetches nothing, so it is as of the last fetch, and it never prints a remote's address | [2-ways-of-working](../2-ways-of-working/README.md) |
 
 **What the script can't see:** whether an answer given in conversation reached the file; whether a rule quotes the owner exactly; whether a ticked box was really seen; whether the report said what it depended on. Those are read by a person, or tested with an eval.
 

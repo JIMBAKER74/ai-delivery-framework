@@ -26,12 +26,15 @@
 | **Rule** | A numbered statement of how the product must behave, quoting the owner | [5-decisions](5-decisions/README.md) |
 | **Assumption** | What the agent supplied when a requirement left a gap, logged when it's made | [5-decisions](5-decisions/README.md) |
 | **Lesson** | A mistake worth remembering, with the rule it left and the next case it should change | [5-decisions](5-decisions/README.md) |
+| **Ground rules** | What the owner and the agents have agreed to hold to: the Always and Never lists. They bind people and agents alike, and they are the owner's | [0-start](0-start/README.md) |
 | **Always-list** | The owner's short list of what the product must always have. No agent removes an item | [7-quality](7-quality/README.md) |
 | **Done means seen** | A thing is done when it was seen working in its delivered form, and the report says where | [7-quality](7-quality/README.md) |
 | **Fact / guesswork** | What happened to this project, against a reading, an article, or what the model believes | [7-quality](7-quality/README.md) |
 | **Points** | Units of effort on the project's own relative scale. Never hours or days | [6-effort](6-effort/README.md) |
 | **Ledger** | The table of estimates and actuals, by product and feature | [6-effort](6-effort/README.md) |
 | **Unplanned share** | The part of delivered points that was in no estimate | [6-effort](6-effort/README.md) |
+| **Delivery record** | What was said, what was decided and required, what was changed and what it cost, with the links between them. Files, scripts or a tool can keep it | [adapt](adapt/tools-and-scale.md) |
+| **Neighbour** | A part of the product that someone else keeps. It gets a contract and a named decider, and nothing added inside it | [3-teams](3-teams/README.md) |
 | **File check** | A script that reads the project's files and says whether they're being kept | [8-checks](8-checks/README.md) |
 | **Eval** | A situation put to the agent that can be replayed, a grader for what it writes, and a pass rate that's run again when something changes | [9-evals](9-evals/README.md) |
 | **Case, grader, run** | The three parts of an eval: the situation and its files; the script or rubric that marks the answer; one attempt, recorded | [9-evals](9-evals/README.md) |

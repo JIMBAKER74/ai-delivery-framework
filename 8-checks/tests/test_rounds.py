@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The check script's reading of rounds, tried on three layouts from running projects.
+"""The check script's reading of questions files, tried on layouts from running projects.
 
     python3 8-checks/tests/test_rounds.py
 
@@ -21,6 +21,11 @@ CASES = [
 ]
 
 failed = 0
+# A question or a concern asked in a table row is found; a table that only mentions one is not.
+rows = [n for n, line in enumerate(open(os.path.join(HERE, "asked-in-a-table.md")), 1) if c.ASKED_IN_TABLE().match(line)]
+ok = rows == [9, 10]
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "asked-in-a-table.md" + ("" if ok else f": found rows {rows}, wanted [9, 10]"))
 for name, want, want_rounds in CASES:
     questions, rounds = c.parse_questions(os.path.join(HERE, name))
     got = {q["id"]: q["round"] for q in questions}

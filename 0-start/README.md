@@ -34,7 +34,7 @@ Get a project to the point where an agent can work in it across many sessions wi
 
    `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
 
-2. **Write the two lists in `AGENTS.md` yourself, before the agent reads anything else.** They're the only part the agent must not draft, and requirements written before them can already have ruled an item out.
+2. **Write the ground rules in `AGENTS.md` yourself, before the agent reads anything else:** two lists, Always and Never. They are agreements more than orders: what you and the agents hold to, and they bind both. They're the only part the agent must not draft, and requirements written before them can already have ruled an item out. They grow: most ground rules come out of later answers, and you review the list when one is added.
    - **Always:** what the product must always have. For an app that has to earn: usage analytics, crash reports that reach you, and income. For a website: usage analytics, seen arriving; one answer for each fact, the same on every page; and the addresses and files others depend on keep answering. For a document project: nothing published without your yes, and your facts taken from a verified record.
    - **Never:** secrets in tracked files or printed into a report, anything sent or published without your yes, changes to what another team owns.
 
@@ -71,6 +71,8 @@ Add a piece when the failure it prevents shows up. Not before.
 | When this happens | Add this | Page |
 |---|---|---|
 | An answer settles how the product behaves | A numbered rule that quotes you, in `kb/rules/` | [5-decisions](../5-decisions/README.md) |
+| The project meets its first key, token or password | A page of credentials by name, never the value, read before any command is run | [template](../templates/CREDENTIALS.md) |
+| Keeping the record by hand costs more than it gives, or a second machine or person joins | Scripts first, then a tool | [adapt: tools and scale](../adapt/tools-and-scale.md) |
 | You can't find things, or a folder passes about 15 files | A map in `kb/maps/`, and an index in the folder | [4-knowledge-base](../4-knowledge-base/README.md) |
 | A second agent builds another part | A team for each part, and a contract between them | [3-teams](../3-teams/README.md) |
 | A release or a publication is coming | A checklist in the order it can be done | [7-quality](../7-quality/README.md) |

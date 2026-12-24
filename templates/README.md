@@ -21,6 +21,7 @@ The files to copy. Each holds its shape and nothing else: replace the bracketed 
 | [TEAM_NOTES.md](TEAM_NOTES.md) | `docs/notes/<FROM>_TO_<TO>.md` | The second team | [3-teams](../3-teams/README.md) |
 | [CONTRACT.md](CONTRACT.md) | where both teams read it | Two teams build against each other | [3-teams](../3-teams/README.md) |
 | [ROUNDS.md](ROUNDS.md) | `docs/` | Reports grow long, or the second team | [2-ways-of-working](../2-ways-of-working/README.md) |
+| [CREDENTIALS.md](CREDENTIALS.md) | `kb/CREDENTIALS.md` | The first key or token the project meets | [0-start](../0-start/README.md) |
 | [EVAL_CASE.md](EVAL_CASE.md) | `evals/cases/<name>/CASE.md` | A lesson worth testing for | [9-evals](../9-evals/README.md) |
 | [EVAL_RESULTS.md](EVAL_RESULTS.md) | `evals/RESULTS.md` | The first eval case | [9-evals](../9-evals/README.md) |
 | [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) | `docs/` | A release or publication is in sight | [7-quality](../7-quality/README.md) |

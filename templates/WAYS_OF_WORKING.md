@@ -12,7 +12,7 @@
 
 **The hub:** [team], which owns [the shared index, the product page, the release gate].
 
-**Neighbours** *(parts someone else keeps; nothing is added inside them)*: [part]: [who decides for it]; its contract is `[file]`.
+**Neighbours** *(parts someone else keeps; nothing is added inside them)*: [part]: [who decides for it, in the owner's words, with the date]; its contract is `[file]`.
 
 ## Rules every team keeps
 
@@ -21,6 +21,7 @@
 - A question for the owner goes in the team's own questions file.
 - Nothing published, submitted or sent outside the project, and nothing pushed to a public place, without the owner's yes in that round. A push to the project's own private remote follows the owner's standing rule, if there is one, quoted in `kb/DECISIONS.md`.
 - Teams don't assign each other work. A request for work goes to the owner.
+- Work is on a branch that is pushed the day it's made. Which branch is the release, and how work reaches it: [the owner's rule].
 - [project-specific rule]
 
 ## Between teams

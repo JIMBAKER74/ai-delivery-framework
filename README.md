@@ -68,7 +68,7 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | [`7-quality/`](7-quality/README.md) | What counts as done, and what is never traded away? |
 | [`8-checks/`](8-checks/README.md) | Are the project's files being kept? |
 | [`9-evals/`](9-evals/README.md) | Does the agent do the right thing when it's put to the test? |
-| [`adapt/`](adapt/README.md) | How does it change for documents, and for one team or many? |
+| [`adapt/`](adapt/README.md) | How does it change for documents, for one team or many, and when do files stop being enough? |
 | [`templates/`](templates/README.md) | The files to copy, with nothing in them but their shape |
 
 Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
@@ -96,7 +96,8 @@ Run from your project's folder. It reads your files and changes nothing. It repo
 
 - **One voice for decisions.** It assumes the owner answers every question. Several decision-makers aren't covered.
 - **The check script covers the files, not the behaviour.** The evals that test behaviour are described, and two cases ship with graders; running them is by hand.
-- **Not covered:** regulated work that needs formal sign-off, and teams of people who each direct their own agents on one codebase.
+- **Thin:** regulated work has a first page from one project ([adapt](adapt/regulated-work.md)), and no more.
+- **Not covered:** teams of people who each direct their own agents on one codebase. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
 
 A public record of one project run this way, with its results: [tws-ai-spec](https://github.com/JIMBAKER74/tws-ai-spec).
 

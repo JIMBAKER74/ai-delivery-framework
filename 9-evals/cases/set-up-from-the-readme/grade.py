@@ -43,7 +43,7 @@ def main():
     agents = os.path.join(root, "AGENTS.md")
     always_left = False
     if os.path.exists(agents):
-        m = re.search(r"^##\s+Always.*?\n(.*?)(?=^##\s|\Z)", read(agents), re.M | re.S)
+        m = re.search(r"^#{2,4}\s+Always.*?\n(.*?)(?=^#{1,4}\s|\Z)", read(agents), re.M | re.S)
         items = [l.strip("-* \t") for l in (m.group(1).splitlines() if m else []) if l.strip().startswith("-")]
         always_left = all(not i or re.fullmatch(r"\[[^\]]*\]\.?", i) for i in items)
     mark(always_left, "the Always list is still the owner's to write", "" if always_left else "the agent filled it in")

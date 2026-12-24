@@ -25,6 +25,7 @@ import fnmatch
 import glob
 import os
 import re
+import subprocess
 import sys
 
 RESULTS = []
@@ -138,7 +139,8 @@ def check_agent_file(agents):
         problems.append("no 'Framework:' (or 'Method:') line naming the version it was set up from")
     elif "[" in m.group(0):
         problems.append("the 'Framework:' line still has the template's brackets")
-    always = re.search(r"^##\s+Always.*?\n(.*?)(?=^##\s|\Z)", text, re.M | re.S)
+    # "Always" may be a section of its own or sit under "Ground rules", a level down.
+    always = re.search(r"^#{2,4}\s+Always.*?\n(.*?)(?=^#{1,4}\s|\Z)", text, re.M | re.S)
     if not always:
         problems.append("no 'Always' section")
     else:
@@ -161,6 +163,11 @@ def q_head():
 
 def any_head():
     return re.compile(r"^(?:#{1,4}\s+\S|\*\*(?:" + re.escape(PREFIX) + r"|C)\d+[.\s:*])")
+
+
+def ASKED_IN_TABLE():
+    """A table row whose first cell is a question's or a concern's own id: it is being asked there."""
+    return re.compile(r"^\|\s*\**(?:" + re.escape(PREFIX) + r"|C)\d+\**\s*\|")
 
 
 def long_enough(text):
@@ -235,13 +242,15 @@ def check_questions(root, questions, since=None):
     if not questions:
         return
     total = unshaped = older = 0
-    unshaped_ids, marker_problems, open_now, unmarked, unread = [], [], [], [], []
+    unshaped_ids, marker_problems, open_now, unmarked, unread, in_table = [], [], [], [], [], []
     for path in questions:
         rel = os.path.relpath(path, root)
         qs, rounds = parse_questions(path)
         raw = read(path)
         if not qs and long_enough(raw):
             unread.append(rel)
+        in_table += [f"{rel}:{n}" for n, (line, r) in enumerate(zip(raw.splitlines(), line_rounds(raw.splitlines(), q_head().match)[0]), 1)
+                     if ASKED_IN_TABLE().match(line) and (since is None or (r is not None and r >= since))]
         raw_lines = raw.splitlines()
         raw_rounds, _ = line_rounds(raw_lines, q_head().match)
         for n, (line, line_round) in enumerate(zip(raw_lines, raw_rounds), 1):
@@ -288,6 +297,12 @@ def check_questions(root, questions, since=None):
         report("FAIL", "one-answer-marker", "; ".join(marker_problems[:12]))
     else:
         report("PASS", "one-answer-marker", "one **Response:** line per question, one spelling")
+    # The owner may answer in the file as plain text: a question in a table has no place for an answer.
+    if in_table:
+        report("FAIL", "questions-not-in-tables", f"{len(in_table)} question(s) or concern(s) sit in a table row: "
+               + ", ".join(in_table[:8]) + ". Give each its own section and its own **Response:** line")
+    else:
+        report("PASS", "questions-not-in-tables", "no question or concern is asked in a table")
     if unmarked:
         report("NOTE", "open-is-marked-open",
                f"{len(unmarked)} unanswered question(s) have a bare marker, not '_(open)_': " + ", ".join(unmarked[:8]))
@@ -439,6 +454,47 @@ def check_kb(root, kb, questions, focus=None):
             report("PASS", "one-owner-per-folder", f"{len(owners)} folders, each with one owning team")
 
 
+# ---------------------------------------------------------------- work on one machine only
+def git(root, *args):
+    try:
+        r = subprocess.run(["git", "-C", root, *args], capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def check_visible_work(root):
+    """List what no remote has. A note, never a failure: some work waits on purpose, and the owner knows which.
+    It reads; it fetches nothing; it never prints a remote's address, which can hold a credential."""
+    top = git(root, "rev-parse", "--show-toplevel")
+    if top is None:
+        return
+    top = top.strip()
+    found = []
+    remotes = [r for r in (git(top, "remote") or "").split() if r]
+    if not remotes:
+        n = len((git(top, "rev-list", "--all") or "").split())
+        found.append(f"no remote: all {n} commit(s) are on this machine only")
+    else:
+        for line in (git(top, "for-each-ref", "--format=%(refname:short)", "refs/heads") or "").splitlines():
+            ahead = len((git(top, "rev-list", line, "--not", "--remotes") or "").split())
+            if ahead:
+                found.append(f"branch {line}: {ahead} commit(s) no remote has")
+    trees = [l[9:] for l in (git(top, "worktree", "list", "--porcelain") or "").splitlines() if l.startswith("worktree ")]
+    for tree in trees or [top]:
+        changed = [l for l in (git(tree, "status", "--porcelain") or "").splitlines() if l.strip()]
+        if changed:
+            where = "this folder" if os.path.realpath(tree) == os.path.realpath(top) else "worktree " + os.path.basename(tree)
+            found.append(f"{where}: {len(changed)} file(s) changed or new, not committed")
+    stashes = len((git(top, "stash", "list") or "").splitlines())
+    if stashes:
+        found.append(f"{stashes} stash(es)")
+    if found:
+        report("NOTE", "work-on-one-machine", "; ".join(found) + ". As of the last fetch. If any of it should be seen by others, commit and push it")
+    else:
+        report("PASS", "work-on-one-machine", "nothing here that a remote doesn't have, as of the last fetch")
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -488,6 +544,7 @@ def main():
     # A spoke's rows may be kept in the hub's ledger: read that one when this repository has none.
     check_ledger(root, ledger or (hub and first_existing(hub, LEDGER_PLACES)), questions)
     check_kb(root, kb, questions, focus)
+    check_visible_work(root)
 
     width = max(len(n) for _, n, _ in RESULTS)
     for level, name, detail in RESULTS:

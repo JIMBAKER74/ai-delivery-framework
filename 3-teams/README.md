@@ -10,7 +10,7 @@ A team is **a scope, a folder, and its files**: its questions file, its part of 
 
 What a session knows that isn't in the team's files is lost when it ends. If a second team needs a fact, it's written into the knowledge base, not passed along in conversation.
 
-**A part of the product kept by someone else is a neighbour, not a team.** A library another person writes, a service another company runs, a repository whose owner isn't yours: nothing is added inside it, and it isn't given the starting files. The hub holds its contract, the notes to it, a row naming who decides for it, and a table of which of its files does the job of which of yours.
+**A part of the product kept by someone else is a neighbour, not a team.** A library another person writes, a service another company runs, a repository whose owner isn't yours: nothing is added inside it, and it isn't given the starting files. The hub holds its contract, the notes to it, a row naming who decides for it, and a table of which of its files does the job of which of yours. **Whose a repository is, is asked.** The names on its commits and the address it was copied from don't say who decides for it.
 
 ## When to split
 
@@ -32,7 +32,7 @@ Each split has a cost: more notes, more places for a decision to be missed. Don'
 3. **Give each team its own questions file,** with its own number series, and its own kb folder with the same parts as every other team's.
 4. **The owner's first message to a session names its team.** A session that isn't sure asks before it works.
 5. **Where two teams build against each other, write the contract** ([template](../templates/CONTRACT.md)): what each side provides, in enough detail to build against. Once a need is written there, assume the other side will do it.
-6. **When a team takes over a folder someone else has been changing, its first round builds nothing new.** It runs the thing, and writes where each part stands as seen, what it couldn't confirm, and what the papers say that the thing doesn't do. A session forked or continued from another team's conversation says in its first report which team it is now. What it remembers of the other team's work is that team's, to be read in the files.
+6. **When a team takes over a folder someone else has been changing, its first round builds nothing new.** It writes first who decides for the folder, in the owner's words. Then it runs the thing, and writes where each part stands as seen, what it couldn't confirm, and what the papers say that the thing doesn't do. A session forked or continued from another team's conversation says in its first report which team it is now. What it remembers of the other team's work is that team's, to be read in the files.
 
 ## The rules between teams
 
@@ -74,4 +74,4 @@ A sub-agent is a helper a session starts for one task. It sees only its brief.
 - Every suspended rule has a decision row and an end.
 - Every script that reaches into another team's folder or product is named in a contract or a map row.
 - Every placeholder in the delivered thing ("coming soon", "to be announced") has a row under "Waiting on another team or an event" on the focus page. Search the delivered thing for the words.
-- Every repository and service in the teams table names who decides for it, and no round changed a file in one the owner doesn't direct.
+- Every repository and service in the teams table names who decides for it, in the owner's words with a date and never "as read from the history", and no round changed a file in one the owner doesn't direct.

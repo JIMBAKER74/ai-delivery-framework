@@ -21,7 +21,7 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 2. **Read.** `kb/KB_INDEX.md`, `kb/FOCUS.md`, the newest lessons, then the newest round of the questions file with every answer. The owner sometimes answers in the file without saying so: compare it with last round (`git diff` on the questions file shows it).
 3. **Turn answers into decisions and rules.** The owner's words are quoted, never edited.
 4. **Estimate what's new** in the ledger, before starting it.
-5. **Do the work.** The built thing, its checks and its papers change in the same round. The papers are never left to catch up.
+5. **Do the work,** where the owner can see it: on a branch that is pushed the day it's made, when the project has a remote of its own. A worktree, a local branch or a stash is never the only place a change lives. The built thing, its checks and its papers change in the same round. The papers are never left to catch up.
 6. **Check it the way a person will meet it.** On a device, in the built file, on the page as published.
 7. **Ask.** New questions and concerns go at the top of the questions file.
 8. **Record.** Actuals in the ledger; map rows for anything created, moved or retired; the focus page; a lesson if one was earned.
