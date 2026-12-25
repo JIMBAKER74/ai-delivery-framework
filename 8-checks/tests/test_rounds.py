@@ -26,6 +26,14 @@ rows = [n for n, line in enumerate(open(os.path.join(HERE, "asked-in-a-table.md"
 ok = rows == [9, 10]
 failed += not ok
 print(("ok    " if ok else "FAIL  ") + "asked-in-a-table.md" + ("" if ok else f": found rows {rows}, wanted [9, 10]"))
+# A project that split from another reads both id series, and a concern's block ends the question above it.
+c.PREFIX = "FQ,Q"
+questions, rounds = c.parse_questions(os.path.join(HERE, "two-id-series.md"))
+got = {q["id"]: (q["round"], len(q["lines"])) for q in questions}
+ok = got == {"FQ2": (4, 5), "Q41": (3, 5)} and bool(c.ASKED_IN_TABLE().match("| FC1 | asked here |"))
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "two-id-series.md" + ("" if ok else f": read {got}"))
+c.PREFIX = "Q"
 for name, want, want_rounds in CASES:
     questions, rounds = c.parse_questions(os.path.join(HERE, name))
     got = {q["id"]: q["round"] for q in questions}

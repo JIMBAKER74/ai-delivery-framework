@@ -154,20 +154,31 @@ def check_agent_file(agents):
 
 
 # ---------------------------------------------------------------- questions
-PREFIX = "Q"  # the letter question numbers start with; --question-prefix changes it
+PREFIX = "Q"  # what question numbers start with; --question-prefix changes it ("FQ,Q" for two)
+
+
+def q_ids():
+    """The prefixes as a pattern. 'FQ,Q' reads both FQ12 and Q12."""
+    return "(?:" + "|".join(re.escape(p) for p in sorted(set(PREFIX.split(",")), key=len, reverse=True) if p) + ")"
+
+
+def c_ids():
+    """Concerns: 'C', and the twin of each question prefix that ends in Q (FQ has FC, MQ has MC)."""
+    twins = {p[:-1] + "C" for p in PREFIX.split(",") if p.endswith("Q")} | {"C"}
+    return "(?:" + "|".join(re.escape(p) for p in sorted(twins, key=len, reverse=True)) + ")"
 
 
 def q_head():
-    return re.compile(r"^(?:#{2,4}\s+|\*\*)(" + re.escape(PREFIX) + r"\d+)[.\s:*]")
+    return re.compile(r"^(?:#{2,4}\s+|\*\*)(" + q_ids() + r"\d+)[.\s:*]")
 
 
 def any_head():
-    return re.compile(r"^(?:#{1,4}\s+\S|\*\*(?:" + re.escape(PREFIX) + r"|C)\d+[.\s:*])")
+    return re.compile(r"^(?:#{1,4}\s+\S|\*\*(?:" + q_ids() + "|" + c_ids() + r")\d+[.\s:*])")
 
 
 def ASKED_IN_TABLE():
     """A table row whose first cell is a question's or a concern's own id: it is being asked there."""
-    return re.compile(r"^\|\s*\**(?:" + re.escape(PREFIX) + r"|C)\d+\**\s*\|")
+    return re.compile(r"^\|\s*\**(?:" + q_ids() + "|" + c_ids() + r")\d+\**\s*\|")
 
 
 def long_enough(text):
@@ -279,7 +290,7 @@ def check_questions(root, questions, since=None):
     if unread:
         report("FAIL", "questions-shaped",
                "could not read any question in " + ", ".join(unread) + f': it looks for headings like "### {PREFIX}12." or '
-               f'"**{PREFIX}12. ". If yours start with another letter, name it with --question-prefix')
+               f'"**{PREFIX}12. ". If yours start with other letters, name them with --question-prefix (two as "FQ,Q")')
         if total == 0:
             return
     if older:
@@ -321,7 +332,7 @@ def check_questions(root, questions, since=None):
 
 
 # ---------------------------------------------------------------- ledger
-ROW_ID = re.compile(r"^[EU]-?\d+$")
+ROW_ID = re.compile(r"^[A-Z]?[EU]-?\d+$")  # E12, U3; a project's own letter may come first (FE12)
 
 
 def check_ledger(root, ledger, questions):
@@ -506,7 +517,7 @@ def main():
     ap.add_argument("--focus")
     ap.add_argument("--index")
     ap.add_argument("--hub")
-    ap.add_argument("--question-prefix", default="Q")
+    ap.add_argument("--question-prefix", default="Q", help='what question ids start with; several as "FQ,Q". Concerns are C, and FC for FQ')
     ap.add_argument("--since-round", type=int)
     a = ap.parse_args()
     global PREFIX
