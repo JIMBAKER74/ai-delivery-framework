@@ -5,7 +5,7 @@ Newest first. Each entry says what changed and what prompted it.
 ## Draft 0.1, December 2026
 
 - From splitting one project into two:
-  - **The check reads two id series.** When a project splits from another, the new one keeps the questions it brought and numbers its new ones with its own letters, so the two can't issue the same number on the same day. `--question-prefix FQ,Q` reads both; concerns follow (`C`, `FC`); a ledger row may start with the project's letter. A test file holds the layout.
+  - **The check reads two id series.** When a project splits from another, the new one keeps the questions it brought and numbers its new ones with its own letters, so the two can't issue the same number on the same day. `--question-prefix FQ,Q` reads both; concerns follow (`C`, `FC`); a ledger row and a lesson may start with the project's letter (`FE12`, `FL-3`). A test file holds the questions layout.
 
 - From the owner's request, and a product team's second and third rounds of review:
   - **Tools and scale:** a page on the delivery record (what was said, decided, changed and what it cost, and the links between them), six questions a project should be able to answer, and four ways to keep the record: by hand, with small scripts, with tools that exist, with one tool. What decides the level is scale, where the people are, and how much the owner wants to know. A tool helps; the framework doesn't depend on one.

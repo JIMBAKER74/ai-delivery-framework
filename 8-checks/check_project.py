@@ -436,7 +436,7 @@ def check_kb(root, kb, questions, focus=None):
     lessons = first_existing(kb, ["LESSONS.md", "lessons.md"]) or first_existing(root, ["LESSONS.md"])
     if lessons:
         text = re.sub(r"<!--.*?-->", "", read(lessons), flags=re.S)
-        blocks = re.split(r"^(?:###\s+|\*\*)L-?\d+", text, flags=re.M)[1:]
+        blocks = re.split(r"^(?:###\s+|\*\*)[A-Z]?L-?\d+", text, flags=re.M)[1:]  # L-3, or FL-3 with a project's letter
         bad = sum(1 for b in blocks[:10] if not re.search(r"how it was found|found by|what happened", b, re.I)
                   or not re.search(r"from now on|rule|what we do", b, re.I))
         if not blocks and long_enough(text):
