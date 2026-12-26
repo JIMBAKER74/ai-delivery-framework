@@ -11,5 +11,6 @@ The shape of a lesson:
 **What was true.** [ ]
 **How it was found.** [the owner using it / a device / an outside review / a test / a second reader]
 **From now on.** [the rule]
+**What it changed.** [the page and the line: a rule, the agent's instructions, a template]
 **The next case it should change.** [the situation where this would recur, so the next review can check it]
 -->

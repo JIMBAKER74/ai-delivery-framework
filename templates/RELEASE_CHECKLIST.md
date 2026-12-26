@@ -1,6 +1,6 @@
 # [Product] [version]: release checklist
 
-*What is left, in the order it can be done, with what each step depends on. No decisions here (those are questions) and no build work (that's a round). A box is ticked only for something seen, and the row says where.*
+*What is left, in the order it can be done, with what each step depends on. No decisions here (those are questions) and no build work (that's a round). A box is ticked only for something seen, and the row says where and on which build. A yes given for one build is asked again for the next.*
 
 ## What the product must always have
 

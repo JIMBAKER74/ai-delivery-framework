@@ -34,6 +34,20 @@ ok = got == {"FQ2": (4, 5), "Q41": (3, 5)} and bool(c.ASKED_IN_TABLE().match("| 
 failed += not ok
 print(("ok    " if ok else "FAIL  ") + "two-id-series.md" + ("" if ok else f": read {got}"))
 c.PREFIX = "Q"
+# Notes between teams: a note that asks for something has a status; one that only tells has none to keep.
+notes = {n["id"]: (n["status"], n["asks"]) for n in c.read_notes(os.path.join(HERE, "notes-with-status.md"))}
+ok = notes == {"N-4": ("open", True), "N-3": (None, False), "N-2": ("in progress", True), "N-1": (None, True)}
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "notes-with-status.md" + ("" if ok else f": read {notes}"))
+# The page that lists the checks can't drift from the script: every name the script reports is in the table, and the reverse.
+import re  # noqa: E402
+script = open(os.path.join(os.path.dirname(HERE), "check_project.py")).read()
+reported = set(re.findall(r'report\(\s*"(?:PASS|FAIL|NOTE)",\s*"([a-z-]+)"', script))
+listed = set(re.findall(r"^\| `([a-z-]+)` \|", open(os.path.join(os.path.dirname(HERE), "README.md")).read(), flags=re.M))
+ok = reported == listed
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "the checks' page lists what the script reports"
+      + ("" if ok else f": only in the script {sorted(reported - listed)}; only on the page {sorted(listed - reported)}"))
 for name, want, want_rounds in CASES:
     questions, rounds = c.parse_questions(os.path.join(HERE, name))
     got = {q["id"]: q["round"] for q in questions}

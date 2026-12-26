@@ -12,11 +12,12 @@ A file check tells you a habit has slipped. It can't tell you whether the agent 
 python3 ../ai-delivery-framework/8-checks/check_project.py .
 ```
 
-From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `NOTE` with the check's name; the exit code is 1 if anything failed. If your files aren't in the usual places, name them: `--agents`, `--questions` (repeatable), `--ledger`, `--kb`, `--focus`, `--index`.
+From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `NOTE` with the check's name; the exit code is 1 if anything failed. If your files aren't in the usual places, name them: `--agents`, `--questions` (repeatable), `--ledger`, `--kb`, `--focus`, `--index`, `--notes` (repeatable).
 
 - **A project that took up the framework part-way:** `--since-round N` checks only questions from Round N on, and `--question-prefix W` reads a number series that starts with other letters. A project that split from another names both series, `--question-prefix FQ,Q`: concerns are then read as `C` and `FC`, and a ledger row or a lesson may carry the project's letter (`FE12`, `FL-3`).
-- **How it reads a round:** from a heading of the first three levels with "Round N" anywhere in it: `## Round 12` and `## New questions (Round 12)` both name one. The round lasts until the next heading at that level or above. If that heading has no round number, the questions under it are counted as "round not known", not as the round above. The layouts it was tried on are in [`tests/`](tests/test_rounds.py): `python3 8-checks/tests/test_rounds.py`.
+- **How it reads a round:** from a heading of the first three levels with "Round N" anywhere in it: `## Round 12` and `## New questions (Round 12)` both name one. The round lasts until the next heading at that level or above. If that heading has no round number, the questions under it are counted as "round not known", not as the round above. The layouts it was tried on are in [`tests/`](tests/test_rounds.py): `python3 8-checks/tests/test_rounds.py`. The same run fails if the table below names a check the script doesn't report, or leaves one out.
 - **One repository of several:** `--hub PATH` counts a starting file kept at the hub as found, and says which.
+- **Before removing, switching off or leaving out something:** `--touching WORD…` lists every line of the decisions, the rules, the product page, the assumption log and the agent's instructions that names one of the words or paths, and stops there. With no words it uses the files changed since the last commit. It finds words, not meanings: when it finds nothing, that isn't the same as nothing having been decided ([5-decisions](../5-decisions/README.md)).
 - **A check that finds nothing to read in a file that isn't empty fails.** It never reports a kept file as "none yet".
 
 | Check | Passes when | Page |
@@ -28,13 +29,15 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `one-answer-marker` | Every question has exactly one `**Response:**` line, and no other spelling is used | [5-decisions](../5-decisions/README.md) |
 | `questions-not-in-tables` | No question or concern is asked in a table row: the owner may answer in the file as plain text, and each needs its own place for the answer | [5-decisions](../5-decisions/README.md) |
 | `open-is-marked-open` | *(a note)* Unanswered questions read `_(open)_`, not a bare marker | [5-decisions](../5-decisions/README.md) |
-| `open-questions` | *(a note)* How many questions are open and how far back they go. It never fails: whether an old question is obsolete takes a read of it, and how many is too many is the project's call | [5-decisions](../5-decisions/README.md) |
+| `questions-before-adoption` | *(a note, with `--since-round`)* How many questions were asked before the project took up the framework, or sit under a heading with no round number. They are counted and not checked | [0-start](../0-start/README.md) |
+| `open-questions` | *(a note)* How many questions are open, how far back they go, and the oldest of them with the round each was asked. It never fails: whether an old question is obsolete takes a read of it, and how many is too many is the project's call | [5-decisions](../5-decisions/README.md) |
 | `ledger-kept` | The ledger has rows; each has a product and points, never hours or days; every shipped piece has an actual | [6-effort](../6-effort/README.md) |
 | `kb-paths-exist` | Every path a map names is on disk | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `kb-nothing-unmapped` | Every file and folder at the top of a mapped folder has a row, or is named under "Not mapped" | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `focus-is-current` | The focus page is as new as the newest questions file | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `lessons-shaped` | The newest lessons say how each was found and what changed | [5-decisions](../5-decisions/README.md) |
 | `one-owner-per-folder` | No folder is owned by two teams | [3-teams](../3-teams/README.md) |
+| `notes-open` | *(a note)* In each notes file between teams: the notes that ask for something and are still open or in progress, and any that ask for something and have no status | [3-teams](../3-teams/README.md) |
 | `work-on-one-machine` | *(a note)* In a git repository: commits no remote has, files changed and not committed in this folder or any worktree, and stashes. It fetches nothing, so it is as of the last fetch, and it never prints a remote's address | [2-ways-of-working](../2-ways-of-working/README.md) |
 
 **What the script can't see:** whether an answer given in conversation reached the file; whether a rule quotes the owner exactly; whether a ticked box was really seen; whether the report said what it depended on. Those are read by a person, or tested with an eval.

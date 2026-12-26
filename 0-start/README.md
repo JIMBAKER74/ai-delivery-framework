@@ -36,7 +36,8 @@ Get a project to the point where an agent can work in it across many sessions wi
 
 2. **Write the ground rules in `AGENTS.md` yourself, before the agent reads anything else:** two lists, Always and Never. They are agreements more than orders: what you and the agents hold to, and they bind both. They're the only part the agent must not draft, and requirements written before them can already have ruled an item out. They grow: most ground rules come out of later answers, and you review the list when one is added.
    - **Always:** what the product must always have. For an app that has to earn: usage analytics, crash reports that reach you, and income. For a website: usage analytics, seen arriving; one answer for each fact, the same on every page; and the addresses and files others depend on keep answering. For a document project: nothing published without your yes, and your facts taken from a verified record.
-   - **Never:** secrets in tracked files or printed into a report, anything sent or published without your yes, changes to what another team owns.
+   - **Never:** secrets in tracked files or printed into a report, anything sent or published without your yes, changes to what another team owns. The template adds a starting set of what always comes to you first: what can't be undone, money, an agreement made in your name, anything outside the project's folders. Keep, change or strike each.
+   - **How you want reports:** technical, or plain: what happened, what it changes, and what you have to do ([ways of working](../2-ways-of-working/README.md)).
 
 3. **Run the first session** with the first prompt in [`templates/PROMPTS.md`](../templates/PROMPTS.md). The agent:
    - reads everything that exists (old code, notes, research) and writes what it found;

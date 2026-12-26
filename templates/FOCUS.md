@@ -8,15 +8,15 @@
 
 | # | Goal | Where it stands | What holds it | Whose move |
 |---|---|---|---|---|
-| 1 | [goal] | [state, in a line] | [the one thing] | [owner / team] |
+| 1 | [goal] | [state, in the project's fixed words, and where to look] | [the one thing] | [owner / team] |
 
 ## Waiting on the owner
 
 **These hold a goal:**
 
-| Question | In | Holds |
-|---|---|---|
-| [Q n: the question in a few words] | [file] | [goal n] |
+| Question | In | Asked | Holds |
+|---|---|---|---|
+| [Q n: the question in a few words] | [file] | [Round n] | [goal n] |
 
 **These don't hold a goal:** [how many, and that each stands on its default.]
 

@@ -41,3 +41,5 @@
 | **Framework** | A set of instructions for creating and running a project: its decisions, communications, file structure and what each piece is for. This repo | [README](README.md) |
 | **Template** | A file to copy, holding its shape and nothing else. The framework includes some; it isn't one | [templates](templates/README.md) |
 | **Project record** | One project's account of how it was run and what happened, such as a published spec. Not instructions | [README](README.md#status-and-known-gaps) |
+| **Standing answer** | An answer of the owner's that settles a kind of question for good, kept at the top of the decisions page so it isn't asked again | [5-decisions](5-decisions/README.md) |
+| **Reading** | What an agent takes the owner's words to mean. It is the agent's until the owner confirms it | [adapt/tools-and-scale](adapt/tools-and-scale.md) |

@@ -2,6 +2,12 @@
 
 *What it is and what it must hold. Not plans, not status. Last changed [date], Round [N].*
 
+## In the owner's words
+
+*What the owner said the product is, quoted and dated, before anyone described it. The description below is written from these.*
+
+> "[quoted]" ([date], [where it was said])
+
 ## What it is
 
 [Two or three sentences: who it's for, what they do with it, why it exists.]
@@ -13,6 +19,8 @@
 | Product | What it is | Kind | Phase | Passed its last gate | Where the owner sees it |
 |---|---|---|---|---|---|
 | [name] | [one line] | [a public product that has to earn; a company's own website; an internal tool; or your own kind] | [phase] | [date, and the row in `kb/DECISIONS.md`] | [a device, an address or a staged copy; how new it is; who keeps it up] |
+
+**The words for a feature's state,** chosen once by the owner and used on every page: [idea · building · testing · ready to try · live]. "Ready to try" always says where to look.
 
 ## What it must always have
 

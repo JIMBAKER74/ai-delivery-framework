@@ -39,9 +39,15 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 - Passing a lifecycle gate.
 - Work in a folder another team owns.
 
-A yes covers what was asked, once. It isn't a standing permission.
+A yes covers what was asked, once. It isn't a standing permission. It names the version it was given for: the commit, the build, the draft's date. If that changes afterwards, the yes is asked again.
 
 The one exception is a named, repeatable, private act the owner has asked for as a habit, such as pushing a team's own private repository each round. It's a decision, recorded with the owner's words. It never covers a public place, a submission, a deletion or a purchase, and it ends the day the repository becomes public.
+
+## When the owner is away, or someone else may answer
+
+The owner can name someone to answer for them: who, for which kinds of question, and until when. That is a decision, recorded with the owner's words like any other. What it doesn't name still waits for the owner.
+
+While the owner is away with nobody named, anything that needs a yes waits, and everything else goes on with each open question standing on its default. The first report after the owner returns says what waited and what went ahead on a default, before anything else.
 
 ## When the agent disagrees
 
@@ -51,11 +57,14 @@ It says so once, in the open, in the first line: what it would do instead, the e
 
 A report is for someone who wasn't watching. It opens with what was found or finished, states it the way the owner would see it, and separates three things: **seen** (where), **believed but not checked**, and **not done**. If the project has an always-list, the report opens with where each item stands.
 
+**The owner chooses how they're reported to,** once, at the start, and can change it. *Technical:* the detail is in the report. *Plain:* three points, what happened, what it changes, and what the owner has to do, with the detail in the files. The choice is written in `AGENTS.md`. An owner who isn't an engineer shouldn't have to read like one to stay in charge.
+
 ## Set it up
 
 1. Put the round's reading list in `AGENTS.md` (the template has it).
 2. Keep the two prompts from [`templates/PROMPTS.md`](../templates/PROMPTS.md) where you can paste them.
-3. Decide once what counts as "hard to undo" on your project and write it under **Never** in `AGENTS.md`.
+3. Decide once what counts as "hard to undo" on your project and write it under **Never** in `AGENTS.md`. The template has a starting set to keep or strike.
+4. Say how you want reports, technical or plain, and write it in `AGENTS.md`.
 
 ## Keep it
 
@@ -67,4 +76,5 @@ The agent follows the round every session. The owner's part is two habits: answe
 - Every standing permission the agent acts on has a decision row that quotes the owner.
 - No answer was given only in the conversation: each is in the file, marked *(from chat)* if that's where it came from.
 - The focus page was changed in the newest round.
-- Nothing outward happened without a yes that can be pointed to.
+- Nothing outward happened without a yes that can be pointed to, and each yes names the version it was given for.
+- If someone answers for the owner, a decision row says who, for what and until when.

@@ -10,7 +10,7 @@ Let the owner see what the work will take before it starts, see scope growing wh
 - **Points on a relative scale, never hours or days.** Effort and time are related but not the same. A point measures what it takes to get something done, and a day holds more than the work. Pick one scale and write it in the ledger's header, for example: 1 one file, no judgement · 2 a few files · 3 a handful, or one judgement call · 5 a cross-cutting change, or one design decision · 8 a new subsystem with a design to get right · 13 a rewrite with unknowns.
 - **The only date is the owner's.** The agent doesn't commit to a date and doesn't turn points into one.
 - **Estimate once, before the work starts.** An estimate is never revised afterwards. That would hide what the ledger is for.
-- **Required, or under consideration.** While a product is a prototype, each piece is marked one or the other. A piece under consideration can be cut at the next estimate without ceremony. Without the mark, an early idea that turns out costly becomes a requirement nobody chose.
+- **Required, or under consideration.** While a product is a prototype, each piece is marked one or the other. A piece under consideration can be cut at the next estimate without ceremony. Without the mark, an early idea that turns out costly becomes a requirement nobody chose. The mark says what the owner has committed to. It says nothing about how finished the thinking looks: a piece with three pages of design is still under consideration until the owner says it's required.
 - **New scope is flagged the round it appears.** When a request adds something no row covers, the agent says so, adds the row with its estimate, and carries on. It's not a refusal or a delay.
 - **Work nobody planned goes in at 0,** so the ledger shows it.
 - **Actuals when it ships,** with the scope change (what it turned out to hold) and what found the difference: the owner using it, a device, an outside review, a test, a reversed decision.
@@ -24,7 +24,7 @@ Let the owner see what the work will take before it starts, see scope growing wh
 
 ## What's kept apart from points
 
-- **Waiting:** a review, the owner's answer, a device. Recorded separately, so a late date isn't read as a bad estimate.
+- **Waiting:** a review, the owner's answer, a device. Recorded separately, so a late date isn't read as a bad estimate. The check script lists the open questions oldest first with the round each was asked, so what waits on the owner is a list and not a feeling. It sets no limit: how long is too long is the project's call.
 - **Time and tokens,** once per release and per product: the owner's time, the agents' time, and the agents' tokens, from the session records. Tokens are a fair measure of agent effort for comparing products or projects. They aren't converted into hours. The session records are on one machine and in the agent tool's own format: find out where yours are and how long they're kept, because an actual that is counted from them is worth more than one that is remembered ([tools and scale](../adapt/tools-and-scale.md)).
 
 ## Set it up

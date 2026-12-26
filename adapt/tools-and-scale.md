@@ -44,6 +44,19 @@ A project that can follow those links can answer six questions. One that can't s
 
 Each level adds to the one below it. Files stay the form a person can read, and the form a project can go back to.
 
+## Who looks at the record
+
+The record is one thing. The people who look at it need different things from it, and none of them should have to move into another's tool to get theirs.
+
+| Who | Needs to see | Where they already are |
+|---|---|---|
+| **The owner** | What waits on them, across everything, oldest first. What agents took their words to mean. Reports, outcome first. What the work cost | A conversation with an agent; a file; a phone |
+| **An engineer** | The decisions and rules that govern the file in front of them. The piece of work their branch belongs to | Their own editor |
+| **An agent** | What governs its task, in force and not replaced. What is open. The order of the work | Its instructions, and whatever interface it is given |
+| **Someone outside** | What was decided and released, and on whose yes | A page they can open with nothing installed |
+
+At level 1 the files are all four views. A tool earns its place when it gives each of these people their own view of the same record, where they already work. One that makes everyone open the same application has confused the record with the window onto it.
+
 ## What decides the level
 
 Three things, and they don't move together.
@@ -76,6 +89,15 @@ Three things, and they don't move together.
 - **The owner decides whose word directs an agent.** The tool enforces that. It doesn't decide it.
 - **It doesn't depend on one maker of agents.**
 
+Six more, from designing such a tool in December 2026. They have not yet been tried in one.
+
+- **An agent never writes the owner's words.** An answer, a yes and the order of the work are written by a person. What an agent takes the owner to have meant is kept as the agent's reading, and shown as one. A tool whose own interface lets an agent record "the owner decided" can show that a record exists. It can't show that a person said it.
+- **One writer, one file, one series of numbers.** Two writers never add to the same file, and no two places issue the same id. Then a copy on another machine joins without a person resolving anything.
+- **With no server, the repository is the only lock.** Whoever can copy a record can read all of it. What is private is decided by where it is written.
+- **Presence says what to expect.** An agent with no session isn't away: it doesn't run until someone starts it. A tool shows what a team's agent last said it was doing, how old that is, and when it next reads its notes. Between machines that is only as fresh as the last copy, and the tool says so.
+- **Other people's text reaches an agent as information,** with who wrote it. It is never passed on as an instruction.
+- **Borrow the window, build the record.** Editors, chat windows and the protocols between agents and editors exist, and they change fast. The record of what the owner decided is the part a project has to get right for itself.
+
 ## Set it up
 
 1. The owner says which of the six questions they want answered, and how often.
@@ -97,3 +119,4 @@ Three things, and they don't move together.
 - Were last round's actuals counted or remembered?
 - Is any work on one machine only?
 - If a tool holds the record: with the tool switched off, can a new session still find its way in from the files?
+- If a tool holds the record: pick a decision in it. Could an agent have written it without the owner's words behind it?

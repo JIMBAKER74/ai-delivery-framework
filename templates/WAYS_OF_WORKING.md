@@ -12,6 +12,8 @@
 
 **The hub:** [team], which owns [the shared index, the product page, the release gate].
 
+**Who answers for the owner:** [nobody / name: for which kinds of question, until when; the row in `kb/DECISIONS.md`].
+
 **Neighbours** *(parts someone else keeps; nothing is added inside them)*: [part]: [who decides for it, in the owner's words, with the date]; its contract is `[file]`.
 
 ## Rules every team keeps

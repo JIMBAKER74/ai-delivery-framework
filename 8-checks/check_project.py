@@ -15,6 +15,10 @@ Options, each optional; without them the usual places are searched:
     --question-prefix X the letter your question numbers start with (default: Q, as in Q12)
     --since-round N     check only questions asked in Round N or later: the round the project
                         took up the framework. Older questions are counted and left alone
+    --notes PATH        a notes file between teams; may be repeated (default: docs/notes/*.md, kb/notes/*.md)
+    --touching [WORD…]  list the lines of the decisions, the rules, the product page and the agent's
+                        instructions that name these words or paths, then stop. With no words, the
+                        files changed since the last commit are used
 
 Each check prints PASS, FAIL or NOTE with its name. A NOTE is something to read; it never
 fails the run. The exit code is 1 if any check fails. What these checks can't see is in
@@ -325,7 +329,10 @@ def check_questions(root, questions, since=None):
         unknown = sum(1 for _, r in open_now if r is None)
         if unknown and rounds_back:
             span += f", and {unknown} are under a heading with no round number (round not known)"
-        report("NOTE", "open-questions", f"{len(open_now)} of {total} questions are open{span}. "
+        # Oldest first, with the round each was asked: what waits on the owner as a list. No limit is set here.
+        oldest = sorted((x for x in open_now if x[1] is not None), key=lambda x: x[1])[:8]
+        listed = ". Oldest: " + ", ".join(f"{i} (Round {r})" for i, r in oldest) if oldest else ""
+        report("NOTE", "open-questions", f"{len(open_now)} of {total} questions are open{span}{listed}. "
                "Read them through with the owner when that's too many for this project")
     else:
         report("NOTE", "open-questions", f"none of {total} questions is open")
@@ -465,6 +472,76 @@ def check_kb(root, kb, questions, focus=None):
             report("PASS", "one-owner-per-folder", f"{len(owners)} folders, each with one owning team")
 
 
+# ---------------------------------------------------------------- notes between teams
+NOTE_HEAD = re.compile(r"^###\s+([A-Z]{0,3}N-?\d+)\b")
+NOTE_STATUS = re.compile(r"^\*\*Status:\*\*\s*\[?\s*(open|in progress|done|won't do|wont do)", re.I)
+NOTE_KIND = re.compile(r"^\*\*Kind:\*\*\s*(.*)$", re.I)
+
+
+def read_notes(path):
+    """Notes under the Active heading: (id, status or None, asks something)."""
+    text = re.sub(r"<!--.*?-->", "", read(path), flags=re.S)
+    active = re.split(r"^##\s+Archived\b", text, flags=re.M | re.I)[0]
+    notes, cur = [], None
+    for line in active.splitlines():
+        h = NOTE_HEAD.match(line)
+        if h:
+            cur = {"id": h.group(1), "status": None, "asks": True}
+            notes.append(cur)
+        elif cur is not None:
+            s, k = NOTE_STATUS.match(line), NOTE_KIND.match(line)
+            if s and cur["status"] is None:
+                cur["status"] = s.group(1).lower()
+            if k and "nothing asked" in k.group(1).lower():
+                cur["asks"] = False
+    return notes
+
+
+def check_notes(root, notes_files):
+    """A note, never a failure: which notes that ask for something are still open, by file."""
+    if not notes_files:
+        return
+    parts, without = [], []
+    for path in notes_files:
+        rel = os.path.relpath(path, root)
+        asking = [n for n in read_notes(path) if n["asks"]]
+        still = [n["id"] for n in asking if n["status"] in ("open", "in progress")]
+        without += [f"{rel} {n['id']}" for n in asking if n["status"] is None]
+        if still:
+            parts.append(f"{rel}: {', '.join(still)}")
+    detail = ("open or in progress: " + "; ".join(parts)) if parts else "no note that asks for something is open"
+    if without:
+        detail += f". {len(without)} note(s) that ask for something have no **Status:** line: " + ", ".join(without[:8])
+    report("NOTE", "notes-open", detail)
+
+
+# ---------------------------------------------------------------- what a change touches
+def touching(root, agents, kb, words):
+    """List the lines of the decisions, the rules, the product page and the agent's instructions that
+    name any of the words. With no words, the files changed since the last commit are used."""
+    if not words:
+        changed = (git(root, "diff", "--name-only", "HEAD") or "").split()
+        words = sorted(set(changed) | {os.path.basename(c) for c in changed})
+        if not words:
+            print("touching: no words given, and no file has changed since the last commit.")
+            return
+    places = [agents, first_existing(root, ["docs/PRODUCT.md", "PRODUCT.md"])]
+    if kb:
+        places += [first_existing(kb, ["DECISIONS.md", "decisions.md"]), first_existing(kb, ["ASSUMPTIONS.md", "assumptions.md"])]
+        places += sorted(glob.glob(os.path.join(kb, "rules", "*.md")))
+    places = [p for p in places if p]
+    found = 0
+    for path in places:
+        for n, line in enumerate(read(path).splitlines(), 1):
+            hit = [w for w in words if w.lower() in line.lower()]
+            if hit and line.strip() and not set(line.strip()) <= set("|-: "):
+                found += 1
+                print(f"{os.path.relpath(path, root)}:{n}  [{', '.join(hit[:3])}]  {line.strip()[:200]}")
+    read_in = ", ".join(os.path.relpath(p, root) for p in places) or "no file"
+    print(f"\ntouching: {found} line(s) name {', '.join(words[:6])}{'...' if len(words) > 6 else ''}. Read in: {read_in}. "
+          "It finds words, not meanings: none found is not the same as nothing decided.")
+
+
 # ---------------------------------------------------------------- work on one machine only
 def git(root, *args):
     try:
@@ -519,6 +596,9 @@ def main():
     ap.add_argument("--hub")
     ap.add_argument("--question-prefix", default="Q", help='what question ids start with; several as "FQ,Q". Concerns are C, and FC for FQ')
     ap.add_argument("--since-round", type=int)
+    ap.add_argument("--notes", action="append", help="a notes file between teams (repeatable); by default docs/notes/*.md and kb/notes/*.md")
+    ap.add_argument("--touching", nargs="*", metavar="WORD", help="list the decisions, rules and ground rules that name these words or paths, "
+                    "then stop. With no words: the files changed since the last commit")
     a = ap.parse_args()
     global PREFIX
     PREFIX = a.question_prefix
@@ -548,6 +628,14 @@ def main():
     for named in [q for q in questions if not os.path.exists(q)] + [x for x in (agents, ledger, kb, focus, index, hub) if x and not os.path.exists(x)]:
         sys.exit(f"Not found: {named}")
 
+    if a.touching is not None:
+        touching(root, agents, kb, a.touching)
+        return
+    notes_files = [full(n) for n in a.notes] if a.notes else sorted(
+        glob.glob(os.path.join(root, "docs", "notes", "*.md")) + (glob.glob(os.path.join(kb, "notes", "*.md")) if kb else []))
+    for named in [n for n in notes_files if not os.path.exists(n)]:
+        sys.exit(f"Not found: {named}")
+
     check_start_files(root, agents, questions, ledger, kb, hub, focus, index)
     check_readme(root, kb, index)
     check_agent_file(agents)
@@ -555,6 +643,7 @@ def main():
     # A spoke's rows may be kept in the hub's ledger: read that one when this repository has none.
     check_ledger(root, ledger or (hub and first_existing(hub, LEDGER_PLACES)), questions)
     check_kb(root, kb, questions, focus)
+    check_notes(root, notes_files)
     check_visible_work(root)
 
     width = max(len(n) for _, n, _ in RESULTS)
