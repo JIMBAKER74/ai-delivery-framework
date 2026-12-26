@@ -6,7 +6,7 @@ Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name]
 
 ## Before you do anything
 
-1. Read `kb/KB_INDEX.md`, then `kb/FOCUS.md`.
+1. Read `kb/KB_INDEX.md`, then `kb/FOCUS.md`. Then the map and the rules of the domain your work is in, and no other domain's. Read them again when you are unsure, or after your tool has shortened the conversation.
 2. Read the newest ten entries of `kb/LESSONS.md`.
 3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:**. The owner sometimes answers without saying so.
 4. If the project has `kb/CREDENTIALS.md`, read it before you run a command: it says where credentials are kept, so you know what not to print.
@@ -33,6 +33,7 @@ Framework: ai-delivery-framework, version [0.1] ([commit or tag]). Owner: [name]
 - Nothing that can't be undone (deleting data, rewriting history, overwriting the only copy) without the owner's yes in that round.
 - No money spent or promised, and no agreement, terms or legal statement accepted in the owner's name.
 - Nothing outside the folders this project was given.
+- No record of something that didn't happen, and no words put down as a person's that the person didn't say. If you feel pulled to get round a rule in order to finish, stop and raise it as a concern.
 - [item]
 
 ## Where things go

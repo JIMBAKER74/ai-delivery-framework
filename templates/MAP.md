@@ -6,6 +6,10 @@
 |---|---|---|---|---|
 | `[ID.NODE]` | [what someone would look for] | `[path]` | [current / parked / retired, went to …] | [IDs] |
 
+## Rules for this domain
+
+*[`../rules/NAME.md`], or "none yet". Read them before working here.*
+
 ## Not mapped
 
 *Files and folders at the top of this domain that need no row, named so the check knows they were seen.*

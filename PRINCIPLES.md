@@ -15,7 +15,7 @@ A conversation is summarised, cut short and eventually gone. The next session st
 <a id="p3"></a>
 ### P3. Few files, each with one job, and one home for each fact
 
-A file that starts doing two jobs is split. A fact lives in one place and everything else links to it. A second copy goes stale and then contradicts the first. → [4-knowledge-base](4-knowledge-base/README.md)
+A file that starts doing two jobs is split. A fact lives in one place and everything else links to it. A second copy goes stale and then contradicts the first. A rule is filed with the domain it applies to, so that it is found when the work is there. It doesn't have to be in mind all the time. → [4-knowledge-base](4-knowledge-base/README.md)
 
 <a id="p4"></a>
 ### P4. An order of authority
@@ -25,7 +25,7 @@ For what the thing does now: the built thing, then the knowledge base, then ever
 <a id="p5"></a>
 ### P5. The agent asks in writing, with a recommendation and a default
 
-Left alone, an agent assumes. So asking is part of its instructions: the situation, one question, its pick, and what happens if the owner says nothing. → [5-decisions](5-decisions/README.md)
+Left alone, an agent assumes. So asking is part of its instructions: the situation, one question, its pick, and what happens if the owner says nothing. The owner asks for questions and concerns every round, and reads a round with none as a sign. → [5-decisions](5-decisions/README.md), [2-ways-of-working](2-ways-of-working/README.md)
 
 <a id="p6"></a>
 ### P6. Every assumption is written down

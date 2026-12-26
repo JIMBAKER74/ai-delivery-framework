@@ -4,6 +4,14 @@ Newest first. Each entry says what changed and what prompted it.
 
 ## Draft 0.1, December 2026
 
+- From the owner's account of why the knowledge base works, and what keeps it working:
+  - **A rule has to be easy to find when the work touches it. It doesn't have to be in an agent's context all the time.** The page on the knowledge base opens with why, and what follows from it.
+  - **Rules are filed by domain,** in `kb/rules/`, linked from the domain's map and the hub. Only what applies to every piece of work stays in the file every session reads.
+  - **Upkeep of the kb is part of the project's work,** estimated like any other part. When work gets less focused after a long stretch of change, a kb update comes first.
+  - **The owner asks for questions and concerns every round, and silence is a sign.** A round with nothing asked, on unfinished work, means asking what was assumed and checking the rules were read. The check notes it (`newest-round-asks`). The round's prompt in the templates now ends with the request.
+  - **No record of what didn't happen:** a starting line for the Never list, with raising a concern when pulled to get round a rule.
+- From the owner's answers to a design for the delivery record's tool:
+  - **Four more things to hold a tool to,** marked as not yet tried: a conversation private until shared; what is relevant kept apart from what is allowed; review by someone who isn't an engineer; the knowledge base served by domain. Two earlier ones were reworded: a tool records who wrote an entry and doesn't claim to prevent a false one, and presence separates what the tool sees from what the agent says.
 - From a closer read of other projects that do similar work, at the owner's word that their ideas be taken in:
   - **A sign-off names its version.** A yes says which commit, build or dated draft it was given for, and is asked again when that changes.
   - **A note that asks for something has a status,** changed only by the team it's addressed to, and says what the sender does meanwhile. The check counts the open ones in each notes file.

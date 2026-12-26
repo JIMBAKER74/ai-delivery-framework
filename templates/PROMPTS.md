@@ -23,7 +23,10 @@ I've answered in docs/QUESTIONS.md. The one that matters most: [say it again her
 
 Read kb/KB_INDEX.md, kb/FOCUS.md, the newest lessons and the newest round with all my answers. Then carry on.
 Estimate anything new before you start it. Before you report, update the focus page, the ledger and the maps, and run the project check.
+As always, ask your clarifying questions and raise the concerns you see.
 ```
+
+*Keep the last line in every round's prompt. It is what sends the agent back to the rules.*
 
 ## Before the first build or draft
 

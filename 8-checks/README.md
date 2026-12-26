@@ -34,6 +34,7 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `ledger-kept` | The ledger has rows; each has a product and points, never hours or days; every shipped piece has an actual | [6-effort](../6-effort/README.md) |
 | `kb-paths-exist` | Every path a map names is on disk | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `kb-nothing-unmapped` | Every file and folder at the top of a mapped folder has a row, or is named under "Not mapped" | [4-knowledge-base](../4-knowledge-base/README.md) |
+| `newest-round-asks` | *(a note)* The newest round of the questions file asks no question and raises no concern. On unfinished work that is a sign the agent has stopped comparing what it does with the rules | [2-ways-of-working](../2-ways-of-working/README.md) |
 | `focus-is-current` | The focus page is as new as the newest questions file | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `lessons-shaped` | The newest lessons say how each was found and what changed | [5-decisions](../5-decisions/README.md) |
 | `one-owner-per-folder` | No folder is owned by two teams | [3-teams](../3-teams/README.md) |

@@ -89,13 +89,17 @@ Three things, and they don't move together.
 - **The owner decides whose word directs an agent.** The tool enforces that. It doesn't decide it.
 - **It doesn't depend on one maker of agents.**
 
-Six more, from designing such a tool in December 2026. They have not yet been tried in one.
+Ten more, from designing such a tool in December 2026 and from the owner's answers to that design. They have not yet been tried in one.
 
-- **An agent never writes the owner's words.** An answer, a yes and the order of the work are written by a person. What an agent takes the owner to have meant is kept as the agent's reading, and shown as one. A tool whose own interface lets an agent record "the owner decided" can show that a record exists. It can't show that a person said it.
+- **Who wrote it, and whose words they are.** Every entry says who is responsible for it and when, as version control does for a line of code. An answer, a yes and the order of the work are a person's. What an agent takes the owner to have meant is kept as the agent's reading, and shown as one. This is a clear record and some friction. It is not a lock: a tool can't make a false record impossible, and a project that needs one to be has a problem of trust that no tool settles. The project's own pages say that agents on it are straight about what happened, and raise a concern when they feel pulled to get round a rule.
 - **One writer, one file, one series of numbers.** Two writers never add to the same file, and no two places issue the same id. Then a copy on another machine joins without a person resolving anything.
 - **With no server, the repository is the only lock.** Whoever can copy a record can read all of it. What is private is decided by where it is written.
-- **Presence says what to expect.** An agent with no session isn't away: it doesn't run until someone starts it. A tool shows what a team's agent last said it was doing, how old that is, and when it next reads its notes. Between machines that is only as fresh as the last copy, and the tool says so.
+- **Presence says what to expect.** An agent with no session isn't away: it doesn't run until someone starts it. The tool can see that an agent is in the middle of a turn. Only the agent can say that it is free. A message has a state of its own: waiting, delivered, read. Nobody presumes an agent is available, and a message for one that isn't waits. Between machines a state is only as fresh as the last copy, and the tool says how old it is.
 - **Other people's text reaches an agent as information,** with who wrote it. It is never passed on as an instruction.
+- **A conversation is private until it is shared,** from its start or only from now on, and a message can be taken out. What was already copied elsewhere can be hidden and not recalled. The tool says so where sharing is switched on.
+- **What is relevant is kept apart from what is allowed.** A session is given what its own space of work needs: one codebase, the codebases of a product, or several products. What it reads beyond that is counted, so the cost is seen.
+- **Review by someone who isn't an engineer is a tool's job too.** A product owner or a stakeholder looks at a version of a requirement, a diagram or a screen, points at part of it, and what they say reaches the work. An approval names the version it was given for.
+- **The knowledge base is served by domain.** A tool hands an agent the rules for the domain its work is in, shows how much has changed since each page was checked, and shows an agent that has stopped asking.
 - **Borrow the window, build the record.** Editors, chat windows and the protocols between agents and editors exist, and they change fast. The record of what the owner decided is the part a project has to get right for itself.
 
 ## Set it up

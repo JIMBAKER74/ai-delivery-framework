@@ -8,6 +8,20 @@ The knowledge base (`kb/`) holds the current truth. It doesn't hold questions, d
 
 It is also how a session finds its way in. An agent tool assumes it's standing in one codebase and guesses the rest. The kb replaces the guess: it names the project's structure, its documents, its codebases and the other repositories it touches, and maps each. The project's README points to it, and the owner's first message points to it. Nothing depends on which instruction file a tool happens to load.
 
+## Why it works
+
+**A rule doesn't have to be in an agent's context all the time. It has to be easy to find, easy to read and easy to understand at the moment the work touches it.** An agent already knows how to behave in general. What it can't know is this project's rules, and on a project of any size it can't hold all of them at once.
+
+Work falls into a domain, or two. The rules for the whole project are few, and the rules for one domain are short. Together they can be read at the start of a piece of work, and again whenever the agent is unsure. That is what the index and the maps are for: they take a session from "what am I working on" to "these are the rules for it" in two steps.
+
+Three things follow.
+
+- **A rule is filed with the domain it applies to.** `kb/rules/` holds a page for each domain that has rules, and the domain's map links to it. Only a rule that applies to every piece of work goes in the file every session reads. A rule declared to apply everywhere, when it applies in one place, is read by every session and kept by none.
+- **Rules fade, and that is expected.** After a long session, or after the agent tool shortens the conversation, an agent keeps most of what it knew and loses some of the exactness. Reading the hub and its domain's rules again takes a minute. An agent that is asked for its questions and concerns ([2-ways-of-working](../2-ways-of-working/README.md)) finds that it needs them.
+- **A smaller model can do careful work this way.** It can follow a rule it is handed, where it could not have kept every rule in mind.
+
+None of this works on a kb that is out of date. Keeping it is part of the project's work: see "Keep it".
+
 ## The parts
 
 | File | Its one job | Changes |
@@ -16,7 +30,8 @@ It is also how a session finds its way in. An agent tool assumes it's standing i
 | `kb/FOCUS.md` | What matters now: the owner's goals in the owner's words, what holds each, what waits on the owner | Every round |
 | `kb/maps/<DOMAIN>.md` | Where things are in one domain: a row per folder or file that matters | When a file is created, moved or retired |
 | `kb/DECISIONS.md` | What the owner decided that outlasts a round, with the words | When it happens |
-| `kb/LESSONS.md`, `kb/ASSUMPTIONS.md`, `kb/rules/` | See [5-decisions](../5-decisions/README.md) | When it happens |
+| `kb/rules/<DOMAIN>.md` | The rules for one domain, numbered, each quoting the owner. The domain's map links to it | When an answer settles how something must behave |
+| `kb/LESSONS.md`, `kb/ASSUMPTIONS.md` | See [5-decisions](../5-decisions/README.md) | When it happens |
 | `kb/how_to/` | Methods worked out once: how to build, release, test on a device | When a method is worked out or changes |
 
 ## Set it up
@@ -48,6 +63,8 @@ Don't fill a map until the owner has approved the blueprint (step 6). A map draw
 
 ## Keep it
 
+**Upkeep is part of the project's work, and it is estimated like any other part.** It comes round periodically and is small beside the project, like rebuilding an index. It has rows in the ledger. A project that skips it pays later, in work that drifts.
+
 | When | Who | What |
 |---|---|---|
 | Every round | Each team | Replace its part of the focus page. History doesn't accumulate there |
@@ -56,6 +73,7 @@ Don't fill a map until the owner has approved the blueprint (step 6). A map draw
 | Every round, before the report | Each team | Run the check; fix or report what it finds |
 | When a folder passes about 15 files | Its owner | A `README.md` index in the folder; the map points to it |
 | When a second team needs a fact | The team that knows it | Written into the kb and linked |
+| When the work gets less focused after a long stretch of change: more corrections, more effort for the same result | The owner, or a team that notices | A kb update before anything else: every map against the disk, every domain's rules against the decisions, and the hub's domain table against what the project has become |
 | When a folder moves | Whoever moves it | Search every paper and script for its old path first, including paths written as code and not as links |
 
 ## Check it
@@ -75,5 +93,7 @@ And by reading:
 - Could a new session say what matters this week after reading only the hub and the focus page?
 - Does the focus page separate what **holds a goal** from what merely waits? A list of thirty open questions with no such split is noise.
 - Is any fact written in two places?
+- Could an agent starting work in one domain find that domain's rules from the hub in two steps, without reading another domain's?
+- Is there a rule in the file every session reads that applies to one domain only? It belongs with that domain.
 - Did the owner approve the domains, the IDs and the split of each dense domain before the maps were filled? Their yes is a row in the decisions page.
 - Is there a row that was a guess between two places? It should have been a question.

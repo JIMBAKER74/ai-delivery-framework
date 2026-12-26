@@ -27,6 +27,18 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 8. **Record.** Actuals in the ledger; map rows for anything created, moved or retired; the focus page; a lesson if one was earned.
 9. **Report.** The outcome first, then what was seen and where, what was not checked, and what waits on the owner. The report is also written into the project: as the paragraph that opens that round in the questions file, or, once reports grow long or there are several teams, in a rounds file ([template](../templates/ROUNDS.md)). The conversation is never its only copy.
 
+## Ask for questions and concerns, every round
+
+The owner's prompt ends by asking the agent for its questions and concerns. The request does more than collect them. It tells the agent that there are rules to follow, goals to meet and decisions that are not its own, and it sends the agent back to compare what it knows of the project with what it has just assumed and decided.
+
+**Silence is a sign.** An agent that stops asking and stops raising concerns while the work is unfinished has usually stopped comparing. It may no longer know the rules, or there may be nothing written for it to compare against. From there it is deciding the goals instead of trying to meet them. When a round comes back with nothing asked:
+
+1. Ask what it assumed and what it decided.
+2. Point it at the hub and at the rules for the domain it is working in.
+3. Check that those rules exist and are current. If they aren't, the kb is what needs the work ([4-knowledge-base](../4-knowledge-base/README.md), "Keep it").
+
+The check notes a newest round with no question and no concern.
+
 ## What the agent may do without asking
 
 - Anything inside its own scope that can be undone: writing, building, testing, reorganising its own files.
@@ -73,6 +85,7 @@ The agent follows the round every session. The owner's part is two habits: answe
 ## Check it
 
 - The newest round of the questions file has a heading, and the report for it is in the project, under the same round number.
+- A newest round that asks nothing and raises no concern is noted, never failed: finished work may have nothing to ask.
 - Every standing permission the agent acts on has a decision row that quotes the owner.
 - No answer was given only in the conversation: each is in the file, marked *(from chat)* if that's where it came from.
 - The focus page was changed in the newest round.

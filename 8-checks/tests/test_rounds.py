@@ -39,6 +39,11 @@ notes = {n["id"]: (n["status"], n["asks"]) for n in c.read_notes(os.path.join(HE
 ok = notes == {"N-4": ("open", True), "N-3": (None, False), "N-2": ("in progress", True), "N-1": (None, True)}
 failed += not ok
 print(("ok    " if ok else "FAIL  ") + "notes-with-status.md" + ("" if ok else f": read {notes}"))
+# A newest round with no question and no concern is counted as that; a round that asks is counted too.
+got = (c.newest_round_asks(os.path.join(HERE, "round-with-nothing-asked.md")), c.newest_round_asks(os.path.join(HERE, "round-over-sections.md")))
+ok = got[0] == (6, 0) and got[1][0] == 9 and got[1][1] >= 2
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "round-with-nothing-asked.md" + ("" if ok else f": read {got}"))
 # The page that lists the checks can't drift from the script: every name the script reports is in the table, and the reverse.
 import re  # noqa: E402
 script = open(os.path.join(os.path.dirname(HERE), "check_project.py")).read()

@@ -19,15 +19,16 @@
 
 *One owner each. Mapped to the depth each needs: a sparse domain is a row here, a dense one has its own map.*
 
-| ID | Domain | Where | Size | Owner | Map |
-|---|---|---|---|---|---|
-| `[ID]` | [what it holds] | `[folder/]` | [about n files] | [team] | [maps/NAME.md, or "this row"] |
+| ID | Domain | Where | Size | Owner | Map | Rules |
+|---|---|---|---|---|---|---|
+| `[ID]` | [what it holds] | `[folder/]` | [about n files] | [team] | [maps/NAME.md, or "this row"] | [rules/NAME.md, or "none yet"] |
 
 ## The rules
 
 - **One home.** A file or a fact lives in one place: with the team that changes it. Everything else links to it.
 - **IDs** are the domain, then a node per level it needs: `[ID.NODE]`. Never reused.
 - **This kb holds what is true now.** Not questions, drafts or history.
+- **A rule is filed with its domain.** Read the rules of the domain you're working in. Only what applies to every piece of work is in the agent's instruction file.
 
 ## Keeping it true
 
@@ -37,4 +38,5 @@
 | A file or folder is created, moved or retired | Its map row, the same round |
 | The owner decides something lasting | A row in the decisions page |
 | Before every report | Run the project check |
+| The work gets less focused after a long stretch of change | A kb update first: maps against the disk, rules against the decisions |
 | A folder passes about 15 files | Its own `README.md` index |

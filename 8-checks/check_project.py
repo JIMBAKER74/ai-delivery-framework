@@ -253,9 +253,28 @@ def response_state(block):
     return "unmarked", len(idx)
 
 
+def newest_round_asks(path):
+    """The newest round in a questions file, and how many questions and concerns it raises. (None, 0) with no rounds."""
+    lines = read(path).splitlines()
+    per_line, rounds = line_rounds(lines, q_head().match)
+    if not rounds:
+        return None, 0
+    newest = max(rounds)
+    head = re.compile(r"^(?:#{2,4}\s+|\*\*)(?:" + q_ids() + "|" + c_ids() + r")\d+[.\s:*]")
+    return newest, sum(1 for line, r in zip(lines, per_line) if r == newest and head.match(line))
+
+
 def check_questions(root, questions, since=None):
     if not questions:
         return
+    # A round that asks nothing and raises no concern. Never a failure: finished work may have nothing to ask.
+    # On unfinished work it is the sign that an agent has stopped comparing what it does with the rules.
+    asks = [(n, k) for n, k in (newest_round_asks(p) for p in questions) if n is not None]
+    if asks:
+        newest = max(n for n, _ in asks)
+        if sum(k for n, k in asks if n == newest) == 0:
+            report("NOTE", "newest-round-asks", f"Round {newest} asks no question and raises no concern. If its work isn't "
+                   "finished, ask what was assumed and decided, and whether the rules for its domain were read")
     total = unshaped = older = 0
     unshaped_ids, marker_problems, open_now, unmarked, unread, in_table = [], [], [], [], [], []
     for path in questions:

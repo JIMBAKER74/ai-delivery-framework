@@ -8,7 +8,7 @@ Five records, each with one job, that together are the project's memory of what 
 |---|---|---|---|
 | **Questions** | What needs the owner's decision, or stands in the way | `docs/QUESTIONS.md` | Status, plans, summaries |
 | **Decisions** | What the owner decided that outlasts a round, in the owner's words | `kb/DECISIONS.md` | The agent's reasoning |
-| **Rules** | How the product must behave, numbered so code and checks can cite them | `kb/rules/` | Open questions |
+| **Rules** | How the product must behave, numbered so code and checks can cite them, and filed by the domain each applies to | `kb/rules/`, a page for each domain | Open questions |
 | **Assumptions** | What the agent assumed when it filled a gap and carried on | `kb/ASSUMPTIONS.md` | Anything the owner said |
 | **Lessons** | Mistakes worth remembering, and what each changed | `kb/LESSONS.md` | Small slips; anything that didn't go wrong |
 
