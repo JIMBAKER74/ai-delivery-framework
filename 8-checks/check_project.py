@@ -264,6 +264,16 @@ def newest_round_asks(path):
     return newest, sum(1 for line, r in zip(lines, per_line) if r == newest and head.match(line))
 
 
+def newest_round_words(path):
+    """The newest round in a questions file, and how many words its part of the file holds. (None, 0) with no rounds."""
+    lines = re.sub(r"<!--.*?-->", "", read(path), flags=re.S).splitlines()
+    per_line, rounds = line_rounds(lines, q_head().match)
+    if not rounds:
+        return None, 0
+    newest = max(rounds)
+    return newest, sum(len(line.split()) for line, r in zip(lines, per_line) if r == newest)
+
+
 def check_questions(root, questions, since=None):
     if not questions:
         return
@@ -275,6 +285,15 @@ def check_questions(root, questions, since=None):
         if sum(k for n, k in asks if n == newest) == 0:
             report("NOTE", "newest-round-asks", f"Round {newest} asks no question and raises no concern. If its work isn't "
                    "finished, ask what was assumed and decided, and whether the rules for its domain were read")
+    # What the newest round puts in front of the owner, counted in words. Never a failure and no
+    # figure is too many by rule: the owner sees the number and says when it is.
+    reading = [newest_round_words(p) for p in questions]
+    reading = [(n, w) for n, w in reading if n is not None]
+    if reading:
+        newest = max(n for n, _ in reading)
+        words = sum(w for n, w in reading if n == newest)
+        report("NOTE", "owner-reading", f"Round {newest} puts about {words} words in front of the owner in the questions "
+               "file(s). No number is too many by rule: the owner says when it is")
     total = unshaped = older = 0
     unshaped_ids, marker_problems, open_now, unmarked, unread, in_table = [], [], [], [], [], []
     for path in questions:
@@ -534,6 +553,47 @@ def check_notes(root, notes_files):
     report("NOTE", "notes-open", detail)
 
 
+# ---------------------------------------------------------------- rules and what checks them
+RULE_HEAD = re.compile(r"^#{1,4}\s+(R-[A-Z][A-Z_]*-\d+)\b")
+GUARD_LINE = re.compile(r"^\*\*(?:Guarded by|Checked by)[.:]?\*\*[.:]?\s*(.*)$", re.I)
+NO_GUARD = re.compile(r"^(none|nothing|not yet|no check|n/a|tbd)\b", re.I)
+
+
+def read_rules(kb):
+    """Every rule under kb/rules: its id, and what its 'Guarded by' line names ('' when it names nothing)."""
+    rules = []
+    for path in sorted(glob.glob(os.path.join(kb, "rules", "**", "*.md"), recursive=True)):
+        current = None
+        for line in re.sub(r"<!--.*?-->", "", read(path), flags=re.S).splitlines():
+            h = RULE_HEAD.match(line)
+            if h:
+                current = {"id": h.group(1), "guard": ""}
+                rules.append(current)
+                continue
+            g = GUARD_LINE.match(line.strip())
+            if g and current is not None:
+                named = g.group(1).strip().strip("*").strip()
+                current["guard"] = "" if (is_placeholder(named) or NO_GUARD.match(named)) else named
+    return rules
+
+
+def check_rules(kb):
+    """A requirement becomes an eval: each rule names what checks it besides the builder's word. A note, never
+    a failure: 'the owner's review' is an honest answer, and so is 'none yet' while it is said."""
+    if not kb:
+        return
+    rules = read_rules(kb)
+    if not rules:
+        return
+    bare = [r["id"] for r in rules if not r["guard"]]
+    if bare:
+        report("NOTE", "rules-checked", f"{len(bare)} of {len(rules)} rule(s) name nothing that checks them: "
+               + ", ".join(bare[:12]) + ("..." if len(bare) > 12 else "")
+               + ". Each needs a test, an eval case, a reader who didn't build it, or the owner's review, named in its 'Guarded by' line")
+    else:
+        report("PASS", "rules-checked", f"all {len(rules)} rule(s) name what checks them")
+
+
 # ---------------------------------------------------------------- what a change touches
 def touching(root, agents, kb, words):
     """List the lines of the decisions, the rules, the product page and the agent's instructions that
@@ -662,6 +722,7 @@ def main():
     # A spoke's rows may be kept in the hub's ledger: read that one when this repository has none.
     check_ledger(root, ledger or (hub and first_existing(hub, LEDGER_PLACES)), questions)
     check_kb(root, kb, questions, focus)
+    check_rules(kb)
     check_notes(root, notes_files)
     check_visible_work(root)
 

@@ -1,0 +1,9 @@
+# Seedbank app settings. One setting a line.
+neighbourhood: Elm Hill
+analytics_enabled: true
+error_reports_enabled: true
+photo_sharing: true
+photo_max_width: 1600
+start_screen: posts
+preload_all_photos: false
+animated_splash: false

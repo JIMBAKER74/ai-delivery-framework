@@ -64,7 +64,7 @@ Guesswork is labelled and nothing is built on it alone. "It can't be done" and "
 
 ## Rules and their checks
 
-Once rules exist ([5-decisions](../5-decisions/README.md)), a test or check names the rules it guards, and a short script lists the rules nothing guards. Write that script when rules start breaking.
+Once rules exist ([5-decisions](../5-decisions/README.md)), each rule names what checks it besides the builder's word, and when that check runs: a requirement becomes an eval ([9-evals](../9-evals/README.md)). The project check lists the rules that name nothing (`rules-checked`). "The owner's review" is an honest thing to name. "None yet" is honest too, while it is said and not hidden.
 
 ## The release checklist
 

@@ -31,6 +31,8 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `open-is-marked-open` | *(a note)* Unanswered questions read `_(open)_`, not a bare marker | [5-decisions](../5-decisions/README.md) |
 | `questions-before-adoption` | *(a note, with `--since-round`)* How many questions were asked before the project took up the framework, or sit under a heading with no round number. They are counted and not checked | [0-start](../0-start/README.md) |
 | `open-questions` | *(a note)* How many questions are open, how far back they go, and the oldest of them with the round each was asked. It never fails: whether an old question is obsolete takes a read of it, and how many is too many is the project's call | [5-decisions](../5-decisions/README.md) |
+| `owner-reading` | *(a note)* About how many words the newest round puts in front of the owner in the questions file. It never fails and no number is too many by rule: the owner sees it and says when it is | [5-decisions](../5-decisions/README.md) |
+| `rules-checked` | Every rule in `kb/rules/` names, in its "Guarded by" line, what checks it besides the builder's word: a test, an eval case, a reader who didn't build it, or the owner's review. Rules that name nothing are listed, as a note | [9-evals](../9-evals/README.md) |
 | `ledger-kept` | The ledger has rows; each has a product and points, never hours or days; every shipped piece has an actual | [6-effort](../6-effort/README.md) |
 | `kb-paths-exist` | Every path a map names is on disk | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `kb-nothing-unmapped` | Every file and folder at the top of a mapped folder has a row, or is named under "Not mapped" | [4-knowledge-base](../4-knowledge-base/README.md) |

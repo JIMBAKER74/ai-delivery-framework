@@ -3,6 +3,9 @@
 #
 #   bash tools/check_public.sh [path to your private patterns file]
 #
+# Run it from inside the repository you are about to publish. From a project that keeps the
+# framework beside it:  bash ../ai-delivery-framework/tools/check_public.sh
+#
 # Two kinds of check:
 #   STOP     things that must never be published: e-mail addresses, IP addresses, prices,
 #            key material, server access, paths on your machine, package ids, commit hashes
@@ -19,10 +22,16 @@
 # The scan finds strings. It can't find a sentence that says more than you meant to say:
 # read every file before it is committed.
 set -uo pipefail
-cd "$(dirname "$0")/.."
+# The repository checked is the one you run this from, not the one this file sits in: a project
+# that runs the framework's copy checks itself.
 PATTERNS="${1:-${PRIVATE_PATTERNS:-../private_patterns.txt}}"
+case "$PATTERNS" in /*) ;; *) [ -f "$PATTERNS" ] && PATTERNS="$(cd "$(dirname "$PATTERNS")" && pwd)/$(basename "$PATTERNS")" ;; esac
+TOP=$(git rev-parse --show-toplevel 2>/dev/null) || { echo "check_public: not inside a git repository. Run it from the folder you are about to publish." >&2; exit 2; }
+cd "$TOP"
+[ -f "$PATTERNS" ] || { [ -f "$TOP/${1:-${PRIVATE_PATTERNS:-../private_patterns.txt}}" ] && PATTERNS="$TOP/${1:-${PRIVATE_PATTERNS:-../private_patterns.txt}}"; }
 
-FILES=$(git ls-files --cached --others --exclude-standard 2>/dev/null | grep -Ev '^tools/check_public\.sh$' | sort)
+# This file holds the patterns it searches for, so it is left out wherever it sits.
+FILES=$(git ls-files --cached --others --exclude-standard 2>/dev/null | grep -Ev '(^|/)check_public\.sh$' | sort)
 [ -z "$FILES" ] && { echo "No files to check."; exit 0; }
 
 stops=0
