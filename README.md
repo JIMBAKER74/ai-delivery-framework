@@ -79,6 +79,8 @@ If your tool also loads `AGENTS.md` by itself, that's a convenience. Nothing her
 
 Each folder answers one question. Read `0-start` first; read the rest when you need them.
 
+**It is a set of reference pages, not something read once.** Its own knowledge base, [`kb/`](kb/KB_INDEX.md), finds the page you need by subject, by who you are, by the question you have, or by how your project is shaped. It also holds the list a running project is read against, at a gate or as it grows, to see that the rules are still being followed ([8-checks](8-checks/README.md#checking-the-project-against-the-framework)).
+
 | Folder | The question it answers |
 |---|---|
 | [`0-start/`](0-start/README.md) | How do I set a project up, and what do I add later? |
@@ -94,6 +96,7 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | [`9-evals/`](9-evals/README.md) | Does the agent do the right thing when it's put to the test? |
 | [`adapt/`](adapt/README.md) | How does it change for documents, for one team or many, and when do files stop being enough? |
 | [`research/`](research/README.md) | What has it delivered, how do others approach this, and how has it been tested? |
+| [`kb/`](kb/KB_INDEX.md) | Where is the page for my subject, my role, my question or my kind of project? |
 
 Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md) (what is being worked on), [UPGRADING.md](UPGRADING.md) (moving a project to a newer version), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
@@ -106,7 +109,7 @@ Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered
 
 A part that has files to copy ends with a fifth, **Templates**, and keeps them beside it in its own `templates/` folder.
 
-**If you're an agent** asked to set up or work in a project with this framework: read [`0-start/README.md`](0-start/README.md) and [PRINCIPLES.md](PRINCIPLES.md), then only the folder for the thing you're doing. The project's own `AGENTS.md` and `kb/KB_INDEX.md` outrank anything here.
+**If you're an agent** asked to set up or work in a project with this framework: read [`0-start/README.md`](0-start/README.md) and [PRINCIPLES.md](PRINCIPLES.md), then only the folder for the thing you're doing. [`kb/KB_INDEX.md`](kb/KB_INDEX.md) finds it. The project's own `AGENTS.md` and `kb/KB_INDEX.md` outrank anything here.
 
 ## Checking it's working
 
@@ -126,7 +129,7 @@ Run from your project's folder. It reads your files and changes nothing. It repo
 - **Answering costs a person time.** See [what it costs](#what-it-puts-first).
 - **Eval runs from outside.** Five cases ship with graders, and twelve runs are recorded, all passes ([results](9-evals/RESULTS.md)). They were made from the session that keeps the framework. Runs in a clean session, and by other people, are next.
 - **Stakeholders take part through plain files.** Who has a say, how each sees the work and how their words reach it are written from how the first projects worked with a planning partner, testers and outside reviewers ([stakeholders](stakeholders/README.md)). With plain files someone carries each page out and each answer back. Making that light for a larger group is what the toolset is for.
-- **It installs nothing.** It is instructions, templates, and scripts that only read: a project check, a public check, and a grader for each eval case. A toolset is being designed ([what is being worked on](ROADMAP.md)).
+- **It installs nothing.** It is instructions, templates, and scripts that only read: a project check, a public check, a check of this repository's own kb, and a grader for each eval case. A toolset is being designed ([what is being worked on](ROADMAP.md)).
 - **Regulated work** has a first page, from one project ([adapt](adapt/regulated-work.md)).
 - **Several people each directing their own agents on one codebase** follow the same rules as any teams: one owner for each folder, notes, and contracts ([3-teams](3-teams/README.md)). We haven't yet run a project that way with more than one person directing. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
 

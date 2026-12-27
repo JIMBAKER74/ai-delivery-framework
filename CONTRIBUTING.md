@@ -20,6 +20,7 @@ Put the history in the commit message and one line in [CHANGELOG.md](CHANGELOG.m
 - **Plain words.** Say what a person does and sees.
 - **No project's private details.** Run `bash tools/check_public.sh` before every commit.
 - **Templates hold their shape and nothing else.** No example entries to delete.
+- **The kb is kept in the same commit.** A page, template, script or case that is added, moved or removed gets its row in [`kb/maps/BY_SUBJECT.md`](kb/maps/BY_SUBJECT.md), and a renamed section is followed in every map. `python3 tools/check_kb.py` fails on a missing row or a link that no longer lands.
 - **No number the owner didn't set.** A threshold (how many, how old, how long) is the project's to choose. Say what to look at and let the project set the figure.
 
 ## Who changes the pages

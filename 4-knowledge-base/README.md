@@ -8,6 +8,8 @@ The knowledge base (`kb/`) holds the current truth. It doesn't hold questions, d
 
 It is also how a session finds its way in. An agent tool assumes it's standing in one codebase and guesses the rest. The kb replaces the guess: it names the project's structure, its documents, its codebases and the other repositories it touches, and maps each. The project's README points to it, and the owner's first message points to it. Nothing depends on which instruction file a tool happens to load.
 
+This repository keeps one for itself, in the same shape: [`kb/KB_INDEX.md`](../kb/KB_INDEX.md), with maps by subject, role, question and way of working.
+
 ## Why it works
 
 **A rule doesn't have to be in an agent's context all the time. It has to be easy to find, easy to read and easy to understand at the moment the work touches it.** An agent already knows how to behave in general. What it can't know is this project's rules, and on a project of any size it can't hold all of them at once.

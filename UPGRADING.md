@@ -27,7 +27,8 @@ Nothing that passed the check before fails now. One thing moved: **the templates
 10. **At your next release,** write [the outcome](7-quality/templates/OUTCOME.md).
 11. **`docs/QUESTIONS.md`:** add the line at its top that says whose answers the file holds ([template](5-decisions/templates/QUESTIONS.md)). An answer from anyone else starts with their name.
 12. **`docs/PRODUCT.md`, "Who has a say":** each person is named, and the third column is now what is theirs to answer ([template](1-lifecycle/templates/PRODUCT.md)). If only the owner answers, one row says so.
-13. **`kb/DECISIONS.md` and your rules:** where an answer came from someone other than the owner, say who beside the quoted words. Nothing already written has to change.
+13. **`AGENTS.md`, the `Framework:` line:** add when the project was last read against the framework ([8-checks](8-checks/README.md#checking-the-project-against-the-framework)). The check prints it as a note and never fails on it.
+14. **`kb/DECISIONS.md` and your rules:** where an answer came from someone other than the owner, say who beside the quoted words. Nothing already written has to change.
 
 **The check:**
 

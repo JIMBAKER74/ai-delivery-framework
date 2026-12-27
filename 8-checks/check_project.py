@@ -155,6 +155,14 @@ def check_agent_file(agents):
         report("FAIL", "agent-file-is-a-map", "; ".join(problems))
     else:
         report("PASS", "agent-file-is-a-map", f"version named, Always list written; {len(lines)} lines long")
+    # When the project was last read against the framework. A note: the owner sets how often.
+    checked = re.search(r"Last (?:read|checked) against the framework:\s*([^\n]*)", m.group(0), re.I) if m else None
+    said = checked.group(1).strip().rstrip(".") if checked else ""
+    if said and "[" not in said and not said.lower().startswith("not yet"):
+        report("NOTE", "framework-checked", f"last read against the framework: {said}")
+    else:
+        report("NOTE", "framework-checked", "this project hasn't been read against the framework since it was set up, or its "
+               "'Framework:' line doesn't say when: do it at a gate, when the project grows, or on the cadence the owner sets")
 
 
 # ---------------------------------------------------------------- questions

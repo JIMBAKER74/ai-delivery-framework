@@ -1,6 +1,6 @@
 # Prompts
 
-*Four prompts to paste. Change the bracketed parts.*
+*Five prompts to paste. Change the bracketed parts.*
 
 ## The first session
 
@@ -40,4 +40,16 @@ Before building: split the work by product and by feature in docs/EFFORT.md. Giv
 
 ```text
 You are the [team name] team on this project. The project is in [folder], and your folder is [folder]. Read kb/WAYS_OF_WORKING.md first, then your team's kb and questions file, then the notes addressed to your team.
+```
+
+## Checking the project against the framework
+
+*At a gate, when the project grows, when the framework's version changes, or on the cadence you set. Best given to a session that didn't do the recent work.*
+
+```text
+Read this project against the AI Delivery Framework, in [folder]. Build nothing.
+1. Run the project check and give me its output.
+2. Go down the framework's kb/maps/WHAT_A_PROJECT_HAS.md. For each line say one of four: in use and kept (where you saw it); in use and drifted (what); not in use and not needed yet (why); not in use and needed now (what happened that calls for it).
+3. For each part in use, go down that part's "Check it" list.
+Report what drifted and what is needed now. Fix what is plainly a slip, ask me about the rest in docs/QUESTIONS.md, and put what waits under "Put off" in kb/FOCUS.md. Don't set anything up just because the framework has a page for it. Then write today's date on the Framework line of AGENTS.md.
 ```

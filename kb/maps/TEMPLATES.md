@@ -1,6 +1,6 @@
 # Every template, and where it goes
 
-*Each template sits with the part that explains it, in that part's `templates/` folder. This page is the one list of all of them.*
+*A map of the framework's own knowledge base ([index](../KB_INDEX.md)). Each template sits with the part that explains it, in that part's `templates/` folder. This page is the one list of all of them.*
 
 Each holds its shape and nothing else: replace the bracketed parts. Keep each file's italic notes until the agent has used that file once, then delete them. A table's one bracketed row shows its shape: write over it with the first real row. None contains example content you have to remove.
 

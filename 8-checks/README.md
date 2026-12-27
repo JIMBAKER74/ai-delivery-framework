@@ -40,6 +40,7 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `newest-round-asks` | *(a note)* The newest round of the questions file asks no question and raises no concern. On unfinished work that is a sign the agent has stopped comparing what it does with the rules | [2-ways-of-working](../2-ways-of-working/README.md) |
 | `focus-is-current` | The focus page is as new as the newest questions file | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `lessons-shaped` | The newest lessons say how each was found and what changed | [5-decisions](../5-decisions/README.md) |
+| `framework-checked` | *(a note)* When the project was last read against the framework, from the `Framework:` line of the agent's instructions, or that it hasn't been yet | [8-checks](#checking-the-project-against-the-framework) |
 | `one-owner-per-folder` | No folder is owned by two teams | [3-teams](../3-teams/README.md) |
 | `notes-open` | *(a note)* In each notes file between teams: the notes that ask for something and are still open or in progress, and any that ask for something and have no status | [3-teams](../3-teams/README.md) |
 | `work-on-one-machine` | *(a note)* In a git repository: commits no remote has, files changed and not committed in this folder or any worktree, and stashes. It fetches nothing, so it is as of the last fetch, and it never prints a remote's address | [2-ways-of-working](../2-ways-of-working/README.md) |
@@ -47,6 +48,31 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 **What the script can't see:** whether the Always list was written by the owner or typed by an agent; whether a rule is filled in beyond the line that names its check; whether a path named outside the maps is on disk; whether an answer given in conversation reached the file; whether a rule quotes the owner exactly; whether a ticked box was really seen; whether the report said what it depended on. Those are read by a person, or tested with an eval.
 
 **Running it on the past.** Check out an earlier state of the project from git and run the same script. It shows when a habit arrived and when it slipped.
+
+## Checking the project against the framework
+
+The framework isn't read once. A project takes up a few parts on day one and more as it grows, and what it took up drifts: a rule stops being cited, a page stops being kept, a piece the project now needs was never added. The file check catches some of that. The rest takes a read of the project against the framework.
+
+**When.**
+
+- At each gate.
+- When the project grows: a team, a repository, a product, or a person who answers is added.
+- When the framework's version changes ([UPGRADING.md](../UPGRADING.md)).
+- When the work has got less focused after a long stretch of change.
+- On whatever cadence the owner sets. No number of rounds is given here.
+
+**How.** Best done by a session that didn't do the recent work.
+
+1. Run the file check.
+2. Go down [what a project has, and when](../kb/maps/WHAT_A_PROJECT_HAS.md), line by line. For each, write one of four: in use and kept, with where it was seen; in use and drifted; not in use and not needed yet, with why; not in use and needed now, with what happened that calls for it.
+3. For each part in use, read that part's "Check it" list. It says what a script can't see.
+4. Use [the framework's kb](../kb/KB_INDEX.md) to find the page for anything that looks wrong. Don't re-read every page.
+
+**What comes of it.** A short section in the round's report: what drifted and what is needed now, each as a fix made, a question, or a row under "Put off" on the focus page. The date goes on the `Framework:` line of `AGENTS.md`, and the file check prints it (`framework-checked`).
+
+**What it is not.** It is not a reason to set up everything that has a page. A simple project stays simple, and "not needed yet" is a complete answer.
+
+The prompt for it is on [the prompts page](../2-ways-of-working/templates/PROMPTS.md).
 
 ## Publishing safely
 

@@ -1,6 +1,6 @@
 # [Project]: instructions for the agent
 
-Framework: ai-delivery-framework, version [1.0.0] ([tag or commit, if you have one]). Owner: [name].
+Framework: ai-delivery-framework, version [1.0.0] ([tag or commit, if you have one]). Owner: [name]. Last read against the framework: [not yet / the date, and the round].
 
 *A map, not a manual: short enough to read at the start of every session. The project's README and the first prompt point here; don't rely on a tool loading it by itself.*
 

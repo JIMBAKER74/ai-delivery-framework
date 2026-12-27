@@ -16,6 +16,7 @@
 | **Required / under consideration** | Whether a piece of work is committed or can still be cut without ceremony | [6-effort](6-effort/README.md) |
 | **Knowledge base (kb)** | The files that say what is true now and where things are | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Domain** | A body of content with one owner. The unit a map covers | [4-knowledge-base](4-knowledge-base/README.md) |
+| **Reading a project against the framework** | Going down the list of what a project has, part by part, to see what is kept, what drifted and what is now needed. Done at a gate, as the project grows, or on the owner's cadence | [8-checks](8-checks/README.md#checking-the-project-against-the-framework) |
 | **Map** | A table of where things are in one domain | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Index ID** | A short name for a place in the kb, such as `DATA.P2`, used to point across domains | [4-knowledge-base](4-knowledge-base/README.md) |
 | **One home** | A file or fact lives in one place, with the team that changes it. Others link to it | [4-knowledge-base](4-knowledge-base/README.md) |
