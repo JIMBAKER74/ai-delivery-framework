@@ -25,6 +25,9 @@ Nothing that passed the check before fails now. One thing moved: **the templates
 8. **`AGENTS.md`, "Before you report":** add the check's command, if it isn't there.
 9. **`docs/EFFORT.md`:** add the line for the estimate of the alternative from the [template](6-effort/templates/EFFORT.md), if someone on the project can make one.
 10. **At your next release,** write [the outcome](7-quality/templates/OUTCOME.md).
+11. **`docs/QUESTIONS.md`:** add the line at its top that says whose answers the file holds ([template](5-decisions/templates/QUESTIONS.md)). An answer from anyone else starts with their name.
+12. **`docs/PRODUCT.md`, "Who has a say":** each person is named, and the third column is now what is theirs to answer ([template](1-lifecycle/templates/PRODUCT.md)). If only the owner answers, one row says so.
+13. **`kb/DECISIONS.md` and your rules:** where an answer came from someone other than the owner, say who beside the quoted words. Nothing already written has to change.
 
 **The check:**
 

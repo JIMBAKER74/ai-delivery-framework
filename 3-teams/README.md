@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Split work between agents without losing the one voice that decides. A second agent session doesn't share the first one's memory, so everything that crosses between them has to be written, and each has to know what is its to change.
+Split work between agents without losing track of who decides. A second agent session doesn't share the first one's memory, so everything that crosses between them has to be written, and each has to know what is its to change.
 
 ## What a team is
 

@@ -67,7 +67,7 @@ It is easy to judge other frameworks by the failures your own was built to preve
 | # | The failure reported | Before | In 1.0.0 |
 |---|---|---|---|
 | 18 | One feature across several repositories | **Answered,** as written: a hub, contracts, one release gate | |
-| 19 | Several agents at once; several people on a team | **Partly.** Several agents: teams, one owner for each folder. Several people who decide: not covered | |
+| 19 | Several agents at once; several people on a team | **Partly.** Several agents: teams, one owner for each folder. Several people who answer: each by name, with one owner signing off each product; kept by hand, and what the toolset is for | |
 | 20 | Stakeholders who don't have the repository can't see the work | **Nothing.** | [A view and a voice](../stakeholders/README.md), with plain files. The newest page |
 
 ### Living with it over time

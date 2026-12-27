@@ -8,12 +8,12 @@
 
 | If you need | Read |
 |---|---|
-| What matters now, and what waits on the owner | [FOCUS.md](FOCUS.md) |
+| What matters now, and what waits on a person | [FOCUS.md](FOCUS.md) |
 | What the product is | `docs/PRODUCT.md` |
-| What the owner decided, in their words | [DECISIONS.md](../../5-decisions/templates/DECISIONS.md) |
+| What was decided, by whom, in their words | [DECISIONS.md](DECISIONS.md) |
 | Where a file is | The maps below |
-| What went wrong before | [LESSONS.md](../../5-decisions/templates/LESSONS.md) |
-| What was assumed | [ASSUMPTIONS.md](../../5-decisions/templates/ASSUMPTIONS.md) |
+| What went wrong before | [LESSONS.md](LESSONS.md) |
+| What was assumed | [ASSUMPTIONS.md](ASSUMPTIONS.md) |
 
 ## The domains
 
@@ -36,7 +36,7 @@
 |---|---|
 | Every round | The team's part of the focus page |
 | A file or folder is created, moved or retired | Its map row, the same round |
-| The owner decides something lasting | A row in the decisions page |
+| A person decides something lasting | A row in the decisions page |
 | Before every report | Run the project check |
 | The work gets less focused after a long stretch of change | A kb update first: maps against the disk, rules against the decisions |
 | Things can't be found in a folder | Its own `README.md` index |

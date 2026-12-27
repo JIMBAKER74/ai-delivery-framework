@@ -1,6 +1,8 @@
 # [Project or team]: questions and concerns
 
-*Only what needs the owner's decision, or stands in the way. Newest round on top. Each round opens with a few lines on what was done and what waits. Beyond those lines, no status or plans: those go in `docs/PRODUCT.md`, `docs/EFFORT.md` and `kb/FOCUS.md`. One number series for questions (Q1, Q2…) and one for concerns (C1, C2…); a number is never reused. Next: Q[n], C[n].*
+*Answers in this file are [name, role]'s, unless a response starts with another name. Everyone who answers is named in `docs/PRODUCT.md`, "Who has a say".*
+
+*Only what needs a person's decision, or stands in the way. Newest round on top. Each round opens with a few lines on what was done and what waits. Beyond those lines, no status or plans: those go in `docs/PRODUCT.md`, `docs/EFFORT.md` and `kb/FOCUS.md`. One number series for questions (Q1, Q2…) and one for concerns (C1, C2…); a number is never reused. Next: Q[n], C[n].*
 
 <!--
 The shape of a round. Copy this block for each new round, above the last one, and fill it in. The first session is Round 1.
@@ -11,13 +13,15 @@ The shape of a round. Copy this block for each new round, above the last one, an
 
 ### Q[n]. [The question in a line]
 
-[The situation: what the owner needs to know to answer, as what a person will see.]
+[**For:** a name, only when the question is for someone other than the person this file's answers usually come from.]
+
+[The situation: what the person answering needs to know, as what a person will see.]
 
 **Question:** [one matter]
 - A. [option] *(my pick)*
 - B. [option]
 
-**Default:** [what happens if the owner says nothing]
+**Default:** [what happens if nobody answers]
 
 **Response:** _(open)_
 
@@ -29,8 +33,9 @@ The shape of a round. Copy this block for each new round, above the last one, an
 **Response:** _(open)_
 
 After an answer, add under it:  **Round [N].** [what was done with it: the decision, rule or change it became]
-A question or a concern is never put in a table. The owner may answer in this file as plain text, and each one needs its own place for the answer.
+A question or a concern is never put in a table. A person may answer in this file as plain text, and each one needs its own place for the answer.
 
 A question found obsolete in a review reads:  **Response:** _(obsolete, [date]: [the reason])_
 An answer given in conversation is written in and marked:  *(from chat)*
+An answer from someone else starts with who:  **Response:** [Name]: [their words]
 -->

@@ -2,8 +2,8 @@
 
 | Term | What it means here | Page |
 |---|---|---|
-| **Owner** | The person who decides what the product is and answers the agent's questions. One voice | [2-ways-of-working](2-ways-of-working/README.md) |
-| **Stakeholder** | Someone whose need the product has to meet, or whose yes it needs, who doesn't direct the agents. Heard and quoted; the owner decides | [stakeholders](stakeholders/README.md) |
+| **Owner** | The person responsible for a product, who signs off its requirements and passes its gates. One for each product; another team's product can have another. The owner answers questions, or says who does | [5-decisions](5-decisions/README.md#who-answers-and-who-signs-off) |
+| **Stakeholder** | Anyone with a say in the product: someone whose need it has to meet, whose yes it needs, or who answers questions about it. Named on the product page with their role and what is theirs to answer. The owner is one | [stakeholders](stakeholders/README.md) |
 | **Agent** | An AI system that reads and writes the project's files and does the work | [2-ways-of-working](2-ways-of-working/README.md) |
 | **Session** | One conversation with an agent. It ends, and what it knew that isn't in a file ends with it | [3-teams](3-teams/README.md) |
 | **Round** | One cycle of read, work, ask, record and report, started by the owner | [2-ways-of-working](2-ways-of-working/README.md) |
@@ -20,11 +20,11 @@
 | **Index ID** | A short name for a place in the kb, such as `DATA.P2`, used to point across domains | [4-knowledge-base](4-knowledge-base/README.md) |
 | **One home** | A file or fact lives in one place, with the team that changes it. Others link to it | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Focus page** | The one page that says what matters now and what waits on the owner | [4-knowledge-base](4-knowledge-base/README.md) |
-| **Question** | Something only the owner can decide, written with a recommendation and a default | [5-decisions](5-decisions/README.md) |
-| **Default** | What the agent does meanwhile if the owner doesn't answer. The question stays open | [5-decisions](5-decisions/README.md) |
+| **Question** | Something only a person can decide, written with a recommendation and a default, and answered by a person who is named | [5-decisions](5-decisions/README.md) |
+| **Default** | What the agent does meanwhile if nobody answers. The question stays open | [5-decisions](5-decisions/README.md) |
 | **Concern** | A risk, with what would happen, what would be done, and by when | [5-decisions](5-decisions/README.md) |
-| **Decision** | An answer that outlasts the round, recorded with the owner's words | [5-decisions](5-decisions/README.md) |
-| **Rule** | A numbered statement of how the product must behave, quoting the owner | [5-decisions](5-decisions/README.md) |
+| **Decision** | An answer that outlasts the round, recorded with the words of the person who gave it, and who that was | [5-decisions](5-decisions/README.md) |
+| **Rule** | A numbered statement of how the product must behave, quoting the person whose answer made it one | [5-decisions](5-decisions/README.md) |
 | **Assumption** | What the agent supplied when a requirement left a gap, logged when it's made | [5-decisions](5-decisions/README.md) |
 | **Lesson** | A mistake worth remembering, with the rule it left and the next case it should change | [5-decisions](5-decisions/README.md) |
 | **Ground rules** | What the owner and the agents have agreed to hold to: the Always and Never lists. They bind people and agents alike, and they are the owner's | [0-start](0-start/README.md) |

@@ -9,7 +9,7 @@ This project uses the AI Delivery Framework. The framework's pages are in [folde
 
 Today is discovery. Don't build or draft anything yet.
 1. Read everything in this folder and [any other folders or links]. Write what you found in docs/DISCOVERY.md (a tenth file, written once, beside the nine that were copied).
-2. Write the product in a page in docs/PRODUCT.md, with a not-yet list and who has a say besides me. Leave "what it must always have" as I wrote it in AGENTS.md.
+2. Write the product in a page in docs/PRODUCT.md, with a not-yet list, and who has a say besides me: each person's name and role, and ask me which kinds of question each may answer. Leave "what it must always have" as I wrote it in AGENTS.md.
 3. Before you ask, go through the framework's list of where to look for what's missing (5-decisions, "Where to look for what's missing"), and mark each line clear, partly clear or missing, in docs/DISCOVERY.md. Then ask me your questions in docs/QUESTIONS.md, about what's missing, in the shape described there: the situation, one question, your pick, a default.
 4. If anything here was copied from another project, list every rule or mechanic it carries over in kb/ASSUMPTIONS.md.
 5. Fill in kb/FOCUS.md with what you understand my goals to be, in my words where I've given them.

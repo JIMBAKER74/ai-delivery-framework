@@ -8,7 +8,7 @@ Framework: ai-delivery-framework, version [1.0.0] ([tag or commit, if you have o
 
 1. Read `kb/KB_INDEX.md`, then `kb/FOCUS.md`. Then the map and the rules of the domain your work is in, and no other domain's. Read them again when you are unsure, or after your tool has shortened the conversation.
 2. Read the newest ten entries of `kb/LESSONS.md`.
-3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:**. The owner sometimes answers without saying so.
+3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:** and whose it is. A person sometimes answers without saying so.
 4. If the project has `kb/CREDENTIALS.md`, read it before you run a command: it says where credentials are kept, so you know what not to print.
 5. If the owner hasn't said which team you are, and this project has teams, ask before you work.
 
@@ -49,17 +49,17 @@ Framework: ai-delivery-framework, version [1.0.0] ([tag or commit, if you have o
 | Something you assumed to fill a gap | `kb/ASSUMPTIONS.md` |
 | A mistake worth remembering | `kb/LESSONS.md` |
 | Something you are putting off | `kb/FOCUS.md`, under "Put off", with what it waits on |
-| What a stakeholder said | Their review page, word for word, then a question to the owner |
+| What a stakeholder said | Their review page, word for word; then, unless it answers a question that is theirs, a question to whoever answers that kind |
 | Where a file is | `kb/maps/` |
 
 ## Asking
 
-- Search the owner's earlier answers before you ask. Asking again what was answered is a failure.
+- Search the earlier answers before you ask. Asking again what was answered is a failure.
 - Each question: the situation, one **Question:** line, options with your pick, a **Default:**, then `**Response:** _(open)_`.
 - One matter per question. Say what a person will see, not what the code does.
 - Ask before building when the choice touches the Always list, money, an outside body's rules, or anything costly to undo. Otherwise build the likeliest reading, log the assumption, and ask beside it.
 - An answer given in conversation goes into the file that round, marked *(from chat)*. Never edit an answer.
-- Someone who isn't the owner (a partner, a client, a reviewer, a tester) is heard and quoted, with who and when. What they say becomes a question to the owner. It is not a requirement until the owner answers.
+- Every answer comes from a person, and is recorded with who gave it. Who answers what is in `docs/PRODUCT.md`, "Who has a say". An answer on a kind of question that is theirs stands. Anything else a person says is quoted, with who and when, and becomes a question to whoever answers that kind: the owner, unless that page names someone else. The owner signs off the requirements.
 - What the owner hasn't decided is written as not decided. Log an assumption as an assumption. Never write a decision or a "not applicable" the owner didn't give.
 
 ## Working

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-One rhythm for every session, so the owner knows what to expect from the agent and the agent knows what it may do without asking. The unit is the **round**: the agent reads, works, asks and reports, and the owner answers.
+One rhythm for every session, so the owner knows what to expect from the agent and the agent knows what it may do without asking. The unit is the **round**: the agent reads, works, asks and reports, and a person answers. Most often that is the owner. It doesn't have to be ([who else answers](#who-else-answers)).
 
 ## The two parts
 
@@ -17,9 +17,9 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 
 ## A round
 
-1. **The owner answers, then starts the round.** The prompt says where the answers are and repeats the one that matters most. The file is the record; the prompt is the emphasis. Use both.
+1. **The questions are answered, then the round is started,** by the owner or whoever directs this team's sessions. The prompt says where the answers are and repeats the one that matters most. The file is the record; the prompt is the emphasis. Use both.
 2. **Read.** `kb/KB_INDEX.md`, `kb/FOCUS.md`, the newest lessons, then the newest round of the questions file with every answer. The owner sometimes answers in the file without saying so: compare it with last round (`git diff` on the questions file shows it).
-3. **Turn answers into decisions and rules.** The owner's words are quoted, never edited.
+3. **Turn answers into decisions and rules.** The words of whoever answered are quoted with their name, never edited.
 4. **Estimate what's new** in the ledger, before starting it.
 5. **Do the work,** where the owner can see it: on a branch that is pushed the day it's made, when the project has a remote of its own. A worktree, a local branch or a stash is never the only place a change lives. The built thing, its checks and its papers change in the same round. The papers are never left to catch up.
 6. **Check it the way a person will meet it.** On a device, in the built file, on the page as published.
@@ -55,11 +55,18 @@ A yes covers what was asked, once. It isn't a standing permission. It names the 
 
 The one exception is a named, repeatable, private act the owner has asked for as a habit, such as pushing a team's own private repository each round. It's a decision, recorded with the owner's words. It never covers a public place, a submission, a deletion or a purchase, and it ends the day the repository becomes public.
 
-## When the owner is away, or someone else may answer
+## Who else answers
 
-The owner can name someone to answer for them: who, for which kinds of question, and until when. That is a decision, recorded with the owner's words like any other. What it doesn't name still waits for the owner.
+Questions can be answered by different people. What matters is that each answer comes from a person, and that we know who ([5-decisions](../5-decisions/README.md#who-answers-and-who-signs-off)).
 
-While the owner is away with nobody named, anything that needs a yes waits, and everything else goes on with each open question standing on its default. The first report after the owner returns says what waited and what went ahead on a default, before anything else.
+- The product page's "Who has a say" names each person, their role, and the kinds of question that are theirs to answer. The owner writes that, and changing it is a decision recorded with the owner's words.
+- An answer from a named person, on a kind of question that is theirs, stands. It is recorded with their name, and the round's report says which answers were not the owner's.
+- What nobody else was given still waits for the owner.
+- The owner signs off the requirements, at each gate.
+
+## When the owner is away
+
+While the owner is away and a question is nobody else's to answer, anything that needs a yes waits, and everything else goes on with each open question standing on its default. The first report after the owner returns says what waited and what went ahead on a default, before anything else.
 
 ## When the agent disagrees
 

@@ -1,6 +1,6 @@
 # AI Delivery Framework
 
-**How to set up and run a project where AI agents do most of the work, a person owns the decisions, and the people the work is for can see it and be heard.**
+**How to set up and run a project where AI agents do most of the work, people decide what the product is, and everyone with a say can see the work and be heard.**
 
 *Version 1.0.0, December 2026. Written from products that shipped: see [where it comes from](#where-it-comes-from).*
 
@@ -15,11 +15,11 @@ Most ways of working with AI agents are made by engineers for engineers. The per
 This framework starts from the other end:
 
 1. **Stakeholders have a view and a voice.** The people a product is for, and the people who have to live with it, can follow the work while it can still change, and what they say reaches it in their own words ([stakeholders](stakeholders/README.md)).
-2. **The owner decides the product,** in writing, and the agent's account of a decision is kept apart from the owner's own words ([5-decisions](5-decisions/README.md)).
+2. **People decide the product, in writing.** Every question is answered by a person, and we know who. One person, the product's owner, is responsible for it and signs off its requirements. An agent's account of a decision is kept apart from the person's own words ([5-decisions](5-decisions/README.md#who-answers-and-who-signs-off)).
 3. **The agent asks, and says what it assumed.** It doesn't fill a gap with a confident guess and build on it.
 4. **The engineering method is left to your agent tool and your team,** on purpose. The gains we see are in getting the product right, not in how the code is written.
 
-**What it costs.** Answering an agent's questions is work, and it is the owner's. So is the first day: reading these pages, writing the ground rules, and, where there are stakeholders, carrying a page out to them and their answer back. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that a stakeholder doesn't have to read and write plain files to take part, is in [what is being worked on](ROADMAP.md).
+**What it costs.** Answering an agent's questions is work, and it is a person's: the owner's, or whoever the owner has asked to answer. So is the first day: reading these pages, writing the ground rules, and carrying a page out to anyone who doesn't work in the project's files, and their answer back. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it is in [what is being worked on](ROADMAP.md). That includes a toolset, so that several people can answer and review without reading and writing plain files, and so that each person's responses are tracked and organised.
 
 ## Where it comes from
 
@@ -35,9 +35,9 @@ This framework starts from the other end:
 
 An agent starts every session knowing only what's in front of it, and it fills any gap with a confident guess. A project that runs for weeks needs the decisions, the state and the rules written where the next session will read them, and a rhythm that keeps them true. This framework is that set of files and that rhythm.
 
-**Use it when** one person, or one small group that speaks with one voice, owns the decisions; agents do most of the building or writing; and the result has to be delivered and keep working, not just demonstrated.
+**Use it when** each product has one person responsible for it, who signs off its requirements; agents do most of the building or writing; and the result has to be delivered and keep working, not just demonstrated. Others can answer questions and review beside that person, each by name.
 
-**Don't use it for** a script, a spike or a one-sitting task. The structure costs more than it returns until the work outlasts a few sessions. It also doesn't yet cover several decision-makers who disagree ([known gaps](#status-and-known-gaps)).
+**Don't use it for** a script, a spike or a one-sitting task. The structure costs more than it returns until the work outlasts a few sessions.
 
 ## Quick start
 
@@ -122,13 +122,13 @@ Run from your project's folder. It reads your files and changes nothing. It repo
 
 **What it doesn't cover yet:**
 
-- **One voice for decisions.** It assumes the owner answers every question. Stakeholders are heard; several decision-makers aren't covered.
-- **Answering costs the owner time.** See [what it costs](#what-it-puts-first).
+- **Several people answering is kept by hand.** Any named person with a say can answer a question, and the owner signs off the requirements ([who answers](5-decisions/README.md#who-answers-and-who-signs-off)). In plain files that is a name on each answer. On the first projects one person answered the questions. We are working on tools that track and organise different stakeholders' responses, so that requirements are collected more completely and a bad assumption or a misreading is caught sooner.
+- **Answering costs a person time.** See [what it costs](#what-it-puts-first).
 - **Eval runs from outside.** Five cases ship with graders, and twelve runs are recorded, all passes ([results](9-evals/RESULTS.md)). They were made from the session that keeps the framework. Runs in a clean session, and by other people, are next.
-- **The stakeholders page is the newest.** It is written from how the first projects worked with a planning partner, testers and outside reviewers. A larger group of stakeholders is what the toolset is for.
+- **Stakeholders take part through plain files.** Who has a say, how each sees the work and how their words reach it are written from how the first projects worked with a planning partner, testers and outside reviewers ([stakeholders](stakeholders/README.md)). With plain files someone carries each page out and each answer back. Making that light for a larger group is what the toolset is for.
 - **It installs nothing.** It is instructions, templates, and scripts that only read: a project check, a public check, and a grader for each eval case. A toolset is being designed ([what is being worked on](ROADMAP.md)).
 - **Regulated work** has a first page, from one project ([adapt](adapt/regulated-work.md)).
-- **Not covered:** teams of people who each direct their own agents on one codebase. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
+- **Several people each directing their own agents on one codebase** follow the same rules as any teams: one owner for each folder, notes, and contracts ([3-teams](3-teams/README.md)). We haven't yet run a project that way with more than one person directing. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
 
 The public record of the first project, with what was measured kept apart from what was estimated: [tws-ai-spec](https://github.com/JIMBAKER74/tws-ai-spec).
 

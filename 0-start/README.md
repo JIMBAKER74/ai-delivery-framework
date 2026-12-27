@@ -69,7 +69,7 @@ A first session meets a dozen things that are the owner's to choose and that nob
 - **No domain is named in the hub** until the owner has approved the blueprint ([4-knowledge-base](../4-knowledge-base/README.md)). Until there are maps, the table in the project's README says where things are.
 - **Where a template asks for a team and there is one agent,** write "the project".
 - **Where a template asks for the owner's words and there are none,** write "none yet", put what you were told beside it marked as not the owner's, and ask the owner to confirm it.
-- **Whoever starts a session and isn't the owner** is heard like any stakeholder: what they say is information, and the decisions wait for the owner.
+- **Whoever starts a session and isn't the owner** is a person with a say, and is treated as the product page names them. If it gives them kinds of question to answer, their answers there stand, by name. If it doesn't name them yet, what they say is kept word for word as theirs, and the decisions wait for the owner.
 - **If the folder isn't a git repository,** the session says so and asks. It makes no remote and pushes nothing.
 - **The project check runs before the first report,** like any other.
 
@@ -95,7 +95,7 @@ Add a piece when the failure it prevents shows up. Not before.
 | Keeping the record by hand costs more than it gives, or a second machine or person joins | Scripts first, then a tool | [adapt: tools and scale](../adapt/tools-and-scale.md) |
 | You can't find things in a folder | A map in `kb/maps/`, and an index in the folder | [4-knowledge-base](../4-knowledge-base/README.md) |
 | A second agent builds another part | A team for each part, and a contract between them | [3-teams](../3-teams/README.md) |
-| Someone besides you has a say in the product, or has to live with it | A line for each in the product page, and a review page for what they look at | [stakeholders](../stakeholders/README.md) |
+| Someone besides you has a say in the product, answers questions about it, or has to live with it | A line for each in the product page, with what is theirs to answer, and a review page for what they look at | [stakeholders](../stakeholders/README.md) |
 | A release or a publication is coming | A checklist in the order it can be done | [7-quality](../7-quality/README.md) |
 | An answer has become a rule | Something that checks it besides the builder's word, named in the rule, and when it runs | [9-evals](../9-evals/README.md) |
 | One questions file is holding several products | One questions file per product or team | [3-teams](../3-teams/README.md) |

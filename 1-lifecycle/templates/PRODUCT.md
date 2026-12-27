@@ -24,12 +24,12 @@
 
 ## Who has a say
 
-*Everyone whose need the product has to meet, or whose yes it needs. The owner decides; the others are heard, and the page says so (the framework's page: `stakeholders/README.md`).*
+*Everyone whose need the product has to meet, whose yes it needs, or who answers questions about it. Each is a person, named. The owner signs off the requirements; anyone here may answer the kinds of question written beside their name (the framework's pages: `stakeholders/README.md` and `5-decisions/README.md`).*
 
-| Who, by role | What they care about | What is theirs to decide | How they see the work |
+| Who: name and role | What they care about | What is theirs to answer | How they see the work |
 |---|---|---|---|
-| [the owner] | [everything] | [everything not given to someone below] | [the reports and the files] |
-| [a partner, a client, a reviewer, a tester] | [in their words where they gave them] | [nothing, or the one area the owner gave them] | [a review page, a rendered copy, a link to a running build] |
+| [name], the owner | [everything] | [everything not given to someone below; signs off the requirements and passes the gates] | [the reports and the files] |
+| [name], [a partner, a client, a designer, an engineer, a reviewer, a tester] | [in their words where they gave them] | [nothing yet; or the kinds of question the owner gave them] | [a review page, a rendered copy, a link to a running build] |
 
 ## What it must always have
 

@@ -5,7 +5,7 @@ Twelve, numbered so any page, question or lesson can cite one. Each says what to
 <a id="p1"></a>
 ### P1. The owner's requirements drive the specification, and the specification drives the work
 
-The agent doesn't decide what the product is. It asks, the owner answers, and the answer becomes part of the specification the work follows. → [5-decisions](5-decisions/README.md)
+The agent doesn't decide what the product is. It asks, a person answers by name, the product's owner signs off the requirements, and the answer becomes part of the specification the work follows. → [5-decisions](5-decisions/README.md)
 
 <a id="p2"></a>
 ### P2. Decisions and state live in files, not in the conversation
@@ -20,12 +20,12 @@ A file that starts doing two jobs is split. A fact lives in one place and everyt
 <a id="p4"></a>
 ### P4. An order of authority
 
-For what the thing does now: the built thing, then the knowledge base, then every other paper. For what it must do: the owner's words. Where the built thing breaks a rule that quotes the owner, the built thing is wrong. → [7-quality](7-quality/README.md)
+For what the thing does now: the built thing, then the knowledge base, then every other paper. For what it must do: the requirements the owner signed off, in the words of whoever gave each answer. Where the built thing breaks a rule that quotes them, the built thing is wrong. → [7-quality](7-quality/README.md)
 
 <a id="p5"></a>
 ### P5. The agent asks in writing, with a recommendation and a default
 
-Left alone, an agent assumes. So asking is part of its instructions: the situation, one question, its pick, and what happens if the owner says nothing. The owner asks for questions and concerns every round, and reads a round with none as a sign. → [5-decisions](5-decisions/README.md), [2-ways-of-working](2-ways-of-working/README.md)
+Left alone, an agent assumes. So asking is part of its instructions: the situation, one question, its pick, and what happens if nobody answers. The owner asks for questions and concerns every round, and reads a round with none as a sign. → [5-decisions](5-decisions/README.md), [2-ways-of-working](2-ways-of-working/README.md)
 
 <a id="p6"></a>
 ### P6. Every assumption is written down

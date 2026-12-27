@@ -28,9 +28,11 @@ Version 1.0.0 says a requirement becomes an eval ([9-evals](9-evals/README.md)).
 
 A prototype, a product meant to grow, an existing product taken in, work inside a company with its own reviews: each needs different things on its first day. Today the check asks all of them for the same nine files. It should ask for what the kind needs, without the set-up becoming an interview.
 
-## 4. More than one person who decides
+## 4. Several people's answers, tracked and organised
 
-Everything here depends on one voice answering. Stakeholders are heard ([stakeholders](stakeholders/README.md)); several deciders are not yet covered.
+**Today:** a question is answered by a person, by name, and one person signs off each product's requirements ([who answers](5-decisions/README.md#who-answers-and-who-signs-off)). By hand that is a name on each answer and a table of who answers what. On the first projects one person answered.
+
+**Being worked on:** tools that track and organise different stakeholders' responses: who was asked, who answered, in what words, and where two answers disagree. The aim is that requirements are collected more completely, and that an issue which comes from a bad assumption or a misreading is caught sooner. It is part of the toolset, below.
 
 ## 5. Planning as a guardrail
 
@@ -38,14 +40,18 @@ The engineering method is left to the agent tool on purpose. Not every model pla
 
 ## 6. The toolset
 
-The pages work with plain files. Plain files can't let a person point at part of a screen, don't tell anyone that something changed, and leave the record to be kept by hand. A toolset is being designed for that, in four parts:
+The pages work with plain files. Plain files can't let a person point at part of a screen, don't tell anyone that something changed, and leave the record to be kept by hand.
 
-- **Review** for people who aren't engineers: open a document, a diagram or a running screen at a named version, point at part of it, say what you think, and see what became of it.
-- **Questions and decisions:** the owner's questions, answers, decisions and assumptions, and the effort beside them.
+**What is being built is one toolset for everyone who reviews.** As agents take on the engineering, the engineer's part becomes review too. So the designer, the engineer, the person responsible for the product and the people who lead the work are all doing the same kind of thing: looking at what was built from where they stand, and saying what they think. All of it leads to requirements. To an engineer the toolset is the place they work with an agent. To everyone else it is a place to read, try, comment, answer and approve, with nothing of the engineering in the way. What each person says has to be organised, lined up with what the others said, and squared with the goals, the people and the time there are.
+
+Its parts:
+
+- **Review:** open a document, a diagram or a running screen at a named version, point at part of it, say what you think, and see what became of it.
+- **Questions and decisions:** questions, answers, decisions and assumptions, each with who gave it, and the effort beside them.
 - **Conversations** between people and agents, with who is present and what is waiting.
 - **A record** that ties what was said to what was decided and what was changed, with no central server. Version control sits underneath, and the person using it never has to see it.
 
-Nothing is released. Where a working tool already does a part well, the plan is to use it and not to build another ([research](research/who-else.md)).
+**How it is being built.** Several open tools already do a part of this well ([research](research/who-else.md)). The first approach being tried is to adopt them: start from their code, build them ourselves, keep what fits, remove what doesn't, and add what none of them has, which is each person's words kept in the project with who said them. Nothing is released.
 
 ## 7. Runs in a clean session, and by other people
 

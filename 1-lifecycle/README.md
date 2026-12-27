@@ -23,7 +23,7 @@ For a document project the same phases read: gather and ask · a first draft or 
 
 1. In `docs/PRODUCT.md`, give each product a line: its name and its phase.
 2. In the effort ledger, mark each piece required or under consideration from the prototype on.
-3. When a product is ready to leave a phase, the agent says so in its report and lists the gate's conditions with where each was seen. The owner says yes or no. A gate is the owner's decision. Where the owner has made a stakeholder's yes a condition, the gate's conditions list it, with their words ([stakeholders](../stakeholders/README.md)).
+3. When a product is ready to leave a phase, the agent says so in its report and lists the gate's conditions with where each was seen. The owner says yes or no. A gate is the owner's decision, and passing it is the owner's sign-off of the requirements as they stand: the product page and the rules, whoever gave each answer ([who answers](../5-decisions/README.md#who-answers-and-who-signs-off)). Where the owner has made a stakeholder's yes a condition, the gate's conditions list it, with their words ([stakeholders](../stakeholders/README.md)).
 4. **A gate is a trigger for the checks of the requirements.** Before the agent says a product is ready to leave Build or Release, the checks its rules name are run again, by something other than the agent that built the work ([9-evals](../9-evals/README.md)). The owner's own review comes after, and is not replaced by them.
 
 ## Keep it

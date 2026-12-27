@@ -11,7 +11,7 @@ Say how much structure each size of project needs, and what breaks at each step 
 The starting shape, and enough for most projects.
 
 - **Files:** the nine starting files.
-- **Talk:** the owner and one agent, through one questions file.
+- **Talk:** the owner and one agent, through one questions file. Anyone else who answers does so by name.
 - **What breaks first:** the questions file starts holding several products, or one session can no longer read enough at the start to work well.
 
 ### 2. One repository, several teams
@@ -55,9 +55,16 @@ A product with separately built parts: apps, a server, a website, each in its ow
   - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads, and which branch it is on.
   - The hub starts managing the spokes. It shouldn't: it owns what's shared and the gate, not their work.
 
-### 4. Several owners
+### 4. Several people who answer, and several owners
 
-Not covered yet. Everything above depends on one voice answering. With several decision-makers, the minimum is one named decider per domain, written in the teams table, and one of them breaking ties. We haven't run a project this way yet.
+Nothing above depends on one person answering every question. It depends on each answer coming from a person, on knowing who, and on one person signing off each product's requirements ([who answers, and who signs off](../5-decisions/README.md#who-answers-and-who-signs-off)).
+
+- **Several people answering for one product:** the product page names each, with the kinds of question that are theirs. Each answer carries its name. The owner signs off at the gates.
+- **Several owners:** one for each product or team, written in the teams table. Each signs off their own product's requirements. Where two products meet, the contract between them is what both owners agreed, and a tie goes to whoever the teams table names for it.
+- **Talk:** each person answers in the questions file of the team that asked. A question for someone outside the team's usual answerer says who it is for.
+- **What breaks first, by hand:** the same question reaches two people in two files; an answer sits unseen because the person it was for doesn't open the repository; nobody can see at once what waits on whom. This is where the toolset is aimed ([what is being worked on](../ROADMAP.md)).
+
+On the first projects one person owned every product and answered the questions. That was how those projects were staffed, not a rule. A project with several owners hasn't been run yet.
 
 ### Beside these: several projects, one owner
 
