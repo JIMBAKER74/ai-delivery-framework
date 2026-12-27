@@ -44,10 +44,10 @@ Don't fill a map until the owner has approved the blueprint (step 6). A map draw
 4. **Decide who owns each domain,** and write it in the hub's table. One owner each. Ask how the domains meet in daily work, and how something that belongs to two is handled: the default is one home with cross-references (the rules below). The owner confirms that, or writes their own tie-breaker.
 5. **Give the domains IDs.** A short code for the domain, then a node for each level it needs: `APP.PAY`, `DATA.P2`, `JOB.P.273`. Use a number the folder already uses where there is one. IDs are for pointing from one domain to another, in a question, a note or a map. Inside its own folder a file is just its path.
 6. **Show the owner the blueprint, and wait for their yes:** the domain table, the ID scheme, the top two or three levels of each domain, and the map's columns. Nothing is filled in before it.
-7. **Write the hub** from the [template](../templates/KB_INDEX.md): the domain table, the start-here table, the rules below.
-8. **Write a map for each dense domain** from the [template](../templates/MAP.md). One row per thing someone would look for: its ID, what it is, its path, its state, and who else uses it. Write paths in backticks so the check can read them. Map a dense domain a batch at a time. Something that could sit in two places goes to the owner as a question, not into the nearer row. When a node gets crowded, propose a split.
-9. **Write the focus page** from the [template](../templates/FOCUS.md). Use the owner's words for the goals, quoted with the date.
-10. **Point every reader at it.** The project's `README.md` says the kb is the place to start ([template](../templates/PROJECT_README.md)); the first lines of `AGENTS.md` say read `kb/KB_INDEX.md`, then `kb/FOCUS.md`; and the prompts name both. A codebase or a folder that lives outside this repository gets a row in the hub's domain table, with where it is.
+7. **Write the hub** from the [template](templates/KB_INDEX.md): the domain table, the start-here table, the rules below.
+8. **Write a map for each dense domain** from the [template](templates/MAP.md). One row per thing someone would look for: its ID, what it is, its path, its state, and who else uses it. Write paths in backticks so the check can read them. Map a dense domain a batch at a time. Something that could sit in two places goes to the owner as a question, not into the nearer row. When a node gets crowded, propose a split.
+9. **Write the focus page** from the [template](templates/FOCUS.md). Use the owner's words for the goals, quoted with the date.
+10. **Point every reader at it.** The project's `README.md` says the kb is the place to start ([template](../0-start/templates/PROJECT_README.md)); the first lines of `AGENTS.md` say read `kb/KB_INDEX.md`, then `kb/FOCUS.md`; and the prompts name both. A codebase or a folder that lives outside this repository gets a row in the hub's domain table, with where it is.
 
 **A map drafted from the folders alone, with no questions asked, is a blueprint, not a map.** It's a fair first draft on a project that's already running. It goes to the owner at step 6 like any other.
 
@@ -99,3 +99,13 @@ And by reading:
 - Is there a rule in the file every session reads that applies to one domain only? It belongs with that domain.
 - Did the owner approve the domains, the IDs and the split of each dense domain before the maps were filled? Their yes is a row in the decisions page.
 - Is there a row that was a guess between two places? It should have been a question.
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`FOCUS.md`](templates/FOCUS.md): the focus page
+- [`KB_INDEX.md`](templates/KB_INDEX.md): the knowledge base's index
+- [`MAP.md`](templates/MAP.md): a map of one domain
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

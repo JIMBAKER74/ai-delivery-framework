@@ -79,8 +79,8 @@ If the product itself uses a model for something a person will see or rely on, i
 
 ## Set it up
 
-1. Make `evals/` in the project, with `cases/` and a results page from the [template](../templates/EVAL_RESULTS.md).
-2. **Start with three cases from your own lessons,** the ones that cost the most. Write each from the [case template](../templates/EVAL_CASE.md).
+1. Make `evals/` in the project, with `cases/` and a results page from the [template](templates/EVAL_RESULTS.md).
+2. **Start with three cases from your own lessons,** the ones that cost the most. Write each from the [case template](templates/EVAL_CASE.md).
 3. **Cut the case's files down from the real round where it went wrong,** then replace every name and detail with made-up ones. A few hundred lines is enough. A case that starts from what really happened is truer than one imagined.
 4. **Write the grader before the first run.** Prefer a script: a quotation is in the files or it isn't; a folder was changed or it wasn't. Where only a reader can tell, write the rubric as yes-or-no questions, and have a second reader mark a sample so you know how far the two agree.
 5. **Try the grader on two answers you wrote yourself,** one that should pass and one that should fail, and keep both beside the case. That tests the grader. It isn't a run.
@@ -116,3 +116,12 @@ If the product itself uses a model for something a person will see or rely on, i
 | [set-up-from-the-readme](cases/set-up-from-the-readme/CASE.md) | These pages: can a fresh agent set a project up from them, and where does it guess? | A script, and a count |
 
 Their runs are recorded in [RESULTS.md](RESULTS.md).
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`EVAL_CASE.md`](templates/EVAL_CASE.md): one eval case
+- [`EVAL_RESULTS.md`](templates/EVAL_RESULTS.md): the table of eval runs
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

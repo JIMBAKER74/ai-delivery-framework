@@ -116,3 +116,15 @@ The check script covers the first two, and counts the open questions so you can 
 - Pick one thing removed, switched off or left out last round: does the report say what the search of the decisions found?
 - After a decision, search the changed pages for the old claim: every hit is struck or gone.
 - Pick one thing the agent built last round that nobody specified: is its assumption in the log?
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`ASSUMPTIONS.md`](templates/ASSUMPTIONS.md): the assumptions log
+- [`DECISIONS.md`](templates/DECISIONS.md): the decisions page
+- [`LESSONS.md`](templates/LESSONS.md): the lessons page
+- [`QUESTIONS.md`](templates/QUESTIONS.md): the questions file
+- [`RULE.md`](templates/RULE.md): one rule
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

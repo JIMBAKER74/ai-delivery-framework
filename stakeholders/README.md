@@ -43,8 +43,8 @@ A stakeholder has to be able to follow the work without the repository, the agen
 
 ## Set it up
 
-1. In `docs/PRODUCT.md`, fill in "Who has a say" ([template](../templates/PRODUCT.md)): each person by role, what they care about, what is theirs to decide, and how they see the work.
-2. For each thing a stakeholder is asked to look at, make a review page from the [template](../templates/REVIEW.md), in `docs/reviews/`. One page per stakeholder and subject.
+1. In `docs/PRODUCT.md`, fill in "Who has a say" ([template](../1-lifecycle/templates/PRODUCT.md)): each person by role, what they care about, what is theirs to decide, and how they see the work.
+2. For each thing a stakeholder is asked to look at, make a review page from the [template](templates/REVIEW.md), in `docs/reviews/`. One page per stakeholder and subject.
 3. Say in the page how to open the thing itself, in steps a person who has never seen the project can follow.
    - **How the answer comes back:** whatever way the person chose (a reply, a marked-up copy, a call). The agent writes it into the review page word for word, with who said it, when, and how it arrived.
 4. Send it, or have the owner send it. Sending something outside the project needs the owner's yes ([ways of working](../2-ways-of-working/README.md)).
@@ -70,3 +70,11 @@ A stakeholder has to be able to follow the work without the repository, the agen
 - **Their time.** Reviewing is work for them as answering is for the owner. This page keeps it small. It doesn't make it free.
 
 These are what the toolset is for.
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`REVIEW.md`](templates/REVIEW.md): a review page for one stakeholder
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

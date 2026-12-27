@@ -25,7 +25,7 @@ One rhythm for every session, so the owner knows what to expect from the agent a
 6. **Check it the way a person will meet it.** On a device, in the built file, on the page as published.
 7. **Ask.** New questions and concerns go at the top of the questions file.
 8. **Record.** Actuals in the ledger; map rows for anything created, moved or retired; the focus page; a lesson if one was earned.
-9. **Report.** The outcome first, then what was seen and where, what was not checked, and what waits on the owner. The report is also written into the project: as the paragraph that opens that round in the questions file, or, once reports grow long or there are several teams, in a rounds file ([template](../templates/ROUNDS.md)). The conversation is never its only copy.
+9. **Report.** The outcome first, then what was seen and where, what was not checked, and what waits on the owner. The report is also written into the project: as the paragraph that opens that round in the questions file, or, once reports grow long or there are several teams, in a rounds file ([template](templates/ROUNDS.md)). The conversation is never its only copy.
 
 ## Ask for questions and concerns, every round
 
@@ -74,7 +74,7 @@ A report is for someone who wasn't watching. It opens with what was found or fin
 ## Set it up
 
 1. Put the round's reading list in `AGENTS.md` (the template has it).
-2. Keep the prompts from [`templates/PROMPTS.md`](../templates/PROMPTS.md) where you can paste them.
+2. Keep the prompts from [`templates/PROMPTS.md`](templates/PROMPTS.md) where you can paste them.
 3. Decide once what counts as "hard to undo" on your project and write it under **Never** in `AGENTS.md`. The template has a starting set to keep or strike.
 4. Say how you want reports, technical or plain, and write it in `AGENTS.md`.
 
@@ -91,3 +91,12 @@ The agent follows the round every session. The owner's part is two habits: answe
 - The focus page was changed in the newest round.
 - Nothing outward happened without a yes that can be pointed to, and each yes names the version it was given for.
 - If someone answers for the owner, a decision row says who, for what and until when.
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`PROMPTS.md`](templates/PROMPTS.md): the prompts that start a session
+- [`ROUNDS.md`](templates/ROUNDS.md): the rounds file, for when reports grow long
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

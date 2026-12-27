@@ -31,7 +31,7 @@ Let the owner see what the work will take before it starts, see scope growing wh
 
 ## Set it up
 
-1. Copy [`templates/EFFORT.md`](../templates/EFFORT.md) to `docs/EFFORT.md`. Write your scale in its header.
+1. Copy [`templates/EFFORT.md`](templates/EFFORT.md) to `docs/EFFORT.md`. Write your scale in its header.
 2. List the products.
 3. Before the first build, ask the agent to split the work and estimate it. Read the list; cut or keep each piece under consideration.
 4. With several teams: one ledger with a team column, or one per team. Either way, each team writes its own rows where they live. Nobody copies a figure from one file into another. A tracker can hold it; the file works without one.
@@ -43,3 +43,11 @@ The agent, every round: an estimate before a piece starts; the actual, scope cha
 ## Check it
 
 The check script reports: an empty ledger; a shipped piece with no actual; an estimate written in hours or days; a row with no product. By reading: does the newest row belong to the newest round? Is any estimate written in two files?
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`EFFORT.md`](templates/EFFORT.md): the effort ledger
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

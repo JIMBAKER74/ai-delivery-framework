@@ -43,14 +43,14 @@ An agent starts every session knowing only what's in front of it, and it fills a
 
 For one person and one agent. About an hour, most of it answering the agent's first questions.
 
-1. Copy the starting files into your project, or ask your agent to. From your project's folder, with this repo cloned beside it:
+1. Copy the starting files into your project, or ask your agent to. Each template sits with the part that explains it, in that part's `templates/` folder. From your project's folder, with this repo cloned beside it:
 
    ```bash
-   mkdir -p docs kb/maps && cp ../ai-delivery-framework/templates/AGENTS.md . && cp ../ai-delivery-framework/templates/{PRODUCT,QUESTIONS,EFFORT}.md docs/ && cp ../ai-delivery-framework/templates/{KB_INDEX,FOCUS,DECISIONS,LESSONS,ASSUMPTIONS}.md kb/
+   F=../ai-delivery-framework; mkdir -p docs kb/maps && cp $F/0-start/templates/AGENTS.md . && cp $F/1-lifecycle/templates/PRODUCT.md $F/5-decisions/templates/QUESTIONS.md $F/6-effort/templates/EFFORT.md docs/ && cp $F/4-knowledge-base/templates/{KB_INDEX,FOCUS}.md $F/5-decisions/templates/{DECISIONS,LESSONS,ASSUMPTIONS}.md kb/
    ```
 
-2. Fill in the bracketed parts of `AGENTS.md`: the project's name, you as the owner, and the two short lists, **Always** and **Never**. Add the "Start here" lines to your project's `README.md` ([template](templates/PROJECT_README.md)), so a person or an agent opening the folder is sent to the knowledge base.
-3. Start a session with the first prompt in [`templates/PROMPTS.md`](templates/PROMPTS.md). The agent reads what exists, writes the product in a page, and asks you questions before it builds anything.
+2. Fill in the bracketed parts of `AGENTS.md`: the project's name, you as the owner, and the two short lists, **Always** and **Never**. Add the "Start here" lines to your project's `README.md` ([template](0-start/templates/PROJECT_README.md)), so a person or an agent opening the folder is sent to the knowledge base.
+3. Start a session with the first prompt in [the prompts page](2-ways-of-working/templates/PROMPTS.md). The agent reads what exists, writes the product in a page, and asks you questions before it builds anything.
 4. Answer in `docs/QUESTIONS.md`. Start the next session with the round prompt from the same page.
 5. Before the build, ask for estimates in `docs/EFFORT.md`. A prototype may come first.
 
@@ -71,7 +71,7 @@ Agent tools load instruction files by rules of their own. Those rules assume a r
 
 - **The project's `README.md` says where the knowledge base is.**
 - **The knowledge base names and maps everything:** the structure, the documents, the codebases, the other repositories, and who owns each ([4-knowledge-base](4-knowledge-base/README.md)).
-- **The owner's first message to a session names its team and points it there** ([prompts](templates/PROMPTS.md)).
+- **The owner's first message to a session names its team and points it there** ([prompts](2-ways-of-working/templates/PROMPTS.md)).
 
 If your tool also loads `AGENTS.md` by itself, that's a convenience. Nothing here depends on it.
 
@@ -93,7 +93,6 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | [`8-checks/`](8-checks/README.md) | Are the project's files being kept? |
 | [`9-evals/`](9-evals/README.md) | Does the agent do the right thing when it's put to the test? |
 | [`adapt/`](adapt/README.md) | How does it change for documents, for one team or many, and when do files stop being enough? |
-| [`templates/`](templates/README.md) | The files to copy, with nothing in them but their shape |
 | [`research/`](research/README.md) | What has it delivered, how do others approach this, and how has it been tested? |
 
 Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md) (what is being worked on), [UPGRADING.md](UPGRADING.md) (moving a project to a newer version), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
@@ -104,6 +103,8 @@ Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered
 - **Set it up:** numbered steps.
 - **Keep it:** who updates it, and when.
 - **Check it:** how to tell it's being kept.
+
+A part that has files to copy ends with a fifth, **Templates**, and keeps them beside it in its own `templates/` folder.
 
 **If you're an agent** asked to set up or work in a project with this framework: read [`0-start/README.md`](0-start/README.md) and [PRINCIPLES.md](PRINCIPLES.md), then only the folder for the thing you're doing. The project's own `AGENTS.md` and `kb/KB_INDEX.md` outrank anything here.
 
@@ -141,4 +142,4 @@ A change starts from something that happened on a project. See [CONTRIBUTING.md]
 
 ## License
 
-Text is under CC BY 4.0 ([LICENSE](LICENSE)). Everything in `templates/`, `8-checks/`, `9-evals/` and `tools/` is under the MIT License ([LICENSE-TEMPLATES](LICENSE-TEMPLATES)), so you can copy it into your own projects.
+Text is under CC BY 4.0 ([LICENSE](LICENSE)). Every folder named `templates/`, and everything in `8-checks/`, `9-evals/` and `tools/`, is under the MIT License ([LICENSE-TEMPLATES](LICENSE-TEMPLATES)), so you can copy it into your own projects.

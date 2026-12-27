@@ -41,7 +41,7 @@
 | **Eval** | A situation put to the agent that can be replayed, a grader for what it writes, and a pass rate that's run again when something changes. "A requirement becomes an eval" is wider: a rule names what checks it, which may be such a case, a reader who didn't build the work, or the owner's review | [9-evals](9-evals/README.md) |
 | **Case, grader, run** | The three parts of an eval: the situation and its files; the script or rubric that marks the answer; one attempt, recorded | [9-evals](9-evals/README.md) |
 | **Framework** | A set of instructions for creating and running a project: its decisions, communications, file structure and what each piece is for. This repo | [README](README.md) |
-| **Template** | A file to copy, holding its shape and nothing else. The framework includes some; it isn't one | [templates](templates/README.md) |
+| **Template** | A file to copy, holding its shape and nothing else. The framework includes some; it isn't one | [templates](kb/maps/TEMPLATES.md) |
 | **Project record** | One project's account of how it was run and what happened, such as a published spec. Not instructions | [README](README.md#status-and-known-gaps) |
 | **Standing answer** | An answer of the owner's that settles a kind of question for good, kept at the top of the decisions page so it isn't asked again | [5-decisions](5-decisions/README.md) |
 | **Reading** | What an agent takes the owner's words to mean. It is the agent's until the owner confirms it | [adapt/tools-and-scale](adapt/tools-and-scale.md) |

@@ -12,7 +12,7 @@ Get a project to the point where an agent can work in it across many sessions wi
 
 ### Day one
 
-1. **Copy the starting files** (the command is in the [README](../README.md#quick-start)).
+1. **Copy the starting files** (the command is in the [README](../README.md#quick-start)). Each template sits with the part that explains it, in that part's `templates/` folder; [the list of all of them](../kb/maps/TEMPLATES.md) says where each goes and when.
 
    ```text
    your-project/
@@ -32,7 +32,7 @@ Get a project to the point where an agent can work in it across many sessions wi
 
    Those are the nine you copy. The first session writes a tenth, `docs/DISCOVERY.md`: what there was to read, what is known and where each thing came from, the list of where to look for what's missing with each line marked, and what wasn't done. It has no template. It is written once and kept as the record of the starting point.
 
-   Then give the project's `README.md` its "Start here" lines ([template](../templates/PROJECT_README.md)): what the project is, that the knowledge base is in `kb/`, and which file to read first. A person or an agent who opens the folder knowing nothing reads the README, and the README sends them to the kb.
+   Then give the project's `README.md` its "Start here" lines ([template](templates/PROJECT_README.md)): what the project is, that the knowledge base is in `kb/`, and which file to read first. A person or an agent who opens the folder knowing nothing reads the README, and the README sends them to the kb.
 
    `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
 
@@ -41,7 +41,7 @@ Get a project to the point where an agent can work in it across many sessions wi
    - **Never:** secrets in tracked files or printed into a report, anything sent or published without your yes, changes to what another team owns. The template adds a starting set of what always comes to you first: what can't be undone, money, an agreement made in your name, anything outside the project's folders. Keep, change or strike each.
    - **How you want reports:** technical, or plain: what happened, what it changes, and what you have to do ([ways of working](../2-ways-of-working/README.md)).
 
-3. **Run the first session** with the first prompt in [`templates/PROMPTS.md`](../templates/PROMPTS.md). The agent:
+3. **Run the first session** with the first prompt in [the prompts page](../2-ways-of-working/templates/PROMPTS.md). The agent:
    - reads everything that exists (old code, notes, research) and writes what it found;
    - writes the product in a page, with a **not-yet** list, so a gap is never mistaken for a decision;
    - asks its questions in `docs/QUESTIONS.md` and builds nothing yet.
@@ -91,7 +91,7 @@ Add a piece when the failure it prevents shows up. Not before.
 | When this happens | Add this | Page |
 |---|---|---|
 | An answer settles how the product behaves | A numbered rule that quotes you, in `kb/rules/` | [5-decisions](../5-decisions/README.md) |
-| The project meets its first key, token or password | A page of credentials by name, never the value, read before any command is run | [template](../templates/CREDENTIALS.md) |
+| The project meets its first key, token or password | A page of credentials by name, never the value, read before any command is run | [template](templates/CREDENTIALS.md) |
 | Keeping the record by hand costs more than it gives, or a second machine or person joins | Scripts first, then a tool | [adapt: tools and scale](../adapt/tools-and-scale.md) |
 | You can't find things in a folder | A map in `kb/maps/`, and an index in the folder | [4-knowledge-base](../4-knowledge-base/README.md) |
 | A second agent builds another part | A team for each part, and a contract between them | [3-teams](../3-teams/README.md) |
@@ -124,3 +124,13 @@ And by eye:
 | Open questions get answered, or are marked obsolete when you review them | Open questions pile up unread | Read them through together: answer, ask again in today's terms, or mark obsolete with the reason. How long is too long is your call, not a fixed number of rounds |
 | "Done" says where it was seen | "It works" fails when you try it yourself, with every test passing | Ask where it was seen, as whom, and what that depended on |
 | A fresh session can say what the project must always have | It can't, or it recites a different project's rules | It's reading a tool-loaded file from somewhere else. Name this project's files in the first prompt: see step 6 |
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`AGENTS.md`](templates/AGENTS.md): the agent's instructions and the ground rules
+- [`CREDENTIALS.md`](templates/CREDENTIALS.md): how keys and tokens are handled
+- [`PROJECT_README.md`](templates/PROJECT_README.md): the "Start here" lines for the project's README
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

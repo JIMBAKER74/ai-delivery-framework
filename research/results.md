@@ -44,7 +44,7 @@ Three more projects use it now: a phone and watch app, a game for a competition,
 
 ## What your team can show
 
-If you use this framework, or any other, these are the things that let someone else judge the result. The framework asks for them at a release ([the outcome](../7-quality/README.md#the-outcome), [template](../templates/OUTCOME.md)):
+If you use this framework, or any other, these are the things that let someone else judge the result. The framework asks for them at a release ([the outcome](../7-quality/README.md#the-outcome), [template](../7-quality/templates/OUTCOME.md)):
 
 - **The requirements as they were written,** with which were met, which weren't, and where each was seen.
 - **Where it is in production,** and since when.

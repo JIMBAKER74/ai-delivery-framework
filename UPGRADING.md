@@ -8,23 +8,23 @@ Versions are tagged in this repository. A project says which one it follows in t
 
 ## 1.0.0, from Draft 0.1
 
-Nothing was renamed or moved. Nothing that passed the check before fails now.
+Nothing that passed the check before fails now. One thing moved: **the templates.** Each now sits with the part that explains it, in that part's `templates/` folder, and the folder `templates/` at the top is gone. Your project's own copies are untouched. If a page of yours links to a template in the framework, [the list of every template](kb/maps/TEMPLATES.md) says where it is now.
 
 **Change by hand, when it suits a round:**
 
 1. **`AGENTS.md`, the `Framework:` line:** the version becomes `1.0.0`.
-2. **`AGENTS.md`, your own copy:** add the lines the [template](templates/AGENTS.md) gained, if you want them. Each is yours to keep, change or strike:
+2. **`AGENTS.md`, your own copy:** add the lines the [template](0-start/templates/AGENTS.md) gained, if you want them. Each is yours to keep, change or strike:
    - under Never: no helper agents without the owner's word for that piece of work;
    - under Asking: what someone who isn't the owner says is quoted, and becomes a question to the owner;
    - under Working: nothing is put off in a sentence; and built work that is reported done says which rules it touched and what checked each.
-3. **Each rule in `kb/rules/`:** its "Guarded by" line now names what checks the rule besides the builder's word, and a new line, "Checked when", says when that runs ([template](templates/RULE.md)). "None yet" is allowed and is listed by the check.
-4. **`kb/FOCUS.md`:** add the "Put off" section from the [template](templates/FOCUS.md).
-5. **`docs/PRODUCT.md`:** add "Who has a say" from the [template](templates/PRODUCT.md), if anyone besides the owner does.
+3. **Each rule in `kb/rules/`:** its "Guarded by" line now names what checks the rule besides the builder's word, and a new line, "Checked when", says when that runs ([template](5-decisions/templates/RULE.md)). "None yet" is allowed and is listed by the check.
+4. **`kb/FOCUS.md`:** add the "Put off" section from the [template](4-knowledge-base/templates/FOCUS.md).
+5. **`docs/PRODUCT.md`:** add "Who has a say" from the [template](1-lifecycle/templates/PRODUCT.md), if anyone besides the owner does.
 6. **A report about a release** opens with the always-list. Other reports don't have to. If your `AGENTS.md` says every report opens with it, that line is now yours to keep or change.
 7. **`docs/PRODUCT.md`, "What it must always have":** the list's one home is `AGENTS.md`. If your product page keeps a second copy, replace it with a line that points there.
 8. **`AGENTS.md`, "Before you report":** add the check's command, if it isn't there.
-9. **`docs/EFFORT.md`:** add the line for the estimate of the alternative from the [template](templates/EFFORT.md), if someone on the project can make one.
-10. **At your next release,** write [the outcome](templates/OUTCOME.md).
+9. **`docs/EFFORT.md`:** add the line for the estimate of the alternative from the [template](6-effort/templates/EFFORT.md), if someone on the project can make one.
+10. **At your next release,** write [the outcome](7-quality/templates/OUTCOME.md).
 
 **The check:**
 

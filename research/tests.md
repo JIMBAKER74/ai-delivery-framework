@@ -23,7 +23,7 @@
 
 - **Clean runs.** The eval runs so far were made from the session that keeps this framework, which carries the owner's own standing instructions. A run from a session with nothing but a case's files, and a run without the framework's files to compare with, are both still to do. Until then the rows say "passed twice in that setting" and not a rate.
 - **Other agent tools.** It has been used with one.
-- **Other owners.** The products so far are one owner's. Yours would be the first from outside, and the [outcome](../templates/OUTCOME.md) of it is what we would most like to see.
+- **Other owners.** The products so far are one owner's. Yours would be the first from outside, and the [outcome](../7-quality/templates/OUTCOME.md) of it is what we would most like to see.
 - **A larger group of stakeholders.** The stakeholders page is written from work with a planning partner, testers and outside reviewers. More people than that is what the toolset is for.
 - **A side-by-side run with another framework.** [Other approaches](other-approaches.md) is a reading of theirs, not a trial.
 

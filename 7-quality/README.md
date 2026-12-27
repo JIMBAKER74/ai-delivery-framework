@@ -33,7 +33,7 @@ The owner writes, before any design, the short list of what the product must alw
 **Planned early, built and checked at release.** The list doesn't have to be said in every round or open every report. It has two fixed places:
 
 - **In planning.** The product page says, for each item, the form it will take. An item that changes what a person sees is designed with the product: where an advertisement sits is a design decision, made with the screens. An item that only has to be wired in, such as usage analytics or crash reports, can be planned in a line and built during the release.
-- **At release.** The [release checklist](../templates/RELEASE_CHECKLIST.md) opens with the list. Each item is checked in the thing that will be delivered, and then seen arriving. A release with an item missing isn't ready.
+- **At release.** The [release checklist](templates/RELEASE_CHECKLIST.md) opens with the list. Each item is checked in the thing that will be delivered, and then seen arriving. A release with an item missing isn't ready.
 
 A report about a release opens with the list. Other reports don't need to.
 
@@ -71,11 +71,11 @@ Once rules exist ([5-decisions](../5-decisions/README.md)), each rule names what
 
 ## The release checklist
 
-When a release or a publication is coming, one list holds what is left, in the order it can be done, with what each step depends on and where each done step was seen ([template](../templates/RELEASE_CHECKLIST.md)). It holds no decisions (those are questions) and no build work (that's a round). The always-list is its first rows.
+When a release or a publication is coming, one list holds what is left, in the order it can be done, with what each step depends on and where each done step was seen ([template](templates/RELEASE_CHECKLIST.md)). It holds no decisions (those are questions) and no build work (that's a round). The always-list is its first rows.
 
 ## The outcome
 
-A release ends with a few lines that let someone else judge what the work came to ([template](../templates/OUTCOME.md)):
+A release ends with a few lines that let someone else judge what the work came to ([template](templates/OUTCOME.md)):
 
 1. **Built to its requirements:** which were met, which weren't, and where each was seen.
 2. **Released:** where it is in production, and since when.
@@ -107,3 +107,12 @@ The agent, every round: reports with where each thing was seen. Every release: t
 - Every product has a place where the owner sees it. Open the newest report away from the machine: can each "seen" be looked at?
 - Pick one page from the last round. Does the report say as whom it was seen?
 - Pick one "done" from the last round and look at the thing itself.
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`OUTCOME.md`](templates/OUTCOME.md): the outcome of a release
+- [`RELEASE_CHECKLIST.md`](templates/RELEASE_CHECKLIST.md): the release checklist
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

@@ -40,3 +40,11 @@ For a document project the same phases read: gather and ask · a first draft or 
 - Nothing is in release with an open question marked as holding it.
 - The last gate passed has the owner's yes written in `kb/DECISIONS.md`.
 - After each release, read the README's first paragraph beside the delivered thing. Does it describe what is live, or what was planned?
+
+## Templates
+
+The files this part asks you to copy are in [`templates/`](templates/). Each holds its shape and nothing else.
+
+- [`PRODUCT.md`](templates/PRODUCT.md): the product in a page
+
+Where each goes in your project, and when: [the list of every template](../kb/maps/TEMPLATES.md).

@@ -10,10 +10,10 @@
 |---|---|
 | What matters now, and what waits on the owner | [FOCUS.md](FOCUS.md) |
 | What the product is | `docs/PRODUCT.md` |
-| What the owner decided, in their words | [DECISIONS.md](DECISIONS.md) |
+| What the owner decided, in their words | [DECISIONS.md](../../5-decisions/templates/DECISIONS.md) |
 | Where a file is | The maps below |
-| What went wrong before | [LESSONS.md](LESSONS.md) |
-| What was assumed | [ASSUMPTIONS.md](ASSUMPTIONS.md) |
+| What went wrong before | [LESSONS.md](../../5-decisions/templates/LESSONS.md) |
+| What was assumed | [ASSUMPTIONS.md](../../5-decisions/templates/ASSUMPTIONS.md) |
 
 ## The domains
 

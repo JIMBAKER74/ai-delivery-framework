@@ -11,7 +11,7 @@ This framework changes when something happens on a project that it didn't cover,
 
 Put the history in the commit message and one line in [CHANGELOG.md](CHANGELOG.md). The page itself stays instructions.
 
-**The outcome of a release is a contribution too,** and the one we'd most like: the four lines of [the outcome](templates/OUTCOME.md) from a product you shipped with this framework, with what fell short. No private names needed. It is how [what it has delivered](research/results.md) grows past one owner's products.
+**The outcome of a release is a contribution too,** and the one we'd most like: the four lines of [the outcome](7-quality/templates/OUTCOME.md) from a product you shipped with this framework, with what fell short. No private names needed. It is how [what it has delivered](research/results.md) grows past one owner's products.
 
 ## What the pages must keep
 
@@ -28,7 +28,7 @@ One team keeps this repo and makes every change to it. A team that uses the fram
 
 ## How a team sends feedback
 
-The same way teams talk on a project run this way: one notes file per direction, newest first, the situation before the ask ([template](templates/TEAM_NOTES.md)).
+The same way teams talk on a project run this way: one notes file per direction, newest first, the situation before the ask ([template](3-teams/templates/TEAM_NOTES.md)).
 
 - **Your notes to the framework** go in `team_feedback/<YOUR TEAM>_TO_FRAMEWORK.md`, in this repo's folder. You keep that file. Each note is one contribution in the four parts above.
 - **The reply** is written under each note by the team that keeps the pages: taken, changed, or not taken and why, with the page it went to.
