@@ -24,4 +24,5 @@ The files to copy. Each holds its shape and nothing else: replace the bracketed 
 | [CREDENTIALS.md](CREDENTIALS.md) | `kb/CREDENTIALS.md` | The first key or token the project meets | [0-start](../0-start/README.md) |
 | [EVAL_CASE.md](EVAL_CASE.md) | `evals/cases/<name>/CASE.md` | A lesson worth testing for | [9-evals](../9-evals/README.md) |
 | [EVAL_RESULTS.md](EVAL_RESULTS.md) | `evals/RESULTS.md` | The first eval case | [9-evals](../9-evals/README.md) |
+| [REVIEW.md](REVIEW.md) | `docs/reviews/` | Someone besides the owner is asked to look at something | [stakeholders](../stakeholders/README.md) |
 | [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) | `docs/` | A release or publication is in sight | [7-quality](../7-quality/README.md) |

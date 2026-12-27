@@ -3,6 +3,7 @@
 | Term | What it means here | Page |
 |---|---|---|
 | **Owner** | The person who decides what the product is and answers the agent's questions. One voice | [2-ways-of-working](2-ways-of-working/README.md) |
+| **Stakeholder** | Someone whose need the product has to meet, or whose yes it needs, who doesn't direct the agents. Heard and quoted; the owner decides | [stakeholders](stakeholders/README.md) |
 | **Agent** | An AI system that reads and writes the project's files and does the work | [2-ways-of-working](2-ways-of-working/README.md) |
 | **Session** | One conversation with an agent. It ends, and what it knew that isn't in a file ends with it | [3-teams](3-teams/README.md) |
 | **Round** | One cycle of read, work, ask, record and report, started by the owner | [2-ways-of-working](2-ways-of-working/README.md) |

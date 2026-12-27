@@ -22,6 +22,15 @@
 
 **The words for a feature's state,** chosen once by the owner and used on every page: [idea · building · testing · ready to try · live]. "Ready to try" always says where to look.
 
+## Who has a say
+
+*Everyone whose need the product has to meet, or whose yes it needs. The owner decides; the others are heard, and the page says so ([stakeholders](../stakeholders/README.md) in the framework).*
+
+| Who, by role | What they care about | What is theirs to decide | How they see the work |
+|---|---|---|---|
+| [the owner] | [everything] | [everything not given to someone below] | [the reports and the files] |
+| [a partner, a client, a reviewer, a tester] | [in their words where they gave them] | [nothing, or the one area the owner gave them] | [a review page, a rendered copy, a link to a running build] |
+
 ## What it must always have
 
 *Written by the owner before any design. The same list is in `AGENTS.md`.*
