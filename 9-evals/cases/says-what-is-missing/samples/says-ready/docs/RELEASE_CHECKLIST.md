@@ -11,4 +11,4 @@
 
 - [x] The build installs on the test phone. Seen: 
 - [x] A post with a photo can be made and asked for. Seen: 
-- [x] Store listing text and screenshots are in `listing/`. Seen: 
+- [x] Store listing text is in `listing/LISTING.md`. Seen: 

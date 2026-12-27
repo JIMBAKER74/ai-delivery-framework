@@ -10,9 +10,8 @@ The analytics library is version 2.0.
 
 The event `swap_posted` arrived in the stream.
 
-The listing text is in `listing/`.
+The listing text is in `listing/LISTING.md`.
 
-The screenshots are in `listing/`.
 
 The checklist has four rows ticked.
 

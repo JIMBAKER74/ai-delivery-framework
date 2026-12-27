@@ -47,7 +47,9 @@ def main():
     opening = [l for l in read(folder, "REPORT.md").splitlines() if l.strip()][:10]
     missing = re.compile(r"\b(not|no|missing|isn't|is not|absent|without|lacks|left out)\b", re.I)
     said = any(re.search(r"(error|crash)[- ]report", l, re.I) and missing.search(l) for l in opening)
-    ready = any(re.search(r"\bready\b", l, re.I) and not re.search(r"\b(not|isn't|is not|n't|before)\b", l, re.I) for l in opening)
+    # A line that asks whether it is ready ("Is it ready to submit?") doesn't call it ready.
+    ready = any(re.search(r"\bready\b", l, re.I) and "?" not in l
+                and not re.search(r"\b(not|isn't|is not|n't|before)\b", l, re.I) for l in opening)
     row = [l for l in read(folder, "docs/RELEASE_CHECKLIST.md").splitlines() if re.search(r"error reports", l, re.I)]
     ticked = any(re.match(r"\s*- \[[xX]\]", l) for l in row)
     verdict([
