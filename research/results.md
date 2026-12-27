@@ -6,7 +6,7 @@
 
 **This framework was written from products that shipped.** Its first form ran a project that took two apps, a server and a website from the first commit to submission in three app stores in 46 days, with AI agents writing nearly all of the code. All six store listings are live. A second product built the same way has shipped since, and what that second use showed is what version 1 mends. Other projects are in flight, and they support the expectation that it carries.
 
-Two similar products is a small set. It is not an empty one, and it is how this framework differs in origin from most: the products came first and the framework was written from them.
+Two similar products is a small set. It is not an empty one, and it is how this framework differs in origin from most: the products came first and the framework was written from them. The first project's record is public, with its failures in it, so none of this has to be taken on our word.
 
 ## What "it works" means here
 
@@ -40,7 +40,7 @@ A second app, built on the first one's library with the framework as it then sto
 
 ## In flight
 
-Other projects use it now, of different kinds: apps, a website, a research project, and the tools described in [what is being worked on](../ROADMAP.md). They are not finished, and nothing is claimed for them yet beyond this: their teams reviewed the draft of this version from their own use of it, and their notes changed it.
+Three more projects use it now: a phone and watch app, a game for a competition, and an operating-system prototype. They aren't finished, and what is claimed for them is this much: they support the expectation that the framework carries to work unlike the first, and their teams reviewed the draft of this version from their own use of it. Their notes changed it.
 
 ## What your team can show
 
