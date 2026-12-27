@@ -1,6 +1,6 @@
 # Templates
 
-The files to copy. Each holds its shape and nothing else: replace the bracketed parts and delete the italic notes once you've read them. None contains example content you have to remove.
+The files to copy. Each holds its shape and nothing else: replace the bracketed parts. Keep each file's italic notes until the agent has used that file once, then delete them. A table's one bracketed row shows its shape: write over it with the first real row. None contains example content you have to remove.
 
 | Template | Copy to | When | Page |
 |---|---|---|---|
@@ -14,7 +14,7 @@ The files to copy. Each holds its shape and nothing else: replace the bracketed 
 | [DECISIONS.md](DECISIONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
 | [LESSONS.md](LESSONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
 | [ASSUMPTIONS.md](ASSUMPTIONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
-| [PROMPTS.md](PROMPTS.md) | keep it where you can paste from it | Day one | [2-ways-of-working](../2-ways-of-working/README.md) |
+| [PROMPTS.md](PROMPTS.md) | nowhere: paste from the framework's copy, or keep one in `docs/` | Day one | [2-ways-of-working](../2-ways-of-working/README.md) |
 | [MAP.md](MAP.md) | `kb/maps/<DOMAIN>.md` | When there's enough to map | [4-knowledge-base](../4-knowledge-base/README.md) |
 | [RULE.md](RULE.md) | `kb/rules/` | The first answer that settles behaviour | [5-decisions](../5-decisions/README.md) |
 | [WAYS_OF_WORKING.md](WAYS_OF_WORKING.md) | `kb/` | The second team | [3-teams](../3-teams/README.md) |
@@ -26,3 +26,4 @@ The files to copy. Each holds its shape and nothing else: replace the bracketed 
 | [EVAL_RESULTS.md](EVAL_RESULTS.md) | `evals/RESULTS.md` | The first eval case | [9-evals](../9-evals/README.md) |
 | [REVIEW.md](REVIEW.md) | `docs/reviews/` | Someone besides the owner is asked to look at something | [stakeholders](../stakeholders/README.md) |
 | [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) | `docs/` | A release or publication is in sight | [7-quality](../7-quality/README.md) |
+| [OUTCOME.md](OUTCOME.md) | `docs/` | A release has shipped | [7-quality](../7-quality/README.md) |

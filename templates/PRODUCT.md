@@ -20,11 +20,11 @@
 |---|---|---|---|---|---|
 | [name] | [one line] | [a public product that has to earn; a company's own website; an internal tool; or your own kind] | [phase] | [date, and the row in `kb/DECISIONS.md`] | [a device, an address or a staged copy; how new it is; who keeps it up] |
 
-**The words for a feature's state,** chosen once by the owner and used on every page: [idea · building · testing · ready to try · live]. "Ready to try" always says where to look.
+**The words for a feature's state,** chosen once by the owner and used on every page (these five until then): [idea · building · testing · ready to try · live]. "Ready to try" always says where to look.
 
 ## Who has a say
 
-*Everyone whose need the product has to meet, or whose yes it needs. The owner decides; the others are heard, and the page says so ([stakeholders](../stakeholders/README.md) in the framework).*
+*Everyone whose need the product has to meet, or whose yes it needs. The owner decides; the others are heard, and the page says so (the framework's page: `stakeholders/README.md`).*
 
 | Who, by role | What they care about | What is theirs to decide | How they see the work |
 |---|---|---|---|
@@ -33,11 +33,13 @@
 
 ## What it must always have
 
-*Written by the owner before any design. The same list is in `AGENTS.md`.*
+*Written by the owner before any design. Its home is `AGENTS.md`, under "Always". This section points there and doesn't keep a second copy.*
 
-- [item]
+See `AGENTS.md`, "Always".
 
 ## What it must never do
+
+*About the product, and the owner's. How agents work is the Never list in `AGENTS.md`, which is a different list.*
 
 - [item]
 

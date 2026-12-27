@@ -6,6 +6,10 @@ Newest first. Each entry says what changed and what prompted it.
 
 The first published version. What a project already set up changes by hand is in [UPGRADING.md](UPGRADING.md).
 
+- **It says what it has delivered, and what "it works" means.** A new page ([research/results.md](research/results.md)): the first project by four measures (built to its requirements, released, approved, for less than the estimate of the alternative), the second product, and what is in flight. The same four are now written at every release, as **the outcome** ([7-quality](7-quality/README.md#the-outcome), with a template). *Prompted by the owner's reading of the draft: it claimed less than the record shows, and never said what "better" would mean.*
+- **An estimate is not a guess.** The estimate of someone who has scoped such work and been held to it is evidence, recorded as theirs. The estimate of the alternative is kept in the effort ledger, since nobody builds the product twice.
+- **The eval cases have been run by an agent, and the runs are recorded** ([9-evals/RESULTS.md](9-evals/RESULTS.md)). The first runs found a fault in one grader and one in a case's files. Both are mended, with a sample that holds the grader to it.
+
 - **Stakeholders have a view and a voice.** A new page and a review template: the people a product is for can follow the work in a form they can open, what they say is kept word for word, it becomes a question to the owner, and they are told what became of it. The README now puts this first. Prompted by the owner: the largest gap in this field is review by people who aren't engineers.
 - **A requirement becomes an eval.** A rule names what checks it besides the builder's word (a test, a reader who didn't build it, or the owner's review) and when that runs: when an agent says done, at a gate, or on a cadence. The project check lists rules that name nothing (`rules-checked`). The owner's review is not replaced. Prompted by the owner, after a test of this framework against the failures reported in others: until now the owner's review was the only check that an agent had followed a rule.
 - **From that test** ([research/reverse-test.md](research/reverse-test.md)):
@@ -15,9 +19,17 @@ The first published version. What a project already set up changes by hand is in
   - **Helper agents are started on the owner's word,** as a starting ground rule.
   - **A hub never answers a team's question for the owner.** It may point to the owner's own answer, join questions that are the same, and improve a default.
   - **Three more eval cases are written out,** each from a failure on the owner's projects: a reason to switch off something on the always-list, an outside rule read at its strictest, and a release report that doesn't say what is missing.
+- **What holds until the owner has chosen** is one list on the start page. *Prompted by the set-up case's first two runs, which each logged thirty places where the pages left the agent guessing.* Mended from the ones both runs met:
+  - the Always list stays unwritten and is the first question; the Never list's starting lines hold as written; reports are plain; the first session is Round 1; no domain is named before the blueprint is approved;
+  - where a template wants the owner's words and there are none, and what the standing is of someone who starts a session and isn't the owner;
+  - the instructions template now carries the check's command, which another page said it did;
+  - the product page points to the Always list's one home, and its "never" list is said to be about the product;
+  - a link in the product template that broke when the file was copied; where the first session's marks are written; what the discovery file holds;
+  - a question only the owner can answer with a fact has no options;
+  - two pages that disagreed about when a template's notes are deleted.
 - **The first day no longer contradicts itself.** A fresh reader given only these pages found that the start page and the lifecycle disagreed about when the first estimate is made, that the first prompt created a file no page mentioned, and that the questions template forbade a summary it then held. Also mended: the report's opening was described two ways; the public check checked the repository it sat in and not the one it was run from; a page promised a check that compares copied rules, which doesn't ship.
 - **"About 15 files" is gone** as the point at which a folder gets an index. It was a figure nobody set. A folder gets one when things can't be found in it. The check script's three own figures are now settings, with the values it always used as defaults.
-- **Research is published with the pages:** how others approach the problem and what the evidence says, the reverse test, who else works on the owner's side, and what here has and hasn't been tested.
+- **Research is published with the pages:** how others approach the problem and what the evidence says, the reverse test, who else works on the owner's side, and how this framework has been tested.
 - **What is being worked on** has a page, including the work of answering questions and the toolset.
 
 ## Draft 0.1, December 2026

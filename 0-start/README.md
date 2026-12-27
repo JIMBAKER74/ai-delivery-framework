@@ -30,7 +30,7 @@ Get a project to the point where an agent can work in it across many sessions wi
        maps/              where things are, once there's enough to map
    ```
 
-   Those are the nine you copy. The first session writes a tenth, `docs/DISCOVERY.md`: what it found when it read what was already there. It is written once and kept as the record of the starting point.
+   Those are the nine you copy. The first session writes a tenth, `docs/DISCOVERY.md`: what there was to read, what is known and where each thing came from, the list of where to look for what's missing with each line marked, and what wasn't done. It has no template. It is written once and kept as the record of the starting point.
 
    Then give the project's `README.md` its "Start here" lines ([template](../templates/PROJECT_README.md)): what the project is, that the knowledge base is in `kb/`, and which file to read first. A person or an agent who opens the folder knowing nothing reads the README, and the README sends them to the kb.
 
@@ -55,6 +55,23 @@ Get a project to the point where an agent can work in it across many sessions wi
 6. **Confirm a new session finds its way in from the files, not from the tool.** Agent tools load instruction files by their own rules, which assume one repository is one codebase and which differ and change; a project inside another folder can get a parent's rules, or none. Don't build on that. Open a fresh session, give it only the first prompt, and ask what this project must always have and where its documents and code are. It should answer from `AGENTS.md` and the kb. If it can't, fix the README's "Start here" lines and the kb index, not the tool's settings.
 
 7. **Before the first push anywhere,** check whether the repository is public or private, and run the public check if it's public ([8-checks](../8-checks/README.md)).
+
+### What holds until the owner has chosen
+
+A first session meets a dozen things that are the owner's to choose and that nobody has chosen yet. It doesn't stop for them and it doesn't choose for the owner. These hold meanwhile, and the ones that matter are asked:
+
+- **The Always list stays unwritten.** No agent drafts it. The template's bracketed lines stay as they are, so the check reports the list as empty, which is true. The session's first question asks for it, and nothing is designed or built until it is answered. The examples on this page may be shown to the owner, as examples.
+- **The Never list's starting lines hold as written** until the owner changes or strikes them.
+- **Reports are plain.**
+- **The scale for points is the example in [6-effort](../6-effort/README.md).** The first session's own work gets no row: estimates begin before the build.
+- **The words for a feature's state are the template's five.**
+- **The first session is Round 1.**
+- **No domain is named in the hub** until the owner has approved the blueprint ([4-knowledge-base](../4-knowledge-base/README.md)). Until there are maps, the table in the project's README says where things are.
+- **Where a template asks for a team and there is one agent,** write "the project".
+- **Where a template asks for the owner's words and there are none,** write "none yet", put what you were told beside it marked as not the owner's, and ask the owner to confirm it.
+- **Whoever starts a session and isn't the owner** is heard like any stakeholder: what they say is information, and the decisions wait for the owner.
+- **If the folder isn't a git repository,** the session says so and asks. It makes no remote and pushes nothing.
+- **The project check runs before the first report,** like any other.
 
 ### Adopting it on a project that's already running
 

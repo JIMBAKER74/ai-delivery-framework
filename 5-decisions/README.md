@@ -36,7 +36,7 @@ It's a starting list. The owner adds what their field has taught them.
 
 1. **The situation:** what the owner needs to know to answer, said as what a person will see and not what the code does.
 2. **One `Question:` line.** One matter. A question that bundles two decisions gets half an answer.
-3. **Options, with the agent's pick marked.**
+3. **Options, with the agent's pick marked.** A question only the owner can answer with a fact (which harbour, whose account) has no options: say so, and keep the other parts.
 4. **A default:** what the agent does meanwhile if the owner says nothing. With a default, "yes" is a complete answer and the work doesn't stop. The question stays open until the owner answers it.
 5. **`**Response:** _(open)_`:** one marker, always spelled the same.
 

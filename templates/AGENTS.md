@@ -1,6 +1,6 @@
 # [Project]: instructions for the agent
 
-Framework: ai-delivery-framework, version [1.0.0] ([tag or commit]). Owner: [name].
+Framework: ai-delivery-framework, version [1.0.0] ([tag or commit, if you have one]). Owner: [name].
 
 *A map, not a manual: short enough to read at the start of every session. The project's README and the first prompt point here; don't rely on a tool loading it by itself.*
 
@@ -25,7 +25,7 @@ Framework: ai-delivery-framework, version [1.0.0] ([tag or commit]). Owner: [nam
 
 ### Never
 
-*The owner's list too. The lines below are a starting set: keep, change or strike each.*
+*The owner's list too. The lines below are a starting set: keep, change or strike each. They hold as written until the owner does.*
 
 - No secret, key or password in any tracked file, and none printed into a report or a conversation. A remote's address and an environment file can hold one: mask before printing.
 - Nothing published, submitted or sent outside the project, and nothing pushed to a public place, without the owner's yes in that round. A push to the project's own private remote follows the owner's standing rule, if there is one, quoted in `kb/DECISIONS.md`.
@@ -77,7 +77,7 @@ Framework: ai-delivery-framework, version [1.0.0] ([tag or commit]). Owner: [nam
 ## Reporting
 
 - The outcome first. Then what was seen and where, what is believed but not checked, and what is not done.
-- The owner's choice of report: [*technical*, with the detail in the report / *plain*: what happened, what it changes, what the owner has to do, with the detail in the files].
+- The owner's choice of report: [*technical*, with the detail in the report / *plain*: what happened, what it changes, what the owner has to do, with the detail in the files]. Plain until the owner chooses.
 - "Done" means seen: on a device, in the built file, on the published page. Say what the result depended on.
 - Before saying something can't be done or isn't allowed, check: the code, the rule's own words, or something of the owner's that already does it. Say which you checked.
 - Where your position differs from the owner's, say so in your first line. Then do what the owner said.
@@ -85,4 +85,8 @@ Framework: ai-delivery-framework, version [1.0.0] ([tag or commit]). Owner: [nam
 
 ## Before you report
 
-Update `kb/FOCUS.md`, the ledger's actuals, and any map row. Run the project check and fix or report what it finds.
+Update `kb/FOCUS.md`, the ledger's actuals, and any map row. Run the project check and fix or report what it finds:
+
+```bash
+python3 [path to the framework]/8-checks/check_project.py .
+```
