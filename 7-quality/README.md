@@ -30,6 +30,13 @@ The owner writes, before any design, the short list of what the product must alw
 - Something missing is a gap, said by name the round it's found. A gap is never written down as a rule.
 - **An item that seems not to apply to one product is still listed for it,** with what stands in its place and who said so, or "not decided" and the question's number. "Not applicable" is the agent's reading until the owner says it.
 
+**Planned early, built and checked at release.** The list doesn't have to be said in every round or open every report. It has two fixed places:
+
+- **In planning.** The product page says, for each item, the form it will take. An item that changes what a person sees is designed with the product: where an advertisement sits is a design decision, made with the screens. An item that only has to be wired in, such as usage analytics or crash reports, can be planned in a line and built during the release.
+- **At release.** The [release checklist](../templates/RELEASE_CHECKLIST.md) opens with the list. Each item is checked in the thing that will be delivered, and then seen arriving. A release with an item missing isn't ready.
+
+A report about a release opens with the list. Other reports don't need to.
+
 **The list can differ by the kind of product, and the owner says which kind each one is.** One owner's, as an example:
 
 | Kind of product | Usage analytics | Crash or error reports | Income |

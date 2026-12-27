@@ -4,7 +4,7 @@
 
 ## What the product must always have
 
-*The always-list, checked in the thing that will be delivered.*
+*The always-list, checked in the thing that will be delivered. Each item's form was set in the product page during planning. An item nobody planned is found here, and holds the release until the owner says what stands in its place.*
 
 | | Item | Checked in | Seen where | ☐ |
 |---|---|---|---|---|

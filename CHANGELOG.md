@@ -4,6 +4,7 @@ Newest first. Each entry says what changed and what prompted it.
 
 ## Draft 0.1, December 2026
 
+- **The always-list is planned early and built and checked at release.** It doesn't have to open every report. Its form is set in the product page during planning; an item that changes what a person sees is designed with the product; the release checklist opens with the list. Prompted by the owner: the list had been repeated at the top of every round, where it was noise, when the place it must never be missed is the release.
 - From the owner's second reading of ideas found in similar projects:
   - **A domain's label is a whole word.** An abbreviation can stand for two things.
   - **A target for proof goes with the estimate,** and may change as the work nears its end.
