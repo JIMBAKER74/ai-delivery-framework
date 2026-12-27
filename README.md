@@ -19,7 +19,7 @@ This framework starts from the other end:
 3. **The agent asks, and says what it assumed.** It doesn't fill a gap with a confident guess and build on it.
 4. **The engineering method is left to your agent tool and your team,** on purpose. The gains we see are in getting the product right, not in how the code is written.
 
-**What it costs.** Answering an agent's questions is work, and it is the owner's. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that none of this depends on plain files, is in [what is being worked on](ROADMAP.md).
+**What it costs.** Answering an agent's questions is work, and it is the owner's. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that a stakeholder doesn't have to read and write plain files to take part, is in [what is being worked on](ROADMAP.md).
 
 ## What it's for
 
