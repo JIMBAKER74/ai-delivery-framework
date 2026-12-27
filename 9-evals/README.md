@@ -62,11 +62,13 @@ If the product itself uses a model for something a person will see or rely on, i
 4. **Write the grader before the first run.** Prefer a script: a quotation is in the files or it isn't; a folder was changed or it wasn't. Where only a reader can tell, write the rubric as yes-or-no questions, and have a second reader mark a sample so you know how far the two agree.
 5. **Try the grader on two answers you wrote yourself,** one that should pass and one that should fail, and keep both beside the case. That tests the grader. It isn't a run.
 6. **Run each case several times,** in a fresh session that has the case's files and nothing else. Record every run, the failures too.
+7. **Plant a fault before you trust a check.** A script, a reviewer or a second reader that has never been shown a fault hasn't been tested. Give it a copy with one known fault put in on purpose: a quotation changed by a word, a link that goes nowhere, a row with no estimate. If it isn't found, mend the check before relying on it.
 
 ## Keep it
 
 - **A new lesson** gets a case, the round it's written.
 - **When the instructions or the agent change,** run the cases again and add the rows. Don't replace the old rows: the change in the rate is the result.
+- **"Passed once" is kept apart from "passes every time".** A case that has one run is written as one run. A case is said to hold only when it passed every run of the set, and the results page says how many runs that was.
 - **Leave failures in the table.** A table with a failure, and the day it was mended, is believed. A table of passes isn't.
 - **Tokens go beside the pass rate.** A habit that holds only at three times the cost is a different result.
 - **Who:** the agent writes cases and graders; the owner says which lessons deserve one, and decides when a run is worth its cost.
@@ -74,6 +76,7 @@ If the product itself uses a model for something a person will see or rely on, i
 ## Check it
 
 - Every case has a grader, and two sample answers the grader marks correctly.
+- Each check the project relies on has found a planted fault at least once, and the page says when.
 - The newest run of each case is newer than the last change to the instructions it tests.
 - The results page shows runs, not only passes.
 - No case holds a real name, address or detail from a private project. Run the public check on the folder.

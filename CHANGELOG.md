@@ -4,6 +4,14 @@ Newest first. Each entry says what changed and what prompted it.
 
 ## Draft 0.1, December 2026
 
+- From the owner's second reading of ideas found in similar projects:
+  - **A domain's label is a whole word.** An abbreviation can stand for two things.
+  - **A target for proof goes with the estimate,** and may change as the work nears its end.
+  - **A decision comes before the work.** Work that went ahead on a default is recorded as that, not as the owner's decision.
+  - **The round's summary** says what was decided on an assumption and what else was noticed. **Two sources that disagree** are both shown.
+  - **Evals:** plant a fault before trusting a check; "passed once" is kept apart from "passes every time".
+  - **Sub-agents:** say what you expect, or hold it back, by what the answer is worth.
+  - **At a kb update,** rules that repeat or no longer apply are removed, and a line that changes nothing moves out of the file every session reads.
 - From the owner's account of why the knowledge base works, and what keeps it working:
   - **A rule has to be easy to find when the work touches it. It doesn't have to be in an agent's context all the time.** The page on the knowledge base opens with why, and what follows from it.
   - **Rules are filed by domain,** in `kb/rules/`, linked from the domain's map and the hub. Only what applies to every piece of work stays in the file every session reads.

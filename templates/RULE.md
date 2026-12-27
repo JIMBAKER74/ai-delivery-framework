@@ -10,3 +10,5 @@
 **Guarded by.** [The tests or checks that name this rule. "None yet" is an honest answer.]
 
 **Replaces / replaced by.** [Another rule's number, or "nothing". A rule is never renumbered.]
+
+*[AREA] is the domain's label, a whole word: `R-CONVERSATIONS-4`, not `R-CONV-4`.*

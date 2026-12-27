@@ -42,6 +42,8 @@ It's a starting list. The owner adds what their field has taught them.
 
 More rules:
 
+- **Each round opens with a short summary,** written new every round: what was done, what waits on the owner, any decision made on an assumption, and what else was noticed along the way.
+- **When two sources disagree, show both.** Two of the owner's statements, a page and the code, a rule and an outside body's page: quote each with where it is from, and ask. Never pick one silently.
 - **Match the detail to what exists.** Don't ask about mechanics the product hasn't defined yet.
 - **A question never carries its answer as its premise.** If an option removes something, say what would be lost before giving the options.
 - **A rule's id is never the only context.** The owner reads the question, not the index.
@@ -57,6 +59,8 @@ More rules:
 ## Decisions
 
 When an answer settles something that will matter after this round, it gets a row: a number, the date, the decision in a line, what it governs, the owner's words quoted, and where they were said. A decision is never edited. One that replaces another says so.
+
+**A decision comes before the work.** A choice made after the work is an evaluation of it. When the work went ahead on a question's default because no answer came, the record says that: who was asked, when, and that the default stood. It is not written as the owner's decision, and the question stays open.
 
 **What a decision governs** is the product, the feature, the files, or the words someone would search for. It's there so the decision can be found by someone who doesn't know it exists.
 

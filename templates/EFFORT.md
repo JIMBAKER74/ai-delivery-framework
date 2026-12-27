@@ -9,7 +9,7 @@
 | | Product | Feature | Required or under consideration | Team | Estimate | Round started | Actual | Round shipped | Scope change | Found by | Seen by |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 
-*Rows are numbered E1, E2… A piece nobody planned is numbered U1, U2… with an estimate of 0. "Found by" is what showed the difference between estimate and actual: the owner using it, a device, an outside review, a test, a reversed decision. "Seen by" is who, other than the builder, saw it working, and on which commit or build.*
+*Rows are numbered E1, E2… A piece nobody planned is numbered U1, U2… with an estimate of 0. "Found by" is what showed the difference between estimate and actual: the owner using it, a device, an outside review, a test, a reversed decision. Before the work, "Seen by" holds the target: how it will be shown to work, and to whom. After, "Seen by" is who, other than the builder, saw it working, and on which commit or build.*
 
 **So far:** [first the unplanned share: n% of the points delivered were in no estimate. Then per product: estimated n, actual n, ratio n. Then where the overruns came from, by "Found by".]
 

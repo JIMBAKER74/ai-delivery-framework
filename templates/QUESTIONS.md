@@ -7,7 +7,7 @@ The shape of a round. Copy this block for each new round, above the last one, an
 
 ## Round [N], [date]
 
-**This round:** [two or three lines: what was done, what was seen, what waits on the owner.]
+**This round:** [a few lines, new each round: what was done, what was seen, what waits on the owner, any decision made on an assumption, and what else was noticed.]
 
 ### Q[n]. [The question in a line]
 

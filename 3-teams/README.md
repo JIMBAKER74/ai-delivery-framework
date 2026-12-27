@@ -58,6 +58,7 @@ A sub-agent is a helper a session starts for one task. It sees only its brief.
 - A sub-agent researches, searches, drafts and checks. It doesn't write a rule, a requirement or a promise.
 - What comes back is read against the owner's words, not taken from its summary. A finding stays "the research suggests" until the owner's word makes it a requirement.
 - Test a sub-agent's claim against the facts before passing it on. It returns mistakes in the same confident voice as findings.
+- **Say what you expect, or hold it back, by what the answer is worth.** A sub-agent that is told the expected answer tends to return it. When the stakes are low and the research is to confirm or adjust what is largely known, give the expectation: the search is shorter and costs less. When the result is critical, the path is unknown, or the point is a balanced answer or a set of alternatives, give the question and the material without the conclusion. For a review, give the work without its author's account of it. The brief says which was chosen.
 
 ## Keep it
 

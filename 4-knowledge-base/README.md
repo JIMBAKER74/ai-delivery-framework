@@ -56,6 +56,7 @@ Don't fill a map until the owner has approved the blueprint (step 6). A map draw
 - **One home.** A file or a fact lives in one place: with the team that changes it. Everything else links to it by ID or path and never keeps a copy. This is the default; the owner confirms it or replaces it at the blueprint step.
 - **The tie-breaker** when two teams could both claim something: who has to change it when the fact changes? That team owns it.
 - **"Also used by."** Each map row names the domains that depend on it, so the owner of the row knows who to tell.
+- **A domain's label is a whole word.** `CONVERSATIONS`, not `CONV`. An abbreviation saves a few characters and can stand for two things, and neither a person nor an agent can tell which without looking it up. A label is read far more often than it is typed.
 - **An ID is never reused.** A retired node keeps its row, marked retired, with where its content went.
 - **The kb says what is true now.** How it came to be true is in the rounds, the lessons and git.
 - **Shared facts go in the kb, not in an agent's memory.** An agent tool's memory may be loaded by other teams' sessions, and by other projects'. Each note says which project and which team it is for, and a session ignores notes addressed to another team. Facts about the product never live only there.
@@ -74,6 +75,7 @@ Don't fill a map until the owner has approved the blueprint (step 6). A map draw
 | When a folder passes about 15 files | Its owner | A `README.md` index in the folder; the map points to it |
 | When a second team needs a fact | The team that knows it | Written into the kb and linked |
 | When the work gets less focused after a long stretch of change: more corrections, more effort for the same result | The owner, or a team that notices | A kb update before anything else: every map against the disk, every domain's rules against the decisions, and the hub's domain table against what the project has become |
+| At each kb update | The team that keeps the page | Rules that repeat another, or no longer apply, are removed. A line in the file every session reads stays only if the agent would act differently without it; otherwise it moves to its domain's rules |
 | When a folder moves | Whoever moves it | Search every paper and script for its old path first, including paths written as code and not as links |
 
 ## Check it
