@@ -25,6 +25,7 @@ Nothing was renamed or moved. Nothing that passed the check before fails now.
 **The check:**
 
 - Two new lines appear, both notes that never fail: `owner-reading` and, if you have rules, `rules-checked`.
+- Three figures inside the script are now options with the same values as before: `--stale-hours`, `--empty-start-lines`, `--lessons-checked`. Nothing changes unless you set one.
 - `tools/check_public.sh` now checks the repository you run it from. Before, it checked the repository it sat in. Run it from inside the folder you are about to publish.
 
 **New pages to read:** [stakeholders](stakeholders/README.md), the second part of [9-evals](9-evals/README.md), [research](research/README.md), and [what is being worked on](ROADMAP.md).

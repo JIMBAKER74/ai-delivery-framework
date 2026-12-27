@@ -16,7 +16,7 @@ The first published version. What a project already set up changes by hand is in
   - **A hub never answers a team's question for the owner.** It may point to the owner's own answer, join questions that are the same, and improve a default.
   - **Three more eval cases are written out,** each from a failure on the owner's projects: a reason to switch off something on the always-list, an outside rule read at its strictest, and a release report that doesn't say what is missing.
 - **The first day no longer contradicts itself.** A fresh reader given only these pages found that the start page and the lifecycle disagreed about when the first estimate is made, that the first prompt created a file no page mentioned, and that the questions template forbade a summary it then held. Also mended: the report's opening was described two ways; the public check checked the repository it sat in and not the one it was run from; a page promised a check that compares copied rules, which doesn't ship.
-- **"About 15 files" is gone** as the point at which a folder gets an index. It was a figure nobody set. A folder gets one when things can't be found in it.
+- **"About 15 files" is gone** as the point at which a folder gets an index. It was a figure nobody set. A folder gets one when things can't be found in it. The check script's three own figures are now settings, with the values it always used as defaults.
 - **Research is published with the pages:** how others approach the problem and what the evidence says, the reverse test, who else works on the owner's side, and what here has and hasn't been tested.
 - **What is being worked on** has a page, including the work of answering questions and the toolset.
 

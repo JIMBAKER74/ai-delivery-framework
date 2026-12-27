@@ -185,9 +185,14 @@ def ASKED_IN_TABLE():
     return re.compile(r"^\|\s*\**(?:" + q_ids() + "|" + c_ids() + r")\d+\**\s*\|")
 
 
+# Three figures this script needs and no project's owner set. Each is a setting, with the value
+# the script has always used as its default: --empty-start-lines, --stale-hours, --lessons-checked.
+SETTINGS = {"empty_start_lines": 20, "stale_hours": 6.0, "lessons_checked": 10}
+
+
 def long_enough(text):
     """True when a file holds enough that reading nothing from it is a fault, not an empty start."""
-    return len([l for l in text.splitlines() if l.strip()]) > 20
+    return len([l for l in text.splitlines() if l.strip()]) > SETTINGS["empty_start_lines"]
 # A round is named by a heading of the first three levels that has "Round N" anywhere in it:
 # "## Round 12" and "## New questions (Round 12)" both do. The round lasts until the next heading
 # at that level or above. One with no round number ends it: what follows is "round not known".
@@ -473,7 +478,7 @@ def check_kb(root, kb, questions, focus=None):
     focus = focus or first_existing(kb, ["FOCUS.md", "focus.md"])
     if focus and questions:
         newest_q = max(questions, key=os.path.getmtime)
-        if os.path.getmtime(newest_q) - os.path.getmtime(focus) > 6 * 3600:
+        if os.path.getmtime(newest_q) - os.path.getmtime(focus) > SETTINGS["stale_hours"] * 3600:
             report("FAIL", "focus-is-current",
                    f"STALE: {os.path.relpath(focus, root)} is older than {os.path.relpath(newest_q, root)}")
         else:
@@ -482,7 +487,7 @@ def check_kb(root, kb, questions, focus=None):
     if lessons:
         text = re.sub(r"<!--.*?-->", "", read(lessons), flags=re.S)
         blocks = re.split(r"^(?:###\s+|\*\*)[A-Z]?L-?\d+", text, flags=re.M)[1:]  # L-3, or FL-3 with a project's letter
-        bad = sum(1 for b in blocks[:10] if not re.search(r"how it was found|found by|what happened", b, re.I)
+        bad = sum(1 for b in blocks[:SETTINGS["lessons_checked"]] if not re.search(r"how it was found|found by|what happened", b, re.I)
                   or not re.search(r"from now on|rule|what we do", b, re.I))
         if not blocks and long_enough(text):
             report("FAIL", "lessons-shaped", f"could not read any lesson in {os.path.relpath(lessons, root)}: "
@@ -675,10 +680,17 @@ def main():
     ap.add_argument("--hub")
     ap.add_argument("--question-prefix", default="Q", help='what question ids start with; several as "FQ,Q". Concerns are C, and FC for FQ')
     ap.add_argument("--since-round", type=int)
+    ap.add_argument("--empty-start-lines", type=int, default=SETTINGS["empty_start_lines"],
+                    help="a file with more lines than this that yields nothing readable is a fault, not an empty start (default 20)")
+    ap.add_argument("--stale-hours", type=float, default=SETTINGS["stale_hours"],
+                    help="the focus page fails when it is this many hours older than the newest questions file (default 6)")
+    ap.add_argument("--lessons-checked", type=int, default=SETTINGS["lessons_checked"],
+                    help="how many of the newest lessons are checked for their shape (default 10)")
     ap.add_argument("--notes", action="append", help="a notes file between teams (repeatable); by default docs/notes/*.md and kb/notes/*.md")
     ap.add_argument("--touching", nargs="*", metavar="WORD", help="list the decisions, rules and ground rules that name these words or paths, "
                     "then stop. With no words: the files changed since the last commit")
     a = ap.parse_args()
+    SETTINGS.update(empty_start_lines=a.empty_start_lines, stale_hours=a.stale_hours, lessons_checked=a.lessons_checked)
     global PREFIX
     PREFIX = a.question_prefix
     root = os.path.abspath(a.project)
