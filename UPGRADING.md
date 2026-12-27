@@ -6,6 +6,17 @@ Versions are tagged in this repository. A project says which one it follows in t
 
 **The rule this page keeps:** if a version makes the check fail on a project that passed the version before, it says so here, with what to change.
 
+## 1.0.1, from 1.0.0
+
+Nothing that passed the check before fails now. The sixth phase has a fuller name, **operate and iterate**, and the lifecycle page says what follows a release ([after a release](1-lifecycle/README.md#after-a-release-operate-and-iterate)).
+
+**Change by hand, when it suits a round:**
+
+1. **`AGENTS.md`, the `Framework:` line:** the version becomes `1.0.1`.
+2. **`docs/PRODUCT.md`:** where the phases are listed, the last becomes "operate and iterate". For each product that has been released, add to its line what is expected after this version: done, or a next version, with what is known of it. A next version already under way gets a line of its own, with its own phase.
+3. **A released product's README and "not yet" list:** read them once. Does anything live, or anything the README says, lean on a version that hasn't started? If so, say what exists today.
+4. **Your own outcome pages and release checklists** gain one line each if you want it: what comes after this version ([the outcome](7-quality/templates/OUTCOME.md), [the checklist](7-quality/templates/RELEASE_CHECKLIST.md)).
+
 ## 1.0.0, from Draft 0.1
 
 Nothing that passed the check before fails now. One thing moved: **the templates.** Each now sits with the part that explains it, in that part's `templates/` folder, and the folder `templates/` at the top is gone. Your project's own copies are untouched. If a page of yours links to a template in the framework, [the list of every template](kb/maps/TEMPLATES.md) says where it is now.

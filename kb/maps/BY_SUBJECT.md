@@ -22,7 +22,7 @@
 
 | ID | What you'd look for | Path |
 |---|---|---|
-| `LIFECYCLE.PAGE` | The six phases, what each gate needs, and the owner's sign-off | [`1-lifecycle/README.md`](../../1-lifecycle/README.md) |
+| `LIFECYCLE.PAGE` | The six phases, what each gate needs, the owner's sign-off, and what follows a release: operate and iterate | [`1-lifecycle/README.md`](../../1-lifecycle/README.md) |
 | `LIFECYCLE.PRODUCT` | The product in a page: the owner's words, the products, who has a say and what each answers, never, not yet | [`1-lifecycle/templates/PRODUCT.md`](../../1-lifecycle/templates/PRODUCT.md) |
 
 ## `ROUNDS`: ways of working

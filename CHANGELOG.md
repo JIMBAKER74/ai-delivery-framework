@@ -2,6 +2,10 @@
 
 Newest first. Each entry says what changed and what prompted it.
 
+## 1.0.1, December 2026
+
+- **The sixth phase is "operate and iterate".** A release finishes a version; it doesn't settle whether the product is finished. Sometimes it is done, and sometimes only that version is done and the next is expected. A next version that was intended may never come, and a product meant to be finished may get another because the people who use it ask. The lifecycle page now says what follows a release ([after a release](1-lifecycle/README.md#after-a-release-operate-and-iterate)): at the Release gate the owner says which is expected; every version is left whole; a finished product is left so that work can start again; a next version is new work with its own gates, its own line and its own outcome. The product template, the outcome template and the release checklist each gain a line for it. What a set-up project changes by hand: [UPGRADING.md](UPGRADING.md). *Prompted by the owner: on many projects a next version is intended and never comes, and on a few a version nobody expected is asked for.*
+
 ## 1.0.0, December 2026
 
 The first published version. What a project already set up changes by hand is in [UPGRADING.md](UPGRADING.md).

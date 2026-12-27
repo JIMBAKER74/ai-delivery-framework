@@ -38,7 +38,7 @@ The same way teams talk on a project run this way: one notes file per direction,
 
 ## Reviewing it
 
-This is version 1.0.0, the first published. The most useful review answers these:
+Version 1.0.0 was the first published. The most useful review answers these:
 
 - **Start a project from `0-start` alone.** Where did you have to guess?
 - **Find your own project's hardest week in these pages.** Would following them have changed it? If not, what's missing?

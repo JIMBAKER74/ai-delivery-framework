@@ -82,7 +82,7 @@ A release ends with a few lines that let someone else judge what the work came t
 3. **Approved:** by whom, in their words, and for which version.
 4. **Against the alternative:** the estimate of the other way of doing it, whose it is and what it rests on, beside what this took.
 
-Those four are what "it worked" means here. A product is rarely built twice, so the fourth is an estimate, and an experienced one counts ([what it has delivered](../research/results.md)). What fell short is written in the same place, with the lesson or rule it became.
+Those four are what "it worked" means here. A product is rarely built twice, so the fourth is an estimate, and an experienced one counts ([what it has delivered](../research/results.md)). What fell short is written in the same place, with the lesson or rule it became. So is what is expected after this version: done, or a next one ([after a release](../1-lifecycle/README.md#after-a-release-operate-and-iterate)).
 
 ## When work is consolidated or removed
 

@@ -64,6 +64,8 @@
 | A product is ready to leave a phase | [1-lifecycle: set it up](../../1-lifecycle/README.md#set-it-up) |
 | Something will be made public | [8-checks: publishing safely](../../8-checks/README.md#publishing-safely) |
 | A release has shipped | [7-quality: the outcome](../../7-quality/README.md#the-outcome) |
+| A version has shipped, and it isn't clear whether the product is done or a next version follows | [1-lifecycle: after a release](../../1-lifecycle/README.md#after-a-release-operate-and-iterate) |
+| The people who use a finished product ask for more | [1-lifecycle: after a release](../../1-lifecycle/README.md#after-a-release-operate-and-iterate); [stakeholders](../../stakeholders/README.md) |
 
 ## Finding things, and keeping them true
 

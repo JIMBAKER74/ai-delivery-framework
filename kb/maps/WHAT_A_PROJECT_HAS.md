@@ -37,6 +37,7 @@ Nothing is set up just because it has a line here.
 | Teams, one owner for each folder, notes and contracts | A second agent builds another part | `kb/WAYS_OF_WORKING.md`, the notes, the contracts | [3-teams: check it](../../3-teams/README.md#check-it) |
 | Eval cases for the lessons worth testing | A rule keeps breaking, or a lesson has a next case | `evals/` | [9-evals: check it](../../9-evals/README.md#check-it) |
 | A release checklist, then the outcome | A release or a publication is in sight | `docs/RELEASE_CHECKLIST.md`, `docs/OUTCOME.md` | [7-quality: check it](../../7-quality/README.md#check-it) |
+| What is expected after this version: done, or a next one | A product has been released | `docs/PRODUCT.md` | [1-lifecycle: check it](../../1-lifecycle/README.md#check-it) |
 | A hub, pins and a release record | There are several repositories | The hub's index | [adapt: one team to many, check it](../../adapt/one-team-to-many.md#check-it) |
 | The framework's version, and when the project was last read against it | Always | The `Framework:` line of `AGENTS.md` | [UPGRADING.md](../../UPGRADING.md) |
 

@@ -26,6 +26,10 @@
 - **Whose estimate, and what it rests on:** [the person, and the experience they have been held to]. **When it was made:** [date].
 - **What this took:** [calendar days from start to release; people; points estimated and actual; tokens. Days are counted once, here, and never turned into points].
 
+## What comes after this version
+
+[Done, or a next version is expected: what is known of it. An expectation, not a promise. Whichever it is, what shipped stands on its own.]
+
 ## What fell short, and what changes because of it
 
 [Each miss, in a line, and the lesson or rule it became.]

@@ -23,6 +23,7 @@
 |---|---|---|---|
 | 1 | It's live where it was meant to be | | ☐ |
 | 2 | The first sign of real use has arrived | | ☐ |
+| 3 | The product page says what is expected after this version: done, or a next one | | ☐ |
 
 ## Waiting, not effort
 

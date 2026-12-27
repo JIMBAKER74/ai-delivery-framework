@@ -12,7 +12,7 @@
 | **Sub-agent** | A helper a session starts for one task. It sees only its brief | [3-teams](3-teams/README.md) |
 | **Contract** | The written interface between two teams that build against each other | [3-teams](3-teams/README.md) |
 | **Product** | Something that ships or is published on its own. The unit for phases and estimates | [1-lifecycle](1-lifecycle/README.md) |
-| **Phase, gate** | Where a product is in its lifecycle, and what must be true for the owner to move it on | [1-lifecycle](1-lifecycle/README.md) |
+| **Phase, gate** | Where a product is in its lifecycle, and what must be true for the owner to move it on. The sixth and last phase, operate and iterate, is keeping a released version working and saying what comes after it: nothing, or a next version | [1-lifecycle](1-lifecycle/README.md) |
 | **Required / under consideration** | Whether a piece of work is committed or can still be cut without ceremony | [6-effort](6-effort/README.md) |
 | **Knowledge base (kb)** | The files that say what is true now and where things are | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Domain** | A body of content with one owner. The unit a map covers | [4-knowledge-base](4-knowledge-base/README.md) |
