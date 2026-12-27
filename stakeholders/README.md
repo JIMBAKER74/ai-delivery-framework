@@ -23,15 +23,21 @@ Anyone whose need the product has to meet, or whose yes it needs, and who doesn'
 A stakeholder has to be able to follow the work without the repository, the agent or the history.
 
 1. **What they read stands alone.** The product in a page, what is decided in the owner's words, what is open, and what is being asked of them. In plain words: what a person will see, not what the code does. An id is never the only context.
-2. **It comes in a form they can open:** the rendered page, a PDF, a link to a running build. "It's in the repository" is not a view.
+2. **It comes in a form they can open:** the rendered page, a PDF, a link to a running build. "It's in the repository" is not a view. With nothing installed, the ways that work today:
+   - the review page pasted into an e-mail or a message, which is plain text and reads as it is;
+   - the page printed to a PDF from any editor or browser that shows Markdown formatted;
+   - the page read aloud or shown on a call, with the agent writing down what is said;
+   - for a running build, the address or the device, with the steps to reach it.
+
+   The owner carries the page out and the answer back. That is the cost of plain files, and it is the owner's time ([what is being worked on](../ROADMAP.md)).
 3. **It names its version.** The commit, the build or the draft's date they are looking at, and what changed since they last looked. A yes they give is for that version ([ways of working](../2-ways-of-working/README.md)).
-4. **It is small.** A person offered thirty things to approve stops reading them. Ask for the three that need them.
+4. **It is small.** A person offered thirty things to approve stops reading them. Ask for the few that need them.
 
 ## A voice
 
 1. **What they say is written down word for word,** with who said it and when, and marked as theirs. Said in conversation, it is written into their review page that round.
 2. **A stakeholder's remark is not a requirement.** An agent that hears a confident sentence tends to build it. Instead it becomes a question to the owner: the remark quoted, what it would change, and the estimate. The owner's answer is the decision.
-3. **Where the owner has given a stakeholder something to decide,** the product page says what, and their word there is a decision, recorded as theirs.
+3. **Where the owner has given a stakeholder something to decide,** the product page says what, and their word there is a decision, recorded as theirs. If that is a yes before a release ("they have to be happy with it before it goes live"), it is a condition of the gate: the release checklist has a row for it, ticked with their words and the version they saw. The owner still passes the gate.
 4. **Two stakeholders who disagree are both shown,** in their own words. Nobody picks one silently.
 5. **They are told what became of it.** Each remark gets a line: decided how and by whom, changed where, seen in which version; or not taken, and why. A person who never hears back stops reviewing.
 
@@ -40,6 +46,7 @@ A stakeholder has to be able to follow the work without the repository, the agen
 1. In `docs/PRODUCT.md`, fill in "Who has a say" ([template](../templates/PRODUCT.md)): each person by role, what they care about, what is theirs to decide, and how they see the work.
 2. For each thing a stakeholder is asked to look at, make a review page from the [template](../templates/REVIEW.md), in `docs/reviews/`. One page per stakeholder and subject.
 3. Say in the page how to open the thing itself, in steps a person who has never seen the project can follow.
+   - **How the answer comes back:** whatever way the person chose (a reply, a marked-up copy, a call). The agent writes it into the review page word for word, with who said it, when, and how it arrived.
 4. Send it, or have the owner send it. Sending something outside the project needs the owner's yes ([ways of working](../2-ways-of-working/README.md)).
 
 ## Keep it

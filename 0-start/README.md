@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Get a project to the point where an agent can work in it across many sessions without you repeating yourself: nine small files, a first round of questions answered, and estimates before the build.
+Get a project to the point where an agent can work in it across many sessions without you repeating yourself: nine small files and the project's README, a first round of questions answered, and estimates before the build.
 
 ## Set it up
 
@@ -37,7 +37,7 @@ Get a project to the point where an agent can work in it across many sessions wi
    `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
 
 2. **Write the ground rules in `AGENTS.md` yourself, before the agent reads anything else:** two lists, Always and Never. They are agreements more than orders: what you and the agents hold to, and they bind both. They're the only part the agent must not draft, and requirements written before them can already have ruled an item out. They grow: most ground rules come out of later answers, and you review the list when one is added.
-   - **Always:** what the product must always have. For an app that has to earn: usage analytics, crash reports that reach you, and income. For a website: usage analytics, seen arriving; one answer for each fact, the same on every page; and the addresses and files others depend on keep answering. For a document project: nothing published without your yes, and your facts taken from a verified record.
+   - **Always:** what the product must always have. For an app that has to earn: usage analytics, crash reports that reach you, and income. For a website: usage analytics, seen arriving; one answer for each fact, the same on every page; and the addresses and files others depend on keep answering. For an internal tool: usage analytics and error reports that reach you. For a document project: nothing published without your yes, and your facts taken from a verified record.
    - **Never:** secrets in tracked files or printed into a report, anything sent or published without your yes, changes to what another team owns. The template adds a starting set of what always comes to you first: what can't be undone, money, an agreement made in your name, anything outside the project's folders. Keep, change or strike each.
    - **How you want reports:** technical, or plain: what happened, what it changes, and what you have to do ([ways of working](../2-ways-of-working/README.md)).
 
@@ -52,7 +52,7 @@ Get a project to the point where an agent can work in it across many sessions wi
 
 5. **Ask for estimates before the build.** A prototype may come first: the cheapest version that shows the idea, with one row in the ledger for it ([1-lifecycle](../1-lifecycle/README.md)). Before the build itself, paste the third prompt, "Before the build". The agent splits the work by product and by feature, gives each piece points, and marks it required or under consideration ([6-effort](../6-effort/README.md)).
 
-6. **Confirm a new session finds its way in from the files, not from the tool.** Agent tools load instruction files by their own rules, which assume one repository is one codebase and which differ and change; a project inside another folder can get a parent's rules, or none. Don't build on that. Open a fresh session, give it only the first prompt, and ask what this project must always have and where its documents and code are. It should answer from `AGENTS.md` and the kb. If it can't, fix the README's "Start here" lines and the kb index, not the tool's settings.
+6. **Confirm a new session finds its way in from the files, not from the tool.** Agent tools load instruction files by their own rules, which assume one repository is one codebase and which differ and change; a project inside another folder can get a parent's rules, or none. Don't build on that. Open a fresh session, give it only the first two sentences of the first prompt (which files to read), and ask what this project must always have and where its documents and code are. It should answer from `AGENTS.md` and the kb. If it can't, fix the README's "Start here" lines and the kb index, not the tool's settings.
 
 7. **Before the first push anywhere,** check whether the repository is public or private, and run the public check if it's public ([8-checks](../8-checks/README.md)).
 
@@ -107,7 +107,7 @@ Add a piece when the failure it prevents shows up. Not before.
 
 ## Check it
 
-After the first two rounds, from the project's folder:
+Before each report, the first included, from the project's folder. On day one it fails on the Always list until the owner has written it, which is true and not the agent's to fix:
 
 ```bash
 python3 ../ai-delivery-framework/8-checks/check_project.py .

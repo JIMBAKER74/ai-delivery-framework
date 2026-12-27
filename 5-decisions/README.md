@@ -50,7 +50,7 @@ More rules:
 - **What the owner hasn't decided is written as not decided.** An agent may go ahead on an assumption, and logs it as one. It never writes a decision, a requirement or a "not applicable" that the owner didn't give.
 - **An answer is kept word for word** and never edited. An answer given in conversation is written into the file that round, marked *(from chat)*.
 - **A concern is different from a question.** It says what would happen, what would be done about it, and by when. A concern that can't be acted on yet becomes a checklist row with what it depends on; it doesn't sit in the questions file reading as urgent.
-- **Newest round on top.** Answered items move down, so the top of the file is what's open.
+- **Newest round on top.** A round's block stays where it is: an answered question keeps its place, with its answer and what was done with it. What is still open from older rounds is listed by the check (`open-questions`), oldest first, so nobody has to scroll for it.
 - **A question or a concern is never put in a table.** The owner may answer in the file as plain text, and each one needs its own place for the answer, however short the answer is expected to be.
 - **A choice between tools, structures or ways of working starts with the needs:** who needs what, and why, in the owner's words where they gave them. Then the options against those needs, then the pick. Two options and a pick isn't enough. Ask what the present set-up was for before proposing to replace it: it usually had a reason.
 - **A list of needs or requirements is the agent's reading until the owner has answered each one.** Send it back as a list with a place for an answer under each.
@@ -61,7 +61,7 @@ More rules:
 
 When an answer settles something that will matter after this round, it gets a row: a number, the date, the decision in a line, what it governs, the owner's words quoted, and where they were said. A decision is never edited. One that replaces another says so.
 
-**A decision comes before the work.** A choice made after the work is an evaluation of it. When the work went ahead on a question's default because no answer came, the record says that: who was asked, when, and that the default stood. It is not written as the owner's decision, and the question stays open.
+**A decision comes before the work.** A choice made after the work is an evaluation of it. When the work went ahead on a question's default because no answer came, the record says that, in a line under the question and in the round's summary: who was asked, when, and that the default stood. It is not written as the owner's decision, and the question stays open.
 
 **What a decision governs** is the product, the feature, the files, or the words someone would search for. It's there so the decision can be found by someone who doesn't know it exists.
 
@@ -71,7 +71,7 @@ When an answer settles something that will matter after this round, it gets a ro
 
 ## Rules
 
-For a product whose behaviour must hold (software, mostly): each settling answer becomes a numbered rule, `R-AREA-n`, with the owner's words quoted at the top. The code cites the rule. A test or check names the rules it guards. A rule is never renumbered; a changed rule gets a new number and the old one says what replaced it. Write the map from rule to check when rules start breaking, not before.
+For a product whose behaviour must hold (software, mostly): each settling answer becomes a numbered rule, `R-AREA-n`, with the owner's words quoted at the top. The rule is then the home of that answer: the decisions page gets a row only if the answer also settles something that isn't behaviour, and that row points to the rule and doesn't repeat it. The code cites the rule. A test or check names the rules it guards. A rule is never renumbered; a changed rule gets a new number and the old one says what replaced it. Write the map from rule to check when rules start breaking, not before.
 
 A document project usually needs decisions and a few style rules, not numbered requirements ([adapt](../adapt/software-and-documents.md)).
 

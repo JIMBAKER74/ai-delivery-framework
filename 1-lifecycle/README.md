@@ -10,7 +10,7 @@ The phases apply to each **product** (or each deliverable in a document project)
 
 | Phase | What happens | It's ready to leave when |
 |---|---|---|
-| **1. Discover** | The agent reads what exists and asks. Nothing is built | The product is written in a page, with its always-list, its never-list and its not-yet list. The first round of questions is answered or closed by default |
+| **1. Discover** | The agent reads what exists and asks. Nothing is built | The product is written in a page, with its always-list, its never-list and its not-yet list. The first round of questions is answered, or the owner has said the defaults stand. (A question nobody answered stays open; the work may go on by its default, and the gate still waits for the owner's word) |
 | **2. Prototype** | The cheapest version that shows the idea working. Requirements are still moving | The owner has used it, or read it. Every piece is marked **required** or **under consideration**. What was learned is in the product page |
 | **3. Estimate** | The work is split by product and feature, and each piece gets points | Every required piece has an estimate. The owner has cut or kept each piece under consideration. If there's a date, it's the owner's |
 | **4. Build** | Rounds of work. Answers become rules; rules get checks | Every required piece is seen working by someone other than the agent that built it. Every rule the work touched names what checked it, and that check was run. No open question holds the release |
@@ -23,7 +23,7 @@ For a document project the same phases read: gather and ask · a first draft or 
 
 1. In `docs/PRODUCT.md`, give each product a line: its name and its phase.
 2. In the effort ledger, mark each piece required or under consideration from the prototype on.
-3. When a product is ready to leave a phase, the agent says so in its report and lists the gate's conditions with where each was seen. The owner says yes or no. A gate is the owner's decision.
+3. When a product is ready to leave a phase, the agent says so in its report and lists the gate's conditions with where each was seen. The owner says yes or no. A gate is the owner's decision. Where the owner has made a stakeholder's yes a condition, the gate's conditions list it, with their words ([stakeholders](../stakeholders/README.md)).
 4. **A gate is a trigger for the checks of the requirements.** Before the agent says a product is ready to leave Build or Release, the checks its rules name are run again, by something other than the agent that built the work ([9-evals](../9-evals/README.md)). The owner's own review comes after, and is not replaced by them.
 
 ## Keep it

@@ -15,6 +15,7 @@
 | | Step | Depends on | Who | Seen where | ☐ |
 |---|---|---|---|---|---|
 | 1 | [step] | [step n / the owner's yes / an outside review] | [owner / team] | | ☐ |
+| [n] | [a stakeholder's yes, where the owner made it a condition: their words, and the version they saw] | [the review page] | [the stakeholder] | | ☐ |
 
 ## After release
 
@@ -26,3 +27,5 @@
 ## Waiting, not effort
 
 *What was waited on, and for how long, kept apart from the ledger.*
+
+*When it has shipped, write [the outcome](OUTCOME.md): built to its requirements, released, approved, and what it took beside the estimate of the alternative.*

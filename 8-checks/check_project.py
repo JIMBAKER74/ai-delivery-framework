@@ -403,10 +403,8 @@ def check_ledger(root, ledger, questions):
             problems.append(f"{cells[0]}: no product")
     if rows == 0:
         rounds = max((len(parse_questions(q)[1]) for q in questions), default=0)
-        if rounds >= 2:
-            report("FAIL", "ledger-kept", "the ledger has no rows and the project is past its second round")
-        else:
-            report("NOTE", "ledger-kept", "the ledger has no rows yet: estimate before the first build or draft")
+        # No count of rounds fails this: a project may ask for several rounds before anything is built.
+        report("NOTE", "ledger-kept", f"the ledger has no rows yet, after {rounds} round(s) of questions: estimate before the first build or draft")
         return
     if problems:
         report("FAIL", "ledger-kept", "; ".join(problems[:12]))
@@ -465,7 +463,7 @@ def check_kb(root, kb, questions, focus=None):
                     continue
                 unmapped.append(os.path.join(base, entry))
     if not maps:
-        report("NOTE", "kb-paths-exist", "no maps in kb/maps yet: add one when a folder passes about 15 files")
+        report("NOTE", "kb-paths-exist", "no maps in kb/maps yet: add one when things can't be found in a folder")
     else:
         if gone:
             report("FAIL", "kb-paths-exist", "GONE: " + "; ".join(gone[:15]))

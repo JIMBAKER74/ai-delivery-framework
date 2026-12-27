@@ -27,6 +27,13 @@ The first published version. What a project already set up changes by hand is in
   - a link in the product template that broke when the file was copied; where the first session's marks are written; what the discovery file holds;
   - a question only the owner can answer with a fact has no options;
   - two pages that disagreed about when a template's notes are deleted.
+- **A second fresh reader, of 1.0.0 as prepared, found forty-two faults.** The ones with a clear answer are mended:
+  - **Stakeholders:** how a page reaches someone with nothing installed and how the answer comes back; a stakeholder's yes before a release is a condition of the gate, with a row on the release checklist; the first prompt asks who has a say.
+  - **The first rule:** one block for each rule, a page for each domain; what its label is before domains are named; written the round the answer is given.
+  - **The estimate of the alternative** has a line in the ledger's template, and a team with nobody to make one says "none made".
+  - **The check:** an empty ledger is a note and never a failure (it failed in a project's second round of questions, on a count nobody set); it no longer prints "about 15 files"; its page says what it doesn't see.
+  - **Pages that disagreed** about whether runs are recorded, where answered questions sit, when the check is first run, whether a branch is always pushed, and what "hub" and "eval" mean.
+  - **Not mended, and listed in [what is being worked on](ROADMAP.md):** the weight of the first day on a small project, and a reader-who-didn't-build with no prompt and no place for its verdict.
 - **The first day no longer contradicts itself.** A fresh reader given only these pages found that the start page and the lifecycle disagreed about when the first estimate is made, that the first prompt created a file no page mentioned, and that the questions template forbade a summary it then held. Also mended: the report's opening was described two ways; the public check checked the repository it sat in and not the one it was run from; a page promised a check that compares copied rules, which doesn't ship.
 - **"About 15 files" is gone** as the point at which a folder gets an index. It was a figure nobody set. A folder gets one when things can't be found in it. The check script's three own figures are now settings, with the values it always used as defaults.
 - **Research is published with the pages:** how others approach the problem and what the evidence says, the reverse test, who else works on the owner's side, and how this framework has been tested.

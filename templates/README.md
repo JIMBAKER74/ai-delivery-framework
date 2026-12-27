@@ -16,7 +16,7 @@ The files to copy. Each holds its shape and nothing else: replace the bracketed 
 | [ASSUMPTIONS.md](ASSUMPTIONS.md) | `kb/` | Day one | [5-decisions](../5-decisions/README.md) |
 | [PROMPTS.md](PROMPTS.md) | nowhere: paste from the framework's copy, or keep one in `docs/` | Day one | [2-ways-of-working](../2-ways-of-working/README.md) |
 | [MAP.md](MAP.md) | `kb/maps/<DOMAIN>.md` | When there's enough to map | [4-knowledge-base](../4-knowledge-base/README.md) |
-| [RULE.md](RULE.md) | `kb/rules/` | The first answer that settles behaviour | [5-decisions](../5-decisions/README.md) |
+| [RULE.md](RULE.md) | `kb/rules/<DOMAIN>.md`: one block for each rule, a page for each domain | The first answer that settles behaviour | [5-decisions](../5-decisions/README.md) |
 | [WAYS_OF_WORKING.md](WAYS_OF_WORKING.md) | `kb/` | The second team | [3-teams](../3-teams/README.md) |
 | [TEAM_NOTES.md](TEAM_NOTES.md) | `docs/notes/<FROM>_TO_<TO>.md` | The second team | [3-teams](../3-teams/README.md) |
 | [CONTRACT.md](CONTRACT.md) | where both teams read it | Two teams build against each other | [3-teams](../3-teams/README.md) |

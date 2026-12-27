@@ -8,7 +8,7 @@
 | **Session** | One conversation with an agent. It ends, and what it knew that isn't in a file ends with it | [3-teams](3-teams/README.md) |
 | **Round** | One cycle of read, work, ask, record and report, started by the owner | [2-ways-of-working](2-ways-of-working/README.md) |
 | **Team** | A standing scope, its folder and its files. Not a conversation | [3-teams](3-teams/README.md) |
-| **Hub** | The team that owns what the other teams share: the index, the product page, the release gate | [3-teams](3-teams/README.md) |
+| **Hub** | The team that owns what the other teams share: the index, the product page, the release gate. Also the kb's index file, `kb/KB_INDEX.md`, which that team keeps | [3-teams](3-teams/README.md) |
 | **Sub-agent** | A helper a session starts for one task. It sees only its brief | [3-teams](3-teams/README.md) |
 | **Contract** | The written interface between two teams that build against each other | [3-teams](3-teams/README.md) |
 | **Product** | Something that ships or is published on its own. The unit for phases and estimates | [1-lifecycle](1-lifecycle/README.md) |
@@ -38,7 +38,7 @@
 | **Neighbour** | A part of the product that someone else keeps. It gets a contract and a named decider, and nothing added inside it | [3-teams](3-teams/README.md) |
 | **File check** | A script that reads the project's files and says whether they're being kept | [8-checks](8-checks/README.md) |
 | **Outcome** | A few lines written at a release: built to its requirements, released, approved, and what it took beside the estimate of the alternative | [7-quality](7-quality/README.md#the-outcome) |
-| **Eval** | A situation put to the agent that can be replayed, a grader for what it writes, and a pass rate that's run again when something changes | [9-evals](9-evals/README.md) |
+| **Eval** | A situation put to the agent that can be replayed, a grader for what it writes, and a pass rate that's run again when something changes. "A requirement becomes an eval" is wider: a rule names what checks it, which may be such a case, a reader who didn't build the work, or the owner's review | [9-evals](9-evals/README.md) |
 | **Case, grader, run** | The three parts of an eval: the situation and its files; the script or rubric that marks the answer; one attempt, recorded | [9-evals](9-evals/README.md) |
 | **Framework** | A set of instructions for creating and running a project: its decisions, communications, file structure and what each piece is for. This repo | [README](README.md) |
 | **Template** | A file to copy, holding its shape and nothing else. The framework includes some; it isn't one | [templates](templates/README.md) |

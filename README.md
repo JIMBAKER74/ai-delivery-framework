@@ -19,7 +19,7 @@ This framework starts from the other end:
 3. **The agent asks, and says what it assumed.** It doesn't fill a gap with a confident guess and build on it.
 4. **The engineering method is left to your agent tool and your team,** on purpose. The gains we see are in getting the product right, not in how the code is written.
 
-**What it costs.** Answering an agent's questions is work, and it is the owner's. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that a stakeholder doesn't have to read and write plain files to take part, is in [what is being worked on](ROADMAP.md).
+**What it costs.** Answering an agent's questions is work, and it is the owner's. So is the first day: reading these pages, writing the ground rules, and, where there are stakeholders, carrying a page out to them and their answer back. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that a stakeholder doesn't have to read and write plain files to take part, is in [what is being worked on](ROADMAP.md).
 
 ## Where it comes from
 
@@ -43,7 +43,7 @@ An agent starts every session knowing only what's in front of it, and it fills a
 
 For one person and one agent. About an hour, most of it answering the agent's first questions.
 
-1. Copy the starting files into your project. From your project's folder, with this repo cloned beside it:
+1. Copy the starting files into your project, or ask your agent to. From your project's folder, with this repo cloned beside it:
 
    ```bash
    mkdir -p docs kb/maps && cp ../ai-delivery-framework/templates/AGENTS.md . && cp ../ai-delivery-framework/templates/{PRODUCT,QUESTIONS,EFFORT}.md docs/ && cp ../ai-delivery-framework/templates/{KB_INDEX,FOCUS,DECISIONS,LESSONS,ASSUMPTIONS}.md kb/
@@ -98,7 +98,7 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 
 Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md) (what is being worked on), [UPGRADING.md](UPGRADING.md) (moving a project to a newer version), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
-**Every page has the same four parts,** so a person or an agent always knows where to look:
+**Every page of instructions has the same four parts,** so a person or an agent always knows where to look:
 
 - **Purpose:** what the thing is for, in a few lines.
 - **Set it up:** numbered steps.
@@ -113,7 +113,7 @@ Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered
 python3 ../ai-delivery-framework/8-checks/check_project.py .
 ```
 
-Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, the README sends a reader to the knowledge base, questions are shaped, the ledger is kept, the agent's instructions are still a map, every path the knowledge base names is on disk, which rules name nothing that checks them, and how much the newest round asks the owner to read. What a file check can't see is tested by putting situations to the agent: [`9-evals/`](9-evals/README.md).
+Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, the README sends a reader to the knowledge base, questions are shaped, the ledger is kept, the agent's instructions are still a map, every path the knowledge base's maps name is on disk, which rules name nothing that checks them, and how much the newest round asks the owner to read. What a file check can't see is tested by putting situations to the agent: [`9-evals/`](9-evals/README.md).
 
 ## Status and known gaps
 
@@ -125,7 +125,7 @@ Run from your project's folder. It reads your files and changes nothing. It repo
 - **Answering costs the owner time.** See [what it costs](#what-it-puts-first).
 - **Eval runs from outside.** Five cases ship with graders, and twelve runs are recorded, all passes ([results](9-evals/RESULTS.md)). They were made from the session that keeps the framework. Runs in a clean session, and by other people, are next.
 - **The stakeholders page is the newest.** It is written from how the first projects worked with a planning partner, testers and outside reviewers. A larger group of stakeholders is what the toolset is for.
-- **It installs nothing.** It is instructions, templates and two scripts. A toolset is being designed ([what is being worked on](ROADMAP.md)).
+- **It installs nothing.** It is instructions, templates, and scripts that only read: a project check, a public check, and a grader for each eval case. A toolset is being designed ([what is being worked on](ROADMAP.md)).
 - **Regulated work** has a first page, from one project ([adapt](adapt/regulated-work.md)).
 - **Not covered:** teams of people who each direct their own agents on one codebase. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
 

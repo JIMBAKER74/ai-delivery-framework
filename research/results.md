@@ -6,7 +6,7 @@
 
 **This framework was written from products that shipped.** Its first form ran a project that took two apps, a server and a website from the first commit to submission in three app stores in 46 days, with AI agents writing nearly all of the code. All six store listings are live. A second product built the same way has shipped since, and what that second use showed is what version 1 mends. Other projects are in flight, and they support the expectation that it carries.
 
-Two similar products is a small set. It is not an empty one, and it is how this framework differs in origin from most: the products came first and the framework was written from them. The first project's record is public, with its failures in it, so none of this has to be taken on our word.
+Two similar products is a small set. It is not an empty one, and it is how this framework differs in origin from most: the products came first and the framework was written from them. The first project's record is public, with its failures in it, so a reader can hold this account against it. It is the owner's own record, and nobody outside has audited it.
 
 ## What "it works" means here
 
@@ -29,7 +29,7 @@ On the fourth: a product is rarely built twice, so the comparison is an estimate
 |---|---|
 | **Built to its requirements** | A messaging app for children with games in it, a companion app for parents, a server that connects the two, and a website. It exceeded its first set of requirements: at the start, the agent's own estimate was that the parents' app would have to wait a year and that only a few games could be added. The parents' app shipped with it, and so did eighteen games |
 | **Released** | Submitted to Apple's, Google's and Amazon's stores 46 days after the first commit. All six store listings were live by December 7, 2026 |
-| **Approved** | By its owner, who directed it in about 100,000 words of answers over 123 rounds, and by all three stores' reviews |
+| **Approved** | By its owner, who directed it in about 100,000 words of answers over 123 rounds, and by all three stores' reviews. By the owner's account, most of that direction was judgement about the product and the stores, not technical knowledge |
 | **Against the alternative** | The owner has estimated mobile work for companies large and small. His estimate for the same work without agents: a team of about ten engineers taking about twice as long, not counting product management |
 
 **Where it fell short, and what that became.** It shipped a few days later than planned. Requirements for validating purchases were added along the way. And agents drifted from requirements that didn't agree with their own view of what was sensible, until the owner's review caught it. Each of those is now a practice here: new scope is flagged the round it appears ([6-effort](../6-effort/README.md)); what a product must always have is the owner's list, and no agent's reading removes an item ([7-quality](../7-quality/README.md)); and the worst of those drifts are written out as cases an agent can be tested on ([9-evals](../9-evals/README.md)).

@@ -1,6 +1,6 @@
 # Moving a project to a newer version
 
-Versions are tagged in this repository. A project says which one it follows in the first line of its `AGENTS.md`.
+Versions are tagged in this repository. A project says which one it follows in the `Framework:` line at the top of its `AGENTS.md`.
 
 **What a version may change.** Pages and templates. A project copied its templates and changed them, so nothing here reaches into a project and nothing is overwritten. This page lists, for each version, what a project that is already set up changes by hand.
 
@@ -12,7 +12,7 @@ Nothing was renamed or moved. Nothing that passed the check before fails now.
 
 **Change by hand, when it suits a round:**
 
-1. **`AGENTS.md`, first line:** the version becomes `1.0.0`.
+1. **`AGENTS.md`, the `Framework:` line:** the version becomes `1.0.0`.
 2. **`AGENTS.md`, your own copy:** add the lines the [template](templates/AGENTS.md) gained, if you want them. Each is yours to keep, change or strike:
    - under Never: no helper agents without the owner's word for that piece of work;
    - under Asking: what someone who isn't the owner says is quoted, and becomes a question to the owner;
@@ -21,6 +21,10 @@ Nothing was renamed or moved. Nothing that passed the check before fails now.
 4. **`kb/FOCUS.md`:** add the "Put off" section from the [template](templates/FOCUS.md).
 5. **`docs/PRODUCT.md`:** add "Who has a say" from the [template](templates/PRODUCT.md), if anyone besides the owner does.
 6. **A report about a release** opens with the always-list. Other reports don't have to. If your `AGENTS.md` says every report opens with it, that line is now yours to keep or change.
+7. **`docs/PRODUCT.md`, "What it must always have":** the list's one home is `AGENTS.md`. If your product page keeps a second copy, replace it with a line that points there.
+8. **`AGENTS.md`, "Before you report":** add the check's command, if it isn't there.
+9. **`docs/EFFORT.md`:** add the line for the estimate of the alternative from the [template](templates/EFFORT.md), if someone on the project can make one.
+10. **At your next release,** write [the outcome](templates/OUTCOME.md).
 
 **The check:**
 
@@ -28,4 +32,4 @@ Nothing was renamed or moved. Nothing that passed the check before fails now.
 - Three figures inside the script are now options with the same values as before: `--stale-hours`, `--empty-start-lines`, `--lessons-checked`. Nothing changes unless you set one.
 - `tools/check_public.sh` now checks the repository you run it from. Before, it checked the repository it sat in. Run it from inside the folder you are about to publish.
 
-**New pages to read:** [stakeholders](stakeholders/README.md), the second part of [9-evals](9-evals/README.md), [research](research/README.md), and [what is being worked on](ROADMAP.md).
+**New pages to read:** [what it has delivered](research/results.md), "What holds until the owner has chosen" in [0-start](0-start/README.md), [stakeholders](stakeholders/README.md), the second part of [9-evals](9-evals/README.md), [research](research/README.md), and [what is being worked on](ROADMAP.md).

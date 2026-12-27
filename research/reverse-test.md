@@ -44,7 +44,7 @@ It is easy to judge other frameworks by the failures your own was built to preve
 
 | # | The failure reported | Before | In 1.0.0 |
 |---|---|---|---|
-| 11 | Agents skip the method's steps | **Shared.** These steps are prose too. The owner's review catches a skipped step; nothing else did | Requirements become evals, with a trigger. Three more cases are written out. None has a recorded run |
+| 11 | Agents skip the method's steps | **Shared.** These steps are prose too. The owner's review catches a skipped step; nothing else did | Requirements become evals, with a trigger. Three more cases are written out, and each has its first recorded runs ([results](../9-evals/RESULTS.md)) |
 | 12 | A check validates the structure and not the meaning | **Shared.** The file check reads files, not behaviour | A reader who didn't build the work is one of the three kinds of check. What the words meant still takes the person |
 | 13 | Forceful wording makes newer models over-apply the rules | **Not tested.** These pages don't shout, and the ground rules are framed as agreements. Nobody has measured the effect of the wording | |
 
@@ -82,8 +82,8 @@ It is easy to judge other frameworks by the failures your own was built to preve
 ## What we take from it
 
 - **This framework keeps what the others lose:** the words, the decision, who saw it.
-- **It did not make an agent follow it any better than theirs do, except through the owner's review.** That is a real check and an expensive one. The change in version 1.0.0 is to put cheaper checks in front of it, not to replace it.
-- **A written answer is not a tested one.** Half of the "partly" lines would move, one way or the other, on a recorded run.
+- **What made agents follow it on its first projects was the owner's review.** That is a real check, and it worked: the products shipped to their requirements ([what it has delivered](results.md)). It is also an expensive one. The change in version 1.0.0 is to put cheaper checks in front of it, not to replace it.
+- **A written answer is not a tested one.** The first runs are recorded for five cases. Half of the "partly" lines above have no case yet, and would move, one way or the other, when they do.
 
 ## What was checked, and wasn't
 

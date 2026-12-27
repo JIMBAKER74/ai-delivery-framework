@@ -22,7 +22,7 @@
 
 ## 2. Checks that don't need the owner
 
-Version 1.0.0 says a requirement becomes an eval ([9-evals](9-evals/README.md)). What exists: the rule names its check, the file check lists rules that name nothing, and five cases have graders. What doesn't yet: a recorded run, and a reader-who-didn't-build that runs on a cadence without someone starting it.
+Version 1.0.0 says a requirement becomes an eval ([9-evals](9-evals/README.md)). What exists: the rule names its check, the file check lists rules that name nothing, and five cases have graders. The first runs are recorded ([results](9-evals/RESULTS.md)). What doesn't exist yet: a reader-who-didn't-build that runs on a cadence without someone starting it, with a prompt for it and a place for its verdict.
 
 ## 3. A project says what kind it is
 
@@ -52,3 +52,10 @@ Nothing is released. Where a working tool already does a part well, the plan is 
 **Today:** the five eval cases have been run by an agent twelve times, all passes ([results](9-evals/RESULTS.md)). Those runs were made from the session that keeps this framework, which carries its owner's standing instructions.
 
 **Being tried:** a run from a session that holds only a case's files; the same case without the framework's files, to see the difference; and a second agent tool. The set-up case counts the places where the pages leave an agent guessing: thirty in each of its first two runs. The pages were mended from those, and the next run's count is the test.
+
+## 8. The weight of the first day on a small project
+
+**Today:** a fresh reader set up a small internal tool from these pages. After two rounds, with nothing built, the project held fourteen files and about 7,400 words, and its owner had about 9,000 words to read on day one. Six of its thirteen first questions came from the framework and not from the tool.
+
+**Being tried:** a lighter start for a small project: which of the starting files can wait until the work needs them, and a first round that asks only what the product can't go on without. The set-up case's count of guesses is the measure.
+

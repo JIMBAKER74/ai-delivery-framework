@@ -5,7 +5,7 @@
 
 **The rule.** [What the product must do, as what a person will see.]
 
-**The cases it decides.** [The situations the rule has to settle, each with its outcome. Ask the owner for these before writing the rule.]
+**The cases it decides.** [The situations the rule has to settle, each with its outcome. Write the rule the round the answer is given, with the cases the answer covers; ask the owner about any case it leaves open, and add it when answered.]
 
 **Guarded by.** [What checks this rule besides the word of the agent that built it: a test or script that names it, an eval case, a reading by an agent that didn't build it, or the owner's review. "None yet" is an honest answer, and the project check lists it.]
 
@@ -13,4 +13,6 @@
 
 **Replaces / replaced by.** [Another rule's number, or "nothing". A rule is never renumbered.]
 
-*[AREA] is the domain's label, a whole word: `R-CONVERSATIONS-4`, not `R-CONV-4`.*
+*[AREA] is the domain's label, a whole word: `R-CONVERSATIONS-4`, not `R-CONV-4`. Before any domain is named, use the product's name; the number never changes afterwards.*
+
+*This is the shape of one rule. A domain's rules sit together in one page, `kb/rules/<DOMAIN>.md`, one such block each. Before domains are named, they sit in `kb/rules/RULES.md`.*

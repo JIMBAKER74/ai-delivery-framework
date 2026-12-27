@@ -6,6 +6,8 @@
 
 **The products:** [product] · [product]
 
+**The estimate of the alternative:** [what the same work would take another way, in the words of whoever made it; who they are and what experience it rests on; the date. Time is allowed here: it is someone's estimate of another path, not this ledger's points. If nobody on the project has been held to such estimates, write "none made".]
+
 | | Product | Feature | Required or under consideration | Team | Estimate | Round started | Actual | Round shipped | Scope change | Found by | Seen by |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 

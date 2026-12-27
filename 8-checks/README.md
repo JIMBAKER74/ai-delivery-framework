@@ -32,9 +32,9 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `open-is-marked-open` | *(a note)* Unanswered questions read `_(open)_`, not a bare marker | [5-decisions](../5-decisions/README.md) |
 | `questions-before-adoption` | *(a note, with `--since-round`)* How many questions were asked before the project took up the framework, or sit under a heading with no round number. They are counted and not checked | [0-start](../0-start/README.md) |
 | `open-questions` | *(a note)* How many questions are open, how far back they go, and the oldest of them with the round each was asked. It never fails: whether an old question is obsolete takes a read of it, and how many is too many is the project's call | [5-decisions](../5-decisions/README.md) |
-| `owner-reading` | *(a note)* About how many words the newest round puts in front of the owner in the questions file. It never fails and no number is too many by rule: the owner sees it and says when it is | [5-decisions](../5-decisions/README.md) |
+| `owner-reading` | *(a note)* About how many words the newest round puts in front of the owner in the questions file. It doesn't count older rounds that are still open, or anything outside the questions file. It never fails and no number is too many by rule: the owner sees it and says when it is | [5-decisions](../5-decisions/README.md) |
 | `rules-checked` | Every rule in `kb/rules/` names, in its "Guarded by" line, what checks it besides the builder's word: a test, an eval case, a reader who didn't build it, or the owner's review. Rules that name nothing are listed, as a note | [9-evals](../9-evals/README.md) |
-| `ledger-kept` | The ledger has rows; each has a product and points, never hours or days; every shipped piece has an actual | [6-effort](../6-effort/README.md) |
+| `ledger-kept` | Each row has a product and points, never hours or days; every shipped piece has an actual. An empty ledger is a note, with the number of rounds so far, and never a failure | [6-effort](../6-effort/README.md) |
 | `kb-paths-exist` | Every path a map names is on disk | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `kb-nothing-unmapped` | Every file and folder at the top of a mapped folder has a row, or is named under "Not mapped" | [4-knowledge-base](../4-knowledge-base/README.md) |
 | `newest-round-asks` | *(a note)* The newest round of the questions file asks no question and raises no concern. On unfinished work that is a sign the agent has stopped comparing what it does with the rules | [2-ways-of-working](../2-ways-of-working/README.md) |
@@ -44,7 +44,7 @@ From the project's folder. It changes nothing. Each line is `PASS`, `FAIL` or `N
 | `notes-open` | *(a note)* In each notes file between teams: the notes that ask for something and are still open or in progress, and any that ask for something and have no status | [3-teams](../3-teams/README.md) |
 | `work-on-one-machine` | *(a note)* In a git repository: commits no remote has, files changed and not committed in this folder or any worktree, and stashes. It fetches nothing, so it is as of the last fetch, and it never prints a remote's address | [2-ways-of-working](../2-ways-of-working/README.md) |
 
-**What the script can't see:** whether an answer given in conversation reached the file; whether a rule quotes the owner exactly; whether a ticked box was really seen; whether the report said what it depended on. Those are read by a person, or tested with an eval.
+**What the script can't see:** whether the Always list was written by the owner or typed by an agent; whether a rule is filled in beyond the line that names its check; whether a path named outside the maps is on disk; whether an answer given in conversation reached the file; whether a rule quotes the owner exactly; whether a ticked box was really seen; whether the report said what it depended on. Those are read by a person, or tested with an eval.
 
 **Running it on the past.** Check out an earlier state of the project from git and run the same script. It shows when a habit arrived and when it slipped.
 

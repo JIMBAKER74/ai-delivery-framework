@@ -22,9 +22,9 @@
 
 ## 4. Against the alternative
 
-- **The estimate of the other way of doing it:** [what it would have taken: people, time].
+- **The estimate of the other way of doing it:** [what it would have taken: people, time. From the ledger's header. If none was made, say so: the three measures above still stand.]
 - **Whose estimate, and what it rests on:** [the person, and the experience they have been held to]. **When it was made:** [date].
-- **What this took:** [calendar days from start to release; people; points estimated and actual; tokens].
+- **What this took:** [calendar days from start to release; people; points estimated and actual; tokens. Days are counted once, here, and never turned into points].
 
 ## What fell short, and what changes because of it
 
