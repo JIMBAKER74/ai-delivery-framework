@@ -15,6 +15,7 @@ Let the owner see what the work will take before it starts, see scope growing wh
 - **New scope is flagged the round it appears.** When a request adds something no row covers, the agent says so, adds the row with its estimate, and carries on. It's not a refusal or a delay.
 - **Work nobody planned goes in at 0,** so the ledger shows it.
 - **Actuals when it ships,** with the scope change (what it turned out to hold) and what found the difference: the owner using it, a device, an outside review, a test, a reversed decision.
+- **The estimate of the alternative is kept too.** What the same work would take another way, for instance with a team and no agents, in the words of whoever made it and with the experience it rests on. It is the comparison the outcome is judged against ([7-quality](../7-quality/README.md#the-outcome)), since nobody builds the product twice. Only someone who has been held to such estimates makes it. An agent records it and doesn't adjust it.
 - **A ledger that stops is reported.** If the agent stops estimating or recording, it says so in that round's report.
 
 ## What to read from it

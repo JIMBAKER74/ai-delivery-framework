@@ -1,6 +1,6 @@
 # Stakeholders: a view and a voice
 
-*New in version 1.0.0, and the least tried page here. So far it has been used with a partner who reads the papers, with testers, and with outside reviewers. Tell us what breaks ([CONTRIBUTING](../CONTRIBUTING.md)).*
+*New in version 1.0.0. It is written from how the first projects worked with a planning partner who reads the papers, with testers, and with outside reviewers. Tell us how it goes with yours ([CONTRIBUTING](../CONTRIBUTING.md)).*
 
 ## Purpose
 

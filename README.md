@@ -2,7 +2,7 @@
 
 **How to set up and run a project where AI agents do most of the work, a person owns the decisions, and the people the work is for can see it and be heard.**
 
-*Version 1.0.0, December 2026. The first published version: see [status](#status-and-known-gaps).*
+*Version 1.0.0, December 2026. Written from products that shipped: see [where it comes from](#where-it-comes-from).*
 
 **It's a framework, not a template.** It's a set of instructions: how to create a project, the decisions it needs, how the people and agents on it communicate, the file structure, and what each piece is for. It includes templates to copy. Copying them isn't the same as using it.
 
@@ -20,6 +20,16 @@ This framework starts from the other end:
 4. **The engineering method is left to your agent tool and your team,** on purpose. The gains we see are in getting the product right, not in how the code is written.
 
 **What it costs.** Answering an agent's questions is work, and it is the owner's. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that a stakeholder doesn't have to read and write plain files to take part, is in [what is being worked on](ROADMAP.md).
+
+## Where it comes from
+
+**The products came first, and the framework was written from them.**
+
+- **The first project** took two apps, a server and a website from the first commit to submission in Apple's, Google's and Amazon's stores in 46 days, with AI agents writing nearly all of the code. All six store listings are live. It shipped more than its first plan said was possible. Its owner, who has estimated mobile work for companies large and small, puts the same work without agents at a team of about ten engineers taking about twice as long.
+- **A second product,** built the same way, has shipped since. Using the framework a second time showed where it was thin, and that is what version 1 mends.
+- **Other projects are in flight,** and they support the expectation that it carries.
+
+**What "it works" means here** is four things, and none of them is a matter of taste: the product was built to its requirements, it reached production, the people it was for approved it, and it took less than the estimate of the alternative. The first project by those four, and what your own team can show: [what it has delivered](research/results.md). Its public record: [tws-ai-spec](https://github.com/JIMBAKER74/tws-ai-spec).
 
 ## What it's for
 
@@ -84,7 +94,7 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | [`9-evals/`](9-evals/README.md) | Does the agent do the right thing when it's put to the test? |
 | [`adapt/`](adapt/README.md) | How does it change for documents, for one team or many, and when do files stop being enough? |
 | [`templates/`](templates/README.md) | The files to copy, with nothing in them but their shape |
-| [`research/`](research/README.md) | How do others approach this, what does the evidence say, and what here has been tested? |
+| [`research/`](research/README.md) | What has it delivered, how do others approach this, and how has it been tested? |
 
 Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md) (what is being worked on), [UPGRADING.md](UPGRADING.md) (moving a project to a newer version), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
@@ -107,17 +117,19 @@ Run from your project's folder. It reads your files and changes nothing. It repo
 
 ## Status and known gaps
 
-**Version 1.0.0, the first published.** It comes out of one owner's projects and is used on them. Teams on those projects reviewed the draft, and their notes changed it. What has and hasn't been tested is in [research/tests.md](research/tests.md).
+**Version 1.0.0.** We have had early success with this framework on two shipped products, and those shaped this version. Other projects are in flight that support the expectation that it will benefit them as well. Teams on those projects reviewed the draft, and their notes changed it. What it has delivered: [research/results.md](research/results.md). How it has been tested: [research/tests.md](research/tests.md).
+
+**What it doesn't cover yet:**
 
 - **One voice for decisions.** It assumes the owner answers every question. Stakeholders are heard; several decision-makers aren't covered.
 - **Answering costs the owner time.** See [what it costs](#what-it-puts-first).
-- **No recorded eval runs.** The check script covers the files, not the behaviour. Five cases ship with graders, the graders are tested, and no agent's runs are recorded yet.
-- **The stakeholders page is new and the least tried.**
+- **Eval runs from outside.** Five cases ship with graders, and twelve runs are recorded, all passes ([results](9-evals/RESULTS.md)). They were made from the session that keeps the framework. Runs in a clean session, and by other people, are next.
+- **The stakeholders page is the newest.** It is written from how the first projects worked with a planning partner, testers and outside reviewers. A larger group of stakeholders is what the toolset is for.
 - **It installs nothing.** It is instructions, templates and two scripts. A toolset is being designed ([what is being worked on](ROADMAP.md)).
-- **Thin:** regulated work has a first page from one project ([adapt](adapt/regulated-work.md)), and no more.
+- **Regulated work** has a first page, from one project ([adapt](adapt/regulated-work.md)).
 - **Not covered:** teams of people who each direct their own agents on one codebase. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
 
-A public record of one project run this way, with its results: [tws-ai-spec](https://github.com/JIMBAKER74/tws-ai-spec).
+The public record of the first project, with what was measured kept apart from what was estimated: [tws-ai-spec](https://github.com/JIMBAKER74/tws-ai-spec).
 
 ## Feedback
 

@@ -37,6 +37,7 @@
 | **Delivery record** | What was said, what was decided and required, what was changed and what it cost, with the links between them. Files, scripts or a tool can keep it | [adapt](adapt/tools-and-scale.md) |
 | **Neighbour** | A part of the product that someone else keeps. It gets a contract and a named decider, and nothing added inside it | [3-teams](3-teams/README.md) |
 | **File check** | A script that reads the project's files and says whether they're being kept | [8-checks](8-checks/README.md) |
+| **Outcome** | A few lines written at a release: built to its requirements, released, approved, and what it took beside the estimate of the alternative | [7-quality](7-quality/README.md#the-outcome) |
 | **Eval** | A situation put to the agent that can be replayed, a grader for what it writes, and a pass rate that's run again when something changes | [9-evals](9-evals/README.md) |
 | **Case, grader, run** | The three parts of an eval: the situation and its files; the script or rubric that marks the answer; one attempt, recorded | [9-evals](9-evals/README.md) |
 | **Framework** | A set of instructions for creating and running a project: its decisions, communications, file structure and what each piece is for. This repo | [README](README.md) |

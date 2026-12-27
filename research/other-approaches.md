@@ -6,7 +6,7 @@
 
 1. **Most projects in this field are built by engineers for engineers, and put an engineer at the gate.** The person's part is to approve: a specification, a plan, a change to the code.
 2. **They work on real problems,** and their own tests suggest the agent tools are taking over part of what they add.
-3. **We found no evidence that any of them, or this one, builds a better product.** What exists is tests of an instruction or a task. Nobody has published a study of products shipped.
+3. **Few publish a product delivered with them.** Of seven we looked at, two publish named products in production, set against the team's own estimate of the alternative. Five name none on the pages we read. None says it was written from a product it had delivered. This one was ([what it has delivered](results.md)).
 4. **The measured gap that few are aimed at is an agent knowing when to ask,** and what happens to the answer afterwards.
 5. **This framework starts from the other end:** the owner decides the product, in their own words, and the people the product is for can see the work and be heard. It leaves the engineering method to the agent tool and the team, on purpose.
 6. **Several of them do things this one doesn't,** and the list is below.
@@ -41,7 +41,7 @@
 - **Where the person is.** Mostly out of the loop while the agent works, and reviewing at the end.
 - **What it gives.** Better engineering behaviour from the agent, and in one case a practice we admire: it tests its own instruction text and publishes the result, including when a change made things worse.
 - **What its users report.** Cost in tokens; and questions that ask what the request had already said.
-- **What we take.** Testing the instructions. This framework has cases and graders and no recorded run ([tests](tests.md)). That is the habit of theirs we most lack.
+- **What we take.** Testing the instructions. This framework has cases, graders and its first recorded runs ([tests](tests.md)). Theirs is the longer habit.
 
 ### 4. A record of what the agent did
 
@@ -68,6 +68,7 @@
 - **The person approves.** Approval is the human's job in nearly all of them. Deciding the product while the work is under way, by someone who isn't an engineer, is not.
 - **Questions are asked at the start,** of whoever is in the conversation, and the answer is kept in the agent's wording.
 - **One person is assumed:** a developer who is also the product's owner. For that person these tools fit. The gap appears when the one who knows what the product must be is someone else.
+- **Requirements are treated as fuzzy, and the fix as a better document.** One launch post puts the problem as "Requirements are fuzzy and you can't tell if the application meets them" ([post](https://kiro.dev/blog/introducing-kiro/)). We read it differently. To an owner with a clear picture of the product, the requirements aren't fuzzy. They are fuzzy to the listener, and the owner may lack the listener's vocabulary to say them precisely. No agent turns an unclear requirement into a better product unless the process clears it up, and that takes rounds, because both sides are learning, not only defining. A tool that sharpens the document without the person who holds the requirement in the room sharpens the listener's guess.
 
 ## What the evidence says
 
@@ -85,12 +86,19 @@
   - A third found that when an answer arrives matters: an answer about the goal lost nearly all its value after the first tenth of the work ([paper](https://arxiv.org/abs/2605.07937)). These used a simulated user on engineering tasks.
 - **Who checks matters.** A study of a gated workflow found its weak point was an agent that runs and judges its own checks ([paper](https://arxiv.org/abs/2611.05094)).
 - **Written specifications alone aren't shown to reduce defects.** A study of a large set of pull requests found no link. *Read from a summary only, and its sample used none of the tools above* ([paper](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84)).
-- **Nobody has measured products.** A comparison of six frameworks describes them and measures no result ([paper](https://arxiv.org/abs/2606.04967)). We found no study of products shipped with any of them. There is none for this framework either.
+- **Products delivered: two of seven publish them.** We looked at what seven of these projects say about products built with them, by the four measures on [what it has delivered](results.md): built to its requirements, released, approved, and for less than the estimate of the alternative.
+  - **Kiro publishes case studies** of named products in production, each with the team's own estimate of the other way: one developer and eight weeks against fifteen engineers and one to two years; six engineers and 76 days against thirty engineers and twelve to eighteen months ([case studies](https://kiro.dev/case-studies/)). Requirements and approval are given in the vendor's and an executive's words.
+  - **Posts about AI-DLC** name one internal system in production and two customers' comparisons of effort ([one of them](https://aws.amazon.com/blogs/publicsector/how-connectiverx-accelerated-innovation-with-ai-dlc/)).
+  - **Spec Kit, OpenSpec, the BMAD Method, Superpowers and Agent OS** name no released product with its outcome on the pages we read: each one's README, site, launch post and the first page of its show-and-tell discussions. They give counts of users and stars.
+  - **Those figures are the teams' own estimates,** published by the vendor. That is the same kind of evidence this framework gives: first-hand, from people who would know, and not checked by an outsider. It is how such work is judged, since nobody builds a product twice.
+  - **Nobody independent has measured products shipped** with any of them, or with this one. The nearest are two benchmarks on tickets and test repositories, where nothing was released, and a comparison of six frameworks that describes them and measures no result ([paper](https://arxiv.org/abs/2606.04967)).
+- **Where each came from, by its authors' account.** One calls itself an experiment. Two grew out of their authors' own working practice. Two were built on a company's internal practice. Two don't say. None says it was written down after delivering a named product with it. Three are built with themselves, which shows a tool being made, not a product delivered for someone else.
 
 ## Where this framework stands beside them
 
 **What it does that we didn't find elsewhere, together:**
 
+- It was written from products that had shipped, and it says what they were ([what it has delivered](results.md)).
 - The owner's answers and decisions are kept word for word, apart from the agent's account of them.
 - A question comes with a default, the work carries on, and the owner can overturn it later.
 - What the agent assumed is logged beside the requirement it filled.
@@ -102,13 +110,15 @@
 
 - **An engineering method.** How code is designed, tested, reviewed and branched is left to the agent tool and the team. That is on purpose: the gains we see are at the level of the product, the owner and the stakeholders. Where an agent is shown to plan badly, a planning method may be worth adding as a guardrail. That is open ([what is being worked on](../ROADMAP.md)).
 - **Anything to install.** It is instructions and templates. Several of the others are working software.
-- **A community.** It comes from one owner's projects.
-- **Published test runs.** See [tests](tests.md).
+- **A community.** It comes from one owner's projects, and its users so far are the teams on them.
+- **Case studies from several companies.** One vendor has them. Ours are two products of one owner, with others in flight.
+- **Test runs from outside.** Ours are our own, and few ([tests](tests.md)).
 
 **What it costs that they complain of too:** the person's time. Here it is spent answering questions, not reviewing documents. It is still spent. See [what is being worked on](../ROADMAP.md).
 
 ## What was checked, and wasn't
 
-- **Read at the source by the team:** the two changelog and release-note entries, the comparison test, and the abstracts of the papers linked above, except the one marked.
+- **Read at the source by the team:** the two changelog and release-note entries, the comparison test, the abstracts of the papers linked above, except the one marked, and the figures quoted from the case studies and the launch post.
+- **What the seven publish about products delivered:** from an agent's reading of each project's README, site, launch post and first page of show-and-tell discussions in December 2026. Chat servers, videos and deeper documentation weren't read, so "none on the pages we read" means that and no more.
 - **From the agents' reports, with a sample checked:** what each project's users report. Those lines say "users report", and the projects' own issue lists are the place to confirm them.
 - **Not done:** nothing was installed or run. No project's maintainers were asked.

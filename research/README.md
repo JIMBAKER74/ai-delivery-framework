@@ -1,13 +1,14 @@
 # Research
 
-What others are doing about the same problem, what the evidence says, and how this framework holds up when it is tested the way theirs have been.
+What this framework has delivered, what others are doing about the same problem, what the evidence says, and how this framework holds up when it is tested the way theirs have been.
 
 | Page | The question it answers |
 |---|---|
+| [results.md](results.md) | What has this framework delivered, and what does "it works" mean? |
 | [other-approaches.md](other-approaches.md) | How do most projects approach working with AI agents, where does each put the person, and what does the evidence say? |
 | [reverse-test.md](reverse-test.md) | The failures users report in other frameworks: which would this one meet, and which would it share? |
 | [who-else.md](who-else.md) | Who else works on the owner's and the stakeholder's side, and what do other fields do so that the doer doesn't guess? |
-| [tests.md](tests.md) | What in this framework has been tested, how, and what hasn't? |
+| [tests.md](tests.md) | How has this framework been tested, and what is next? |
 
 ## How to read it
 

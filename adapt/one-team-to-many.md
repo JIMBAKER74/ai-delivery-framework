@@ -57,7 +57,7 @@ A product with separately built parts: apps, a server, a website, each in its ow
 
 ### 4. Several owners
 
-Not covered yet. Everything above depends on one voice answering. With several decision-makers, the minimum is one named decider per domain, written in the teams table, and one of them breaking ties. This shape is unproven here.
+Not covered yet. Everything above depends on one voice answering. With several decision-makers, the minimum is one named decider per domain, written in the teams table, and one of them breaking ties. We haven't run a project this way yet.
 
 ### Beside these: several projects, one owner
 

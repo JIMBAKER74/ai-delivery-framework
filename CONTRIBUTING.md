@@ -11,6 +11,8 @@ This framework changes when something happens on a project that it didn't cover,
 
 Put the history in the commit message and one line in [CHANGELOG.md](CHANGELOG.md). The page itself stays instructions.
 
+**The outcome of a release is a contribution too,** and the one we'd most like: the four lines of [the outcome](templates/OUTCOME.md) from a product you shipped with this framework, with what fell short. No private names needed. It is how [what it has delivered](research/results.md) grows past one owner's products.
+
 ## What the pages must keep
 
 - **The four parts:** Purpose, Set it up, Keep it, Check it.
@@ -43,5 +45,5 @@ This is version 1.0.0, the first published. The most useful review answers these
 - **The lifecycle's gates** (`1-lifecycle`): are these the conditions you'd want before moving on? Which would you have failed?
 - **Several repositories** (`adapt/one-team-to-many.md`): what broke for you that isn't listed?
 - **Anything here you'd refuse to do,** and why.
-- **Stakeholders** (`stakeholders`): the newest page and the least tried. Who on your project has a say and isn't the owner? Could they follow the work from what this page gives them?
+- **Stakeholders** (`stakeholders`): the newest page. Who on your project has a say and isn't the owner? Could they follow the work from what this page gives them?
 - **Any number here that isn't yours:** a threshold, a count, a limit that your project would set differently.

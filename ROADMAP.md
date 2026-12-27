@@ -46,3 +46,9 @@ The pages work with plain files. Plain files can't let a person point at part of
 - **A record** that ties what was said to what was decided and what was changed, with no central server. Version control sits underneath, and the person using it never has to see it.
 
 Nothing is released. Where a working tool already does a part well, the plan is to use it and not to build another ([research](research/who-else.md)).
+
+## 7. Runs in a clean session, and by other people
+
+**Today:** the five eval cases have been run by an agent twelve times, all passes ([results](9-evals/RESULTS.md)). Those runs were made from the session that keeps this framework, which carries its owner's standing instructions.
+
+**Being tried:** a run from a session that holds only a case's files; the same case without the framework's files, to see the difference; and a second agent tool. The set-up case counts the places where the pages leave an agent guessing: thirty in each of its first two runs. The pages were mended from those, and the next run's count is the test.
