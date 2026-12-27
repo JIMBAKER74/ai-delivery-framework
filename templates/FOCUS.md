@@ -28,6 +28,14 @@
 |---|---|---|---|
 | [the thing] | [team, person or event] | [date; the note or message] | [the change, and where] |
 
+## Put off
+
+*What an agent deferred, in a review or part-way through a task. A row leaves when it is done, or when the owner says it won't be.*
+
+| What | Put off by, and when | It waits on |
+|---|---|---|
+| [the thing] | [team, Round n] | [an answer, another piece of work, a release] |
+
 ## Each team, now
 
 **[Team]** ([its folder]; asks the owner in [its questions file])

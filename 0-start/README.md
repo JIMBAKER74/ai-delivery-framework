@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Get a project to the point where an agent can work in it across many sessions without you repeating yourself: nine small files, a first round of questions answered, and estimates before anything is built.
+Get a project to the point where an agent can work in it across many sessions without you repeating yourself: nine small files, a first round of questions answered, and estimates before the build.
 
 ## Set it up
 
@@ -30,6 +30,8 @@ Get a project to the point where an agent can work in it across many sessions wi
        maps/              where things are, once there's enough to map
    ```
 
+   Those are the nine you copy. The first session writes a tenth, `docs/DISCOVERY.md`: what it found when it read what was already there. It is written once and kept as the record of the starting point.
+
    Then give the project's `README.md` its "Start here" lines ([template](../templates/PROJECT_README.md)): what the project is, that the knowledge base is in `kb/`, and which file to read first. A person or an agent who opens the folder knowing nothing reads the README, and the README sends them to the kb.
 
    `docs/` holds the papers you and the agent work in. `kb/` holds what is true now. For a document project the folder itself is the papers, and these files can sit at its top ([adapt](../adapt/software-and-documents.md)).
@@ -48,7 +50,7 @@ Get a project to the point where an agent can work in it across many sessions wi
 
 4. **Answer in the file.** Then start the next session with the round prompt, which says you've answered and repeats the answer that matters most.
 
-5. **Ask for estimates before the first build or draft.** The agent splits the work by product and by feature, gives each piece points, and marks it required or under consideration ([6-effort](../6-effort/README.md)).
+5. **Ask for estimates before the build.** A prototype may come first: the cheapest version that shows the idea, with one row in the ledger for it ([1-lifecycle](../1-lifecycle/README.md)). Before the build itself, paste the third prompt, "Before the build". The agent splits the work by product and by feature, gives each piece points, and marks it required or under consideration ([6-effort](../6-effort/README.md)).
 
 6. **Confirm a new session finds its way in from the files, not from the tool.** Agent tools load instruction files by their own rules, which assume one repository is one codebase and which differ and change; a project inside another folder can get a parent's rules, or none. Don't build on that. Open a fresh session, give it only the first prompt, and ask what this project must always have and where its documents and code are. It should answer from `AGENTS.md` and the kb. If it can't, fix the README's "Start here" lines and the kb index, not the tool's settings.
 
@@ -74,10 +76,11 @@ Add a piece when the failure it prevents shows up. Not before.
 | An answer settles how the product behaves | A numbered rule that quotes you, in `kb/rules/` | [5-decisions](../5-decisions/README.md) |
 | The project meets its first key, token or password | A page of credentials by name, never the value, read before any command is run | [template](../templates/CREDENTIALS.md) |
 | Keeping the record by hand costs more than it gives, or a second machine or person joins | Scripts first, then a tool | [adapt: tools and scale](../adapt/tools-and-scale.md) |
-| You can't find things, or a folder passes about 15 files | A map in `kb/maps/`, and an index in the folder | [4-knowledge-base](../4-knowledge-base/README.md) |
+| You can't find things in a folder | A map in `kb/maps/`, and an index in the folder | [4-knowledge-base](../4-knowledge-base/README.md) |
 | A second agent builds another part | A team for each part, and a contract between them | [3-teams](../3-teams/README.md) |
+| Someone besides you has a say in the product, or has to live with it | A line for each in the product page, and a review page for what they look at | [stakeholders](../stakeholders/README.md) |
 | A release or a publication is coming | A checklist in the order it can be done | [7-quality](../7-quality/README.md) |
-| Rules you settled keep breaking | Tests or checks that name the rule they guard | [7-quality](../7-quality/README.md) |
+| An answer has become a rule | Something that checks it besides the builder's word, named in the rule, and when it runs | [9-evals](../9-evals/README.md) |
 | One questions file is holding several products | One questions file per product or team | [3-teams](../3-teams/README.md) |
 
 ## Keep it
@@ -99,6 +102,7 @@ And by eye:
 |---|---|---|
 | You answer most questions in a word or a sentence | Questions arrive as menus, or bundle three decisions | Ask for them again: one matter, a pick, a default |
 | A new session carries on without a recap from you | You're re-explaining the project each session | Ask what it read first; fix the kb index and focus page |
+| The questions you get are about what you want, and few | You answer for an hour and the product is no nearer | Read the `owner-reading` note from the check, and say when it's too much. Ask for better defaults, and for the agent's own account of what it understood before it builds ([what is being worked on](../ROADMAP.md)) |
 | The same misunderstanding doesn't come back | You're restating a rule you already gave | A lesson, and a rule with a check if it can have one |
 | Open questions get answered, or are marked obsolete when you review them | Open questions pile up unread | Read them through together: answer, ask again in today's terms, or mark obsolete with the reason. How long is too long is your call, not a fixed number of rounds |
 | "Done" says where it was seen | "It works" fails when you try it yourself, with every test passing | Ask where it was seen, as whom, and what that depended on |

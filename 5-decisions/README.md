@@ -54,6 +54,7 @@ More rules:
 - **A question or a concern is never put in a table.** The owner may answer in the file as plain text, and each one needs its own place for the answer, however short the answer is expected to be.
 - **A choice between tools, structures or ways of working starts with the needs:** who needs what, and why, in the owner's words where they gave them. Then the options against those needs, then the pick. Two options and a pick isn't enough. Ask what the present set-up was for before proposing to replace it: it usually had a reason.
 - **A list of needs or requirements is the agent's reading until the owner has answered each one.** Send it back as a list with a place for an answer under each.
+- **Answering is work, and it is the owner's.** A question the files already answer is a failure. A default the owner agrees with costs them a word; a poor one costs them the whole question. So the default gets as much care as the question. The check prints how much the newest round asks the owner to read (`owner-reading`), and the owner says when it is too much. No agent answers in the owner's place to save them the reading ([3-teams](../3-teams/README.md)).
 - **Old open questions are reviewed, not expired.** Now and then, read the open ones through with the owner. Each is answered, asked again in today's terms, or marked obsolete with the reason. Whether a question is obsolete takes a read of it: its age doesn't decide, and how long is too long differs by project.
 
 ## Decisions

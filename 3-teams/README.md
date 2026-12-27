@@ -28,7 +28,7 @@ Each split has a cost: more notes, more places for a decision to be missed. Don'
 ## Set it up
 
 1. **Name each team and what it owns,** in one table in `kb/WAYS_OF_WORKING.md` ([template](../templates/WAYS_OF_WORKING.md)): its folder, its questions file, where its rounds are recorded.
-2. **One team is the hub** once there are three or more. It owns what the others share: the project's knowledge-base index, the product page, the release gate, and anything that belongs to no single team. The others are spokes. The hub doesn't do their work or manage their releases.
+2. **One team is the hub** once there are three or more. It owns what the others share: the project's knowledge-base index, the product page, the release gate, and anything that belongs to no single team. The others are spokes. The hub doesn't do their work or manage their releases. **And it never answers a team's question for the owner.** It may point a team to the owner's own earlier answer, word for word; it may join two teams' questions that are the same question; it may make a question's default better. Anything more is an agent deciding in the owner's place, and nobody can then see where an assumption turned the work.
 3. **Give each team its own questions file,** with its own number series, and its own kb folder with the same parts as every other team's. A series belongs to one writer. A team that splits, or one that works from a second machine, takes a letter of its own, so no two places can issue the same number on the same day.
 4. **The owner's first message to a session names its team.** A session that isn't sure asks before it works.
 5. **Where two teams build against each other, write the contract** ([template](../templates/CONTRACT.md)): what each side provides, in enough detail to build against. Once a need is written there, assume the other side will do it.
@@ -53,6 +53,8 @@ Each split has a cost: more notes, more places for a decision to be missed. Don'
 ## Sub-agents
 
 A sub-agent is a helper a session starts for one task. It sees only its brief.
+
+- **When they may be started is the owner's call,** written in the ground rules. Several at once spend in a burst nobody asked for. One owner's rule: only on his word for that round.
 
 - Every brief starts with the owner's requirements, the always-list included.
 - A sub-agent researches, searches, drafts and checks. It doesn't write a rule, a requirement or a promise.

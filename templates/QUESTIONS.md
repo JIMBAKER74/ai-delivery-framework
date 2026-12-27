@@ -1,6 +1,6 @@
 # [Project or team]: questions and concerns
 
-*Only what needs the owner's decision, or stands in the way. Newest round on top. No status, plans or summaries: those go in `docs/PRODUCT.md`, `docs/EFFORT.md` and `kb/FOCUS.md`. One number series for questions (Q1, Q2…) and one for concerns (C1, C2…); a number is never reused. Next: Q[n], C[n].*
+*Only what needs the owner's decision, or stands in the way. Newest round on top. Each round opens with a few lines on what was done and what waits. Beyond those lines, no status or plans: those go in `docs/PRODUCT.md`, `docs/EFFORT.md` and `kb/FOCUS.md`. One number series for questions (Q1, Q2…) and one for concerns (C1, C2…); a number is never reused. Next: Q[n], C[n].*
 
 <!--
 The shape of a round. Copy this block for each new round, above the last one, and fill it in.

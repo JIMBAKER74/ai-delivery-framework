@@ -39,4 +39,4 @@
 | The owner decides something lasting | A row in the decisions page |
 | Before every report | Run the project check |
 | The work gets less focused after a long stretch of change | A kb update first: maps against the disk, rules against the decisions |
-| A folder passes about 15 files | Its own `README.md` index |
+| Things can't be found in a folder | Its own `README.md` index |

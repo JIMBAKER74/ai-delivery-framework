@@ -1,0 +1,30 @@
+# Moving a project to a newer version
+
+Versions are tagged in this repository. A project says which one it follows in the first line of its `AGENTS.md`.
+
+**What a version may change.** Pages and templates. A project copied its templates and changed them, so nothing here reaches into a project and nothing is overwritten. This page lists, for each version, what a project that is already set up changes by hand.
+
+**The rule this page keeps:** if a version makes the check fail on a project that passed the version before, it says so here, with what to change.
+
+## 1.0.0, from Draft 0.1
+
+Nothing was renamed or moved. Nothing that passed the check before fails now.
+
+**Change by hand, when it suits a round:**
+
+1. **`AGENTS.md`, first line:** the version becomes `1.0.0`.
+2. **`AGENTS.md`, your own copy:** add the lines the [template](templates/AGENTS.md) gained, if you want them. Each is yours to keep, change or strike:
+   - under Never: no helper agents without the owner's word for that piece of work;
+   - under Asking: what someone who isn't the owner says is quoted, and becomes a question to the owner;
+   - under Working: nothing is put off in a sentence; and built work that is reported done says which rules it touched and what checked each.
+3. **Each rule in `kb/rules/`:** its "Guarded by" line now names what checks the rule besides the builder's word, and a new line, "Checked when", says when that runs ([template](templates/RULE.md)). "None yet" is allowed and is listed by the check.
+4. **`kb/FOCUS.md`:** add the "Put off" section from the [template](templates/FOCUS.md).
+5. **`docs/PRODUCT.md`:** add "Who has a say" from the [template](templates/PRODUCT.md), if anyone besides the owner does.
+6. **A report about a release** opens with the always-list. Other reports don't have to. If your `AGENTS.md` says every report opens with it, that line is now yours to keep or change.
+
+**The check:**
+
+- Two new lines appear, both notes that never fail: `owner-reading` and, if you have rules, `rules-checked`.
+- `tools/check_public.sh` now checks the repository you run it from. Before, it checked the repository it sat in. Run it from inside the folder you are about to publish.
+
+**New pages to read:** [stakeholders](stakeholders/README.md), the second part of [9-evals](9-evals/README.md), [research](research/README.md), and [what is being worked on](ROADMAP.md).

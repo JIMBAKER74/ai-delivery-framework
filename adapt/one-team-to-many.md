@@ -50,7 +50,7 @@ A product with separately built parts: apps, a server, a website, each in its ow
 - **Talk:** contracts are the interface. A team reads the contract, not the other team's code. Notes go in the hub, one file per direction.
 - **Releases:** each product versions on its own. The contract's version, not the app's, decides what works with what.
 - **What breaks first:**
-  - A rule that lives in the hub isn't loaded by a session opened in a code repository. So what must always hold is copied into each repository's own instructions, and a check compares the copies.
+  - A rule that lives in the hub isn't loaded by a session opened in a code repository. So what must always hold is copied into each repository's own instructions, and the copies are compared at every kb update. No script for that ships here yet. One project wrote its own: it takes each product-wide ground rule from the hub's file and looks for the owner's quoted words in each repository's instructions.
   - A path that reaches from one repository into another breaks when either moves. Paths to a neighbour live in one file per repository, and everything else names the neighbour by a short name that file explains. A whole path from the top of your machine can't go on a public page at all.
   - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads, and which branch it is on.
   - The hub starts managing the spokes. It shouldn't: it owns what's shared and the gate, not their work.

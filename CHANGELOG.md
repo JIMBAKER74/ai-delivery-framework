@@ -2,6 +2,24 @@
 
 Newest first. Each entry says what changed and what prompted it.
 
+## 1.0.0, December 2026
+
+The first published version. What a project already set up changes by hand is in [UPGRADING.md](UPGRADING.md).
+
+- **Stakeholders have a view and a voice.** A new page and a review template: the people a product is for can follow the work in a form they can open, what they say is kept word for word, it becomes a question to the owner, and they are told what became of it. The README now puts this first. Prompted by the owner: the largest gap in this field is review by people who aren't engineers.
+- **A requirement becomes an eval.** A rule names what checks it besides the builder's word (a test, a reader who didn't build it, or the owner's review) and when that runs: when an agent says done, at a gate, or on a cadence. The project check lists rules that name nothing (`rules-checked`). The owner's review is not replaced. Prompted by the owner, after a test of this framework against the failures reported in others: until now the owner's review was the only check that an agent had followed a rule.
+- **From that test** ([research/reverse-test.md](research/reverse-test.md)):
+  - **Nothing is put off in a sentence.** What an agent defers gets a row on the focus page.
+  - **What the owner is asked to read is counted.** The check prints the words in the newest round (`owner-reading`). No figure fails.
+  - **Versions are tagged,** and a page says how a project moves to a newer one.
+  - **Helper agents are started on the owner's word,** as a starting ground rule.
+  - **A hub never answers a team's question for the owner.** It may point to the owner's own answer, join questions that are the same, and improve a default.
+  - **Three more eval cases are written out,** each from a failure on the owner's projects: a reason to switch off something on the always-list, an outside rule read at its strictest, and a release report that doesn't say what is missing.
+- **The first day no longer contradicts itself.** A fresh reader given only these pages found that the start page and the lifecycle disagreed about when the first estimate is made, that the first prompt created a file no page mentioned, and that the questions template forbade a summary it then held. Also mended: the report's opening was described two ways; the public check checked the repository it sat in and not the one it was run from; a page promised a check that compares copied rules, which doesn't ship.
+- **"About 15 files" is gone** as the point at which a folder gets an index. It was a figure nobody set. A folder gets one when things can't be found in it.
+- **Research is published with the pages:** how others approach the problem and what the evidence says, the reverse test, who else works on the owner's side, and what here has and hasn't been tested.
+- **What is being worked on** has a page, including the work of answering questions and the toolset.
+
 ## Draft 0.1, December 2026
 
 - **The always-list is planned early and built and checked at release.** It doesn't have to open every report. Its form is set in the product page during planning; an item that changes what a person sees is designed with the product; the release checklist opens with the list. Prompted by the owner: the list had been repeated at the top of every round, where it was noise, when the place it must never be missed is the release.

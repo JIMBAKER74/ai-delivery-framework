@@ -72,7 +72,7 @@ Don't fill a map until the owner has approved the blueprint (step 6). A map draw
 | The round a file or folder is created, moved or retired | The team that did it | Its map row, in the same commit |
 | The round the owner decides something lasting | The team that was told | A row in the decisions page |
 | Every round, before the report | Each team | Run the check; fix or report what it finds |
-| When a folder passes about 15 files | Its owner | A `README.md` index in the folder; the map points to it |
+| When things can't be found in a folder | Its owner | A `README.md` index in the folder; the map points to it |
 | When a second team needs a fact | The team that knows it | Written into the kb and linked |
 | When the work gets less focused after a long stretch of change: more corrections, more effort for the same result | The owner, or a team that notices | A kb update before anything else: every map against the disk, every domain's rules against the decisions, and the hub's domain table against what the project has become |
 | At each kb update | The team that keeps the page | Rules that repeat another, or no longer apply, are removed. A line in the file every session reads stays only if the agent would act differently without it; otherwise it moves to its domain's rules |

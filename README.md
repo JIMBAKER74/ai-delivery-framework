@@ -1,12 +1,25 @@
 # AI Delivery Framework
 
-**How to set up and run a project where AI agents do most of the work and a person owns the decisions: the files, the working rhythm, the teams, the knowledge base, the estimates and the checks.**
+**How to set up and run a project where AI agents do most of the work, a person owns the decisions, and the people the work is for can see it and be heard.**
 
-*Draft 0.1, December 2026. Still being formalized, and in review by the teams that use it: see [status](#status-and-known-gaps).*
+*Version 1.0.0, December 2026. The first published version: see [status](#status-and-known-gaps).*
 
 **It's a framework, not a template.** It's a set of instructions: how to create a project, the decisions it needs, how the people and agents on it communicate, the file structure, and what each piece is for. It includes templates to copy. Copying them isn't the same as using it.
 
 It covers software products first, and document and research projects too. It scales from one person with one agent in one repository to several teams across several repositories.
+
+## What it puts first
+
+Most ways of working with AI agents are made by engineers for engineers. The person's part is to approve a specification, a plan or a change to the code ([research](research/other-approaches.md)). That fits when the one who knows what the product must be is also the one reading the code. Often they aren't the same person.
+
+This framework starts from the other end:
+
+1. **Stakeholders have a view and a voice.** The people a product is for, and the people who have to live with it, can follow the work while it can still change, and what they say reaches it in their own words ([stakeholders](stakeholders/README.md)).
+2. **The owner decides the product,** in writing, and the agent's account of a decision is kept apart from the owner's own words ([5-decisions](5-decisions/README.md)).
+3. **The agent asks, and says what it assumed.** It doesn't fill a gap with a confident guess and build on it.
+4. **The engineering method is left to your agent tool and your team,** on purpose. The gains we see are in getting the product right, not in how the code is written.
+
+**What it costs.** Answering an agent's questions is work, and it is the owner's. This framework keeps that work small where it can and counts it where it can't. It doesn't make it go away, and we don't think it should be handed to another agent. What is being done about it, and the toolset being designed so that none of this depends on plain files, is in [what is being worked on](ROADMAP.md).
 
 ## What it's for
 
@@ -29,13 +42,13 @@ For one person and one agent. About an hour, most of it answering the agent's fi
 2. Fill in the bracketed parts of `AGENTS.md`: the project's name, you as the owner, and the two short lists, **Always** and **Never**. Add the "Start here" lines to your project's `README.md` ([template](templates/PROJECT_README.md)), so a person or an agent opening the folder is sent to the knowledge base.
 3. Start a session with the first prompt in [`templates/PROMPTS.md`](templates/PROMPTS.md). The agent reads what exists, writes the product in a page, and asks you questions before it builds anything.
 4. Answer in `docs/QUESTIONS.md`. Start the next session with the round prompt from the same page.
-5. Before the first build or draft, ask for estimates in `docs/EFFORT.md`.
+5. Before the build, ask for estimates in `docs/EFFORT.md`. A prototype may come first.
 
 The full walk-through, and what to add as the project grows, is in [`0-start/`](0-start/README.md).
 
 ## What to expect
 
-- **You'll write more than you expect, and decide faster.** Each question arrives with the situation, a recommendation and a default, so most answers are a word or a sentence.
+- **You'll write more than you expect, and decide faster.** Each question arrives with the situation, a recommendation and a default, so most answers are a word or a sentence. On a busy round it is still an hour of your attention ([what is being worked on](ROADMAP.md)).
 - **A new session picks up where the last one stopped,** because the state is in the files and not in a conversation.
 - **The agent says what it assumed.** Going ahead on an assumption is often right. Hiding it is the fault.
 - **"Done" comes with where it was seen:** on a device, in a built file, on the published page.
@@ -59,6 +72,7 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | Folder | The question it answers |
 |---|---|
 | [`0-start/`](0-start/README.md) | How do I set a project up, and what do I add later? |
+| [`stakeholders/`](stakeholders/README.md) | Who else has a say, and how do they see the work and speak into it? |
 | [`1-lifecycle/`](1-lifecycle/README.md) | What phase is this work in, and what must be true before it moves on? |
 | [`2-ways-of-working/`](2-ways-of-working/README.md) | How does a working session run, and who does what? |
 | [`3-teams/`](3-teams/README.md) | When do I split the work between agents, and how do they talk? |
@@ -70,8 +84,9 @@ Each folder answers one question. Read `0-start` first; read the rest when you n
 | [`9-evals/`](9-evals/README.md) | Does the agent do the right thing when it's put to the test? |
 | [`adapt/`](adapt/README.md) | How does it change for documents, for one team or many, and when do files stop being enough? |
 | [`templates/`](templates/README.md) | The files to copy, with nothing in them but their shape |
+| [`research/`](research/README.md) | How do others approach this, what does the evidence say, and what here has been tested? |
 
-Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered so pages can cite them), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md) (what is being worked on), [UPGRADING.md](UPGRADING.md) (moving a project to a newer version), [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 **Every page has the same four parts,** so a person or an agent always knows where to look:
 
@@ -88,14 +103,17 @@ Also at the top: [PRINCIPLES.md](PRINCIPLES.md) (the twelve principles, numbered
 python3 ../ai-delivery-framework/8-checks/check_project.py .
 ```
 
-Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, the README sends a reader to the knowledge base, questions are shaped, the ledger is kept, the agent's instructions are still a map, and every path the knowledge base names is on disk. What a file check can't see is tested by putting situations to the agent: [`9-evals/`](9-evals/README.md).
+Run from your project's folder. It reads your files and changes nothing. It reports whether the starting files exist, the README sends a reader to the knowledge base, questions are shaped, the ledger is kept, the agent's instructions are still a map, every path the knowledge base names is on disk, which rules name nothing that checks them, and how much the newest round asks the owner to read. What a file check can't see is tested by putting situations to the agent: [`9-evals/`](9-evals/README.md).
 
 ## Status and known gaps
 
-**Draft 0.1. The framework is still being formalized.** It's in use on projects now, and the teams using it are reviewing this first written version. Expect the first few commits to move things.
+**Version 1.0.0, the first published.** It comes out of one owner's projects and is used on them. Teams on those projects reviewed the draft, and their notes changed it. What has and hasn't been tested is in [research/tests.md](research/tests.md).
 
-- **One voice for decisions.** It assumes the owner answers every question. Several decision-makers aren't covered.
-- **The check script covers the files, not the behaviour.** The evals that test behaviour are described, and two cases ship with graders; running them is by hand.
+- **One voice for decisions.** It assumes the owner answers every question. Stakeholders are heard; several decision-makers aren't covered.
+- **Answering costs the owner time.** See [what it costs](#what-it-puts-first).
+- **No recorded eval runs.** The check script covers the files, not the behaviour. Five cases ship with graders, the graders are tested, and no agent's runs are recorded yet.
+- **The stakeholders page is new and the least tried.**
+- **It installs nothing.** It is instructions, templates and two scripts. A toolset is being designed ([what is being worked on](ROADMAP.md)).
 - **Thin:** regulated work has a first page from one project ([adapt](adapt/regulated-work.md)), and no more.
 - **Not covered:** teams of people who each direct their own agents on one codebase. [Tools and scale](adapt/tools-and-scale.md) says where files stop being enough.
 

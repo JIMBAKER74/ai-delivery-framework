@@ -33,9 +33,9 @@ The same way teams talk on a project run this way: one notes file per direction,
 - **Notes from the framework to your team** go where your team already reads its notes, in your own project.
 - `team_feedback/` is ignored by git, because this repo is public and a note may name your project. That's the one difference from a project's own notes folder. Nothing in it is ever committed: the change reaches the pages with the private names taken out.
 
-## Reviewing this draft
+## Reviewing it
 
-This is Draft 0.1. The most useful review answers these:
+This is version 1.0.0, the first published. The most useful review answers these:
 
 - **Start a project from `0-start` alone.** Where did you have to guess?
 - **Find your own project's hardest week in these pages.** Would following them have changed it? If not, what's missing?
@@ -43,4 +43,5 @@ This is Draft 0.1. The most useful review answers these:
 - **The lifecycle's gates** (`1-lifecycle`): are these the conditions you'd want before moving on? Which would you have failed?
 - **Several repositories** (`adapt/one-team-to-many.md`): what broke for you that isn't listed?
 - **Anything here you'd refuse to do,** and why.
+- **Stakeholders** (`stakeholders`): the newest page and the least tried. Who on your project has a say and isn't the owner? Could they follow the work from what this page gives them?
 - **Any number here that isn't yours:** a threshold, a count, a limit that your project would set differently.

@@ -67,14 +67,14 @@ It says so once, in the open, in the first line: what it would do instead, the e
 
 ## The report
 
-A report is for someone who wasn't watching. It opens with what was found or finished, states it the way the owner would see it, and separates three things: **seen** (where), **believed but not checked**, and **not done**. If the project has an always-list, the report opens with where each item stands.
+A report is for someone who wasn't watching. It opens with what was found or finished, states it the way the owner would see it, and separates three things: **seen** (where), **believed but not checked**, and **not done**. A report about a release opens with where each item of the always-list stands; other reports don't need to ([7-quality](../7-quality/README.md)). A report on built work also says **which rules the work touched, and what checked each** besides the builder's own word: a test, an eval case, a reader who didn't build it, or "the owner's review, not yet done" ([9-evals](../9-evals/README.md)).
 
 **The owner chooses how they're reported to,** once, at the start, and can change it. *Technical:* the detail is in the report. *Plain:* three points, what happened, what it changes, and what the owner has to do, with the detail in the files. The choice is written in `AGENTS.md`. An owner who isn't an engineer shouldn't have to read like one to stay in charge.
 
 ## Set it up
 
 1. Put the round's reading list in `AGENTS.md` (the template has it).
-2. Keep the two prompts from [`templates/PROMPTS.md`](../templates/PROMPTS.md) where you can paste them.
+2. Keep the prompts from [`templates/PROMPTS.md`](../templates/PROMPTS.md) where you can paste them.
 3. Decide once what counts as "hard to undo" on your project and write it under **Never** in `AGENTS.md`. The template has a starting set to keep or strike.
 4. Say how you want reports, technical or plain, and write it in `AGENTS.md`.
 
