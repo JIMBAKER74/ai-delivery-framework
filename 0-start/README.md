@@ -75,6 +75,10 @@ A first session meets a dozen things that are the owner's to choose and that nob
 
 ### Adopting it on a project that's already running
 
+**Prepare first** ([preparing](preparing.md)): an evaluation, in a folder of its own, that changes nothing in the project until the owner says yes. On a project with history, several repositories or several people with a say, the steps below come after that gate. Don't run the quick start's copy command on such a project before then.
+
+**Adoption doesn't require restructuring.** A project keeps its own file and folder names wherever they do the job a framework file does; the kb's index says which file does which job, and the check is told where they are. What a project may need is a **product folder**: a codebase on its own has nowhere for the papers that people other than its engineers need, so it gets a folder above it, or a few folders inside it.
+
 The same files, filled from what exists instead of from nothing. Allow a full round.
 
 1. **The agent gathers the owner's standing rules** from wherever they are now (old instructions, answers, notes) into the Always and Never lists, each with where the owner said it. **The owner confirms or replaces them.** The agent gathers; it doesn't invent.

@@ -66,6 +66,15 @@ Nothing above depends on one person answering every question. It depends on each
 
 On the first projects one person owned every product and answered the questions. That was how those projects were staffed, not a rule. A project with several owners hasn't been run yet.
 
+### Beside these: a project whose tools serve another
+
+One project can be a tool for another's work, and not only as a deployed application: its agents' skills, rules and data recipes may be how another project's agents do their job. Call them **parent and child**: the child serves the parent. Each keeps its own kb, questions and owner. Between them:
+
+- **A contract** for what crosses: the files one writes and the other reads, and their shape.
+- **One home for shared material.** A folder both work in (test folders, say) has one home; the other links to it.
+- **Its instructions are a neighbour's.** A child's instruction file loaded into the parent's sessions is information there, not a rule ([preparing](../0-start/preparing.md), step 3).
+- **Preparation asks** whether the framework is applied to the child too, together with the parent or after it.
+
 ### Beside these: several projects, one owner
 
 Separate projects, each with its own repository, its own team and its own kb, that share an owner and some facts: the same company, the same product names, the same dates. It isn't shape 3: none of them is a part of another, so there is no hub team, and nobody owns what they share unless the owner says who does.

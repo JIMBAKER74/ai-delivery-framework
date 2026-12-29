@@ -18,6 +18,7 @@ Anyone with a say in the product: someone whose need it has to meet, whose yes i
 
 - **The owner is one of them,** with one part nobody else has: the owner signs off the requirements and passes the gates. Most of this page is about the others, and above all the ones who don't work in the project's files.
 - **Not an outside body that rules on the product,** such as a store or a regulator. What it decides about your own work is a fact ([7-quality](../7-quality/README.md)).
+- **Not yet named is normal.** On a large project, who answers for data, security or a neighbouring system is often not settled when the work starts, and the people involved take up new tools unevenly. A role with no name is written "not named" and left open until it is filled. A concern says what waits on the name. Nobody is named by guess.
 - **Not an agent.** No agent stands in for a stakeholder, and none says what one "would want". That is an assumption, and it is logged as one.
 
 ## A view
