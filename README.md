@@ -46,7 +46,9 @@ For one person and one agent. About an hour, most of it answering the agent's fi
 1. Copy the starting files into your project, or ask your agent to. Each template sits with the part that explains it, in that part's `templates/` folder. From your project's folder, with this repo cloned beside it:
 
    ```bash
-   F=../ai-delivery-framework; mkdir -p docs kb/maps && cp $F/0-start/templates/AGENTS.md . && cp $F/1-lifecycle/templates/PRODUCT.md $F/5-decisions/templates/QUESTIONS.md $F/6-effort/templates/EFFORT.md docs/ && cp $F/4-knowledge-base/templates/{KB_INDEX,FOCUS}.md $F/5-decisions/templates/{DECISIONS,LESSONS,ASSUMPTIONS}.md kb/
+   # F is where the framework is: beside the project, as here, or a submodule inside it (F=ai-delivery-framework).
+   # cp -n never overwrites: a running project keeps its own AGENTS.md and fills it from what exists (0-start).
+   F=../ai-delivery-framework; mkdir -p docs kb/maps; cp -n $F/0-start/templates/AGENTS.md .; cp -n $F/1-lifecycle/templates/PRODUCT.md $F/5-decisions/templates/QUESTIONS.md $F/6-effort/templates/EFFORT.md docs/; cp -n $F/4-knowledge-base/templates/{KB_INDEX,FOCUS}.md $F/5-decisions/templates/{DECISIONS,LESSONS,ASSUMPTIONS}.md kb/
    ```
 
 2. Fill in the bracketed parts of `AGENTS.md`: the project's name, you as the owner, and the two short lists, **Always** and **Never**. Add the "Start here" lines to your project's `README.md` ([template](0-start/templates/PROJECT_README.md)), so a person or an agent opening the folder is sent to the knowledge base.

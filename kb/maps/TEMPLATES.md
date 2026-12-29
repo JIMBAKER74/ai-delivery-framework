@@ -29,3 +29,4 @@ Each holds its shape and nothing else: replace the bracketed parts. Keep each fi
 | [REVIEW.md](../../stakeholders/templates/REVIEW.md) | `docs/reviews/` | Someone besides the owner is asked to look at something | [stakeholders](../../stakeholders/README.md) |
 | [RELEASE_CHECKLIST.md](../../7-quality/templates/RELEASE_CHECKLIST.md) | `docs/` | A release or publication is in sight | [7-quality](../../7-quality/README.md) |
 | [OUTCOME.md](../../7-quality/templates/OUTCOME.md) | `docs/` | A release has shipped | [7-quality](../../7-quality/README.md) |
+| [RECOVERED_REQUIREMENTS.md](../../adapt/templates/RECOVERED_REQUIREMENTS.md) | `docs/` | A project is taken over and its requirements aren't written | [adapt: taking over a project](../../adapt/taking-over-a-project.md) |
