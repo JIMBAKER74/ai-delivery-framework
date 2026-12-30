@@ -28,7 +28,7 @@
 
 ## What comes after this version
 
-[Done, or a next version is expected: what is known of it. An expectation, not a promise. Whichever it is, what shipped stands on its own.]
+[Sustained as it is, or a next version is expected: what is known of it. An expectation, not a promise. Whichever it is, what shipped stands on its own.]
 
 ## What fell short, and what changes because of it
 

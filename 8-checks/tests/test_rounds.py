@@ -6,6 +6,7 @@
 Prints one line per layout. Exit code 1 if any is read wrongly.
 """
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,6 +42,10 @@ got = {q["id"]: q["round"] for q in questions}
 ok = got == {"PQ-3": 1, "PQ-2": None, "PQ-1": None} and rounds == [1]
 failed += not ok
 print(("ok    " if ok else "FAIL  ") + "hyphen-ids.md" + ("" if ok else f": read {got} in rounds {rounds}"))
+# Its concerns are the same series with C for Q: PC-4 beside PQ-3.
+ok = bool(re.match(c.c_ids() + r"\d", "PC-4")) and "PC\\-" in c.c_ids()
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "hyphen-ids.md: concerns written PC-4 are read" + ("" if ok else f": {c.c_ids()}"))
 c.PREFIX = "Q"
 # Notes between teams: a note that asks for something has a status; one that only tells has none to keep.
 notes = {n["id"]: (n["status"], n["asks"]) for n in c.read_notes(os.path.join(HERE, "notes-with-status.md"))}

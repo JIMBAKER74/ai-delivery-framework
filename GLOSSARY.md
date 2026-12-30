@@ -12,7 +12,7 @@
 | **Sub-agent** | A helper a session starts for one task. It sees only its brief | [3-teams](3-teams/README.md) |
 | **Contract** | The written interface between two teams that build against each other | [3-teams](3-teams/README.md) |
 | **Product** | Something that ships or is published on its own. The unit for phases and estimates | [1-lifecycle](1-lifecycle/README.md) |
-| **Phase, gate** | Where a product is in its lifecycle, and what must be true for the owner to move it on. The sixth and last phase, operate and iterate, is keeping a released version working and saying what comes after it: nothing, or a next version | [1-lifecycle](1-lifecycle/README.md) |
+| **Phase, gate** | Where a product is in its lifecycle, and what must be true for the owner to move it on. The sixth and last phase, operate and iterate, is sustaining a released version and saying whether a next one is expected | [1-lifecycle](1-lifecycle/README.md) |
 | **Required / under consideration** | Whether a piece of work is committed or can still be cut without ceremony | [6-effort](6-effort/README.md) |
 | **Knowledge base (kb)** | The files that say what is true now and where things are | [4-knowledge-base](4-knowledge-base/README.md) |
 | **Domain** | A body of content with one owner. The unit a map covers | [4-knowledge-base](4-knowledge-base/README.md) |
@@ -50,3 +50,4 @@
 | **Overcome by events (OBE)** | A document or a requirement that was true when written and has been overtaken by a named event. Kept, not followed | [0-start: preparing](0-start/preparing.md) |
 | **Founding document** | An old document, untouched, that is still the source of a goal, a rule or a decision | [0-start: preparing](0-start/preparing.md) |
 | **Parent and child projects** | Two projects where one's tools, skills or data recipes serve the other's work. Each keeps its own kb and owner; a contract covers what crosses | [adapt: one team to many](adapt/one-team-to-many.md) |
+| **Sustainment** | What operating a released product is: maintenance, updates and faults, done in rounds. A released product is never static, whether or not another version follows | [1-lifecycle](1-lifecycle/README.md#after-a-release-operate-and-iterate) |

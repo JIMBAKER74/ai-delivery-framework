@@ -12,6 +12,8 @@ Preparation learns a lot before anything is changed. The folder it leaves is the
 
 **When.** Any project with history, more than one repository, more than one person with a say, or work inside a company. A new, empty project skips it.
 
+**How much.** The ten steps are for a project with all of those. A project with one repository and one person with a say takes the steps it needs, and its index says which were left out and why. Steps 1, 2, 8 and 10 are never left out: the folder, the work in flight, the reading against the framework, and the owner's yes.
+
 ## Set it up
 
 1. **Make the evaluation folder,** beside the project's papers and not inside a codebase's source: `framework_review/`, or a name the owner prefers. Give it an index from the [template](templates/PREPARATION.md), and a questions file in the [template's](../5-decisions/templates/QUESTIONS.md) shape with a series of its own (`FQ`, `FC`), so it can't be confused with the project's. **Change nothing else in the project.** The agent goes ahead on each question's default meanwhile, and says so. Nothing in preparation is outward or hard to undo, so the defaults can carry the work; the record is what matters.

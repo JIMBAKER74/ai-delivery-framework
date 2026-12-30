@@ -21,7 +21,7 @@ The round. Questions with a recommendation and a default. The owner's words kept
 | **Versions** | Branches and releases | Numbered drafts, and one file marked ready. Old drafts are kept, never edited |
 | **A product, for estimating** | An app, a site, a service | A deliverable: an article, a review, a resume, a public repository |
 | **Release** | A build submitted and reviewed | Publication. It can't be taken back, so the yes is per item |
-| **Operate and iterate** | Updates and faults, and the next version if there is one | Corrections, keeping every copy of a fact in step, and the next edition if there is one |
+| **Operate and iterate** | Sustainment: maintenance, updates and faults. And the next version if there is one | Corrections, keeping every copy of a fact in step, and the next edition if there is one |
 
 ## How a document project fails
 

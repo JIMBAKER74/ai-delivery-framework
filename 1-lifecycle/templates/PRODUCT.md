@@ -14,7 +14,7 @@
 
 ## The products
 
-*Each thing that ships or is published on its own, with its lifecycle phase: discover, prototype, estimate, build, release, operate and iterate. Once a version is released, its line also says what is expected after it: done, or a next version, with what is known of it. A next version under way gets a line of its own.*
+*Each thing that ships or is published on its own, with its lifecycle phase: discover, prototype, estimate, build, release, operate and iterate. Once a version is released, its line also says what is expected after it: sustained as it is, or a next version, with what is known of it. A next version under way gets a line of its own.*
 
 | Product | What it is | Kind | Phase | Passed its last gate | Where the owner sees it |
 |---|---|---|---|---|---|

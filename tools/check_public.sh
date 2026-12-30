@@ -10,9 +10,12 @@
 #   STOP     things that must never be published: e-mail addresses, IP addresses, prices,
 #            key material, server access, paths on your machine, package ids, commit hashes
 #            from private repositories, and every string in your private patterns file.
+#            The private strings are also searched for in every commit's message and in
+#            the address each commit is by, because a push publishes those too.
 #            Any hit exits 1. Nothing is committed until it's clean.
 #   GUARDED and remind
 #            topics you want a person to read before publishing. Printed; they never block.
+#            Among them: the names and addresses on commits that no remote has yet.
 #
 # The exact private strings (names, addresses, account, key and repository names, an
 # employer's name) live outside the public folder, one per line, in a file you keep private:
@@ -73,6 +76,27 @@ if [ -f "$PATTERNS" ]; then
   done < "$PATTERNS"
 else
   echo "warning: $PATTERNS not found; the exact-string checks were skipped" >&2
+fi
+
+# A push publishes more than the files: what each commit's message says, and the address it is by.
+# Every commit reachable from here is searched for the private strings, in its message and in its
+# author's and committer's addresses. An address the code host gives for this purpose ("noreply")
+# is left out, and so are the names: an author's name is public by choice. The names and addresses
+# on commits that no remote has yet are printed, since those are the ones about to be published.
+if git rev-parse -q --verify HEAD >/dev/null 2>&1; then
+  if [ -f "$PATTERNS" ]; then
+    said=$(git log --format='message of %ad: %s %b' --date=short HEAD 2>/dev/null)
+    by=$(git log --format='%ae%n%ce' HEAD 2>/dev/null | sort -u | grep -vi 'noreply')
+    while IFS= read -r p; do
+      { [ -z "$p" ] || [ "${p#\#}" != "$p" ]; } && continue
+      out=$(printf '%s\n' "$said" | grep -Fi -- "$p") \
+        && { printf '\n[STOP: private string in a commit message]\n%s\n' "$(printf '%s\n' "$out" | head -5)"; stops=$((stops + 1)); }
+      out=$(printf '%s\n' "$by" | grep -Fi -- "$p") \
+        && { printf '\n[STOP: private string in the address a commit is by]\n%s\n' "$out"; stops=$((stops + 1)); }
+    done < "$PATTERNS"
+  fi
+  who=$(git log --format='%an <%ae>%n%cn <%ce>' HEAD --not --remotes 2>/dev/null | sort -u)
+  [ -n "$who" ] && printf '\n[remind: a push publishes these names and addresses with the commits no remote has yet]\n%s\n' "$who"
 fi
 
 # Add your own topics to read before publishing. They print; they never block. For example:

@@ -2,9 +2,22 @@
 
 Versions are tagged in this repository. A project says which one it follows in the `Framework:` line at the top of its `AGENTS.md`.
 
+**Staying current is the project's choice.** Nothing requires a project to move to a newer version. A team takes one up when it has a reason: a page it needs, a fault it has met, a gate where the project is read against the framework anyway. New versions are in the [change log](CHANGELOG.md); a project meets them when it next reads itself against the framework.
+
 **What a version may change.** Pages and templates. A project copied its templates and changed them, so nothing here reaches into a project and nothing is overwritten. This page lists, for each version, what a project that is already set up changes by hand.
 
 **The rule this page keeps:** if a version makes the check fail on a project that passed the version before, it says so here, with what to change.
+
+## 1.1.0, from 1.0.1
+
+Nothing that passed the check before fails now. New pages: [preparing](0-start/preparing.md), for a project that already exists; [taking over a project](adapt/taking-over-a-project.md); [inside a company](adapt/inside-a-company.md). A project already set up needs none of them unless one describes it.
+
+**Change by hand, when it suits a round:**
+
+1. **`AGENTS.md`, the `Framework:` line:** the version becomes `1.1.0`.
+2. **`docs/PRODUCT.md`:** where a released product's line says "done", say "sustained as it is". Its upkeep is work like any other: estimated, and recorded in the ledger.
+3. **Before your next push to a public place,** run the public check again. It now reads commit messages and the address each commit is by. Add to your private strings any address or domain that must not be published.
+4. **If your questions are numbered with a hyphen** (`PQ-12`), name the series with it: `--question-prefix PQ-`.
 
 ## 1.0.1, from 1.0.0
 

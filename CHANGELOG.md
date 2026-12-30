@@ -2,7 +2,14 @@
 
 Newest first. Each entry says what changed and what prompted it.
 
-## Unreleased: proposed from a review before adoption
+## 1.1.0, December 2026
+
+Most of this version was proposed from a review: a running project inside a company read the framework before adopting it, and wrote what the pages didn't cover. What a set-up project changes by hand: [UPGRADING.md](UPGRADING.md).
+
+- **Operating is sustainment** ([1-lifecycle](1-lifecycle/README.md#after-a-release-operate-and-iterate)). A released product is never static, whether or not another version follows, and its upkeep is work done in rounds. After a release a product's line says "sustained as it is" or "a next version is expected". The pages no longer call a product "done". *Prompted by the owner: "done" sounds static, and operating a codebase still requires maintenance.*
+- **Staying current is the project's choice** ([UPGRADING.md](UPGRADING.md)). Nothing requires a project to move to a newer version. *Prompted by the owner.*
+- **The public check reads the commits too** ([tools/check_public.sh](tools/check_public.sh)): each message, and the address each commit is by, are searched for the private strings, and the names and addresses on commits no remote has yet are printed. A push publishes those with the files. *Prompted by a review of what the check left unread.*
+- **From reading the proposal:** preparation says how much of it a small project needs; a hyphenated series reads its concerns too (`PC-4` beside `PQ-3`); the `Framework:` line may be wrapped; the check says how many answers are typed inside the bold marks of their label, because a plain search misses them. *The last two prompted by teams using 1.0.1.*
 
 - **Preparation, before adopting on a project that already exists** ([0-start/preparing.md](0-start/preparing.md), with an index [template](0-start/templates/PREPARATION.md)). An evaluation in a folder of its own that changes nothing until the owner says yes: work in flight and a new branch per affected repository; the workspace and the instruction files a session loads; the product folder and related projects; the connected tools the agent can reach; a bulk review of documents as active, founding, partly useful, overcome by events (OBE) or record; requirements; a reading against the framework; the cost and benefit; the gate. The folder stays as the record of the starting point. The lifecycle says preparation comes before Discover, and the quick start says it is for new projects. *Prompted by the owner of the reviewed project: "The prepartion phase should include discovery - we are learning a lot before we even start the migration", and old folders that are "just ignored" need sorting before anyone can "quickly get started".*
 - **Adoption doesn't require restructuring** (`0-start`): a project keeps its own names where they do a framework file's job. A codebase on its own may need a product folder. *Prompted by the same owner: the framework "should not force restructing of a project".*

@@ -156,8 +156,10 @@ def check_agent_file(agents):
     else:
         report("PASS", "agent-file-is-a-map", f"version named, Always list written; {len(lines)} lines long")
     # When the project was last read against the framework. A note: the owner sets how often.
-    checked = re.search(r"Last (?:read|checked) against the framework:\s*([^\n]*)", m.group(0), re.I) if m else None
-    said = checked.group(1).strip().rstrip(".") if checked else ""
+    # The line may be wrapped: read to the next blank line.
+    para = re.search(r"^(?:Framework|Method):.*?(?=\n[ \t]*\n|\Z)", text, re.M | re.S)
+    checked = re.search(r"Last\s+(?:read|checked)\s+against\s+the\s+framework:\s*(.*)", para.group(0), re.I | re.S) if para else None
+    said = " ".join(checked.group(1).split()).rstrip(".") if checked else ""
     if said and "[" not in said and not said.lower().startswith("not yet"):
         report("NOTE", "framework-checked", f"last read against the framework: {said}")
     else:
@@ -175,8 +177,9 @@ def q_ids():
 
 
 def c_ids():
-    """Concerns: 'C', and the twin of each question prefix that ends in Q (FQ has FC, MQ has MC)."""
+    """Concerns: 'C', and the twin of each question prefix that ends in Q (FQ has FC, MQ has MC, PQ- has PC-)."""
     twins = {p[:-1] + "C" for p in PREFIX.split(",") if p.endswith("Q")} | {"C"}
+    twins |= {p[:-2] + "C-" for p in PREFIX.split(",") if p.endswith("Q-")}
     return "(?:" + "|".join(re.escape(p) for p in sorted(twins, key=len, reverse=True)) + ")"
 
 
@@ -362,7 +365,12 @@ def check_questions(root, questions, since=None):
     if marker_problems:
         report("FAIL", "one-answer-marker", "; ".join(marker_problems[:12]))
     else:
-        report("PASS", "one-answer-marker", "one **Response:** line per question, one spelling")
+        # An answer written inside the label's bold marks is read here, and a search for **Response:** misses it.
+        inside = sum(1 for path in questions for l in read(path).splitlines()
+                     if re.match(r"^\*\*Response:(?!\*\*)\s*\S", l))
+        report("PASS", "one-answer-marker", "one **Response:** line per question, one spelling"
+               + (f". {inside} answer(s) are written inside the bold marks (**Response: words**): this check reads them, "
+                  "and a search for '**Response:**' does not" if inside else ""))
     # The owner may answer in the file as plain text: a question in a table has no place for an answer.
     if in_table:
         report("FAIL", "questions-not-in-tables", f"{len(in_table)} question(s) or concern(s) sit in a table row: "

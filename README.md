@@ -2,7 +2,7 @@
 
 **How to set up and run a project where AI agents do most of the work, people decide what the product is, and everyone with a say can see the work and be heard.**
 
-*Version 1.0.1, December 2026. Written from products that shipped: see [where it comes from](#where-it-comes-from).*
+*Version 1.1.0, December 2026. Written from products that shipped: see [where it comes from](#where-it-comes-from).*
 
 **It's a framework, not a template.** It's a set of instructions: how to create a project, the decisions it needs, how the people and agents on it communicate, the file structure, and what each piece is for. It includes templates to copy. Copying them isn't the same as using it.
 
@@ -125,7 +125,7 @@ Run from your project's folder. It reads your files and changes nothing. It repo
 
 ## Status and known gaps
 
-**Version 1.0.1.** We have had early success with this framework on two shipped products, and those shaped this version. Other projects are in flight that support the expectation that it will benefit them as well. Teams on those projects reviewed the draft, and their notes changed it. What it has delivered: [research/results.md](research/results.md). How it has been tested: [research/tests.md](research/tests.md).
+**Version 1.1.0.** We have had early success with this framework on two shipped products, and those shaped this version. Other projects are in flight that support the expectation that it will benefit them as well. Teams on those projects reviewed the draft, and their notes changed it. What it has delivered: [research/results.md](research/results.md). How it has been tested: [research/tests.md](research/tests.md).
 
 **What it doesn't cover yet:**
 
