@@ -8,3 +8,5 @@ The framework's parts stay the same for every project. What changes is which of 
 | One agent or several; one repository or several | [One team to many](one-team-to-many.md) |
 | Wondering whether files are enough, or whether you need scripts or a tool | [Tools and scale](tools-and-scale.md) |
 | A product in a regulated business | [A regulated product](regulated-work.md) |
+| A project someone else started, whose requirements aren't written down | [Taking over a project](taking-over-a-project.md) |
+| Work inside a company: controls, approvers outside the files, a workspace of many repositories | [Inside a company](inside-a-company.md) |

@@ -108,6 +108,9 @@
 | `ADAPT.DOCUMENTS` | Document and research projects | [`adapt/software-and-documents.md`](../../adapt/software-and-documents.md) |
 | `ADAPT.REGULATED` | Regulated work | [`adapt/regulated-work.md`](../../adapt/regulated-work.md) |
 | `ADAPT.TOOLS` | The delivery record, four ways to keep it, choosing or building a tool | [`adapt/tools-and-scale.md`](../../adapt/tools-and-scale.md) |
+| `ADAPT.TAKEOVER` | Taking over a project someone else started: recovering requirements that aren't written, inherited decisions | [`adapt/taking-over-a-project.md`](../../adapt/taking-over-a-project.md) |
+| `ADAPT.RECOVERED` | The register of requirements recovered at a takeover | [`adapt/templates/RECOVERED_REQUIREMENTS.md`](../../adapt/templates/RECOVERED_REQUIREMENTS.md) |
+| `ADAPT.COMPANY` | Work inside a company: controls as outside bodies, approvers outside the files, a workspace of many repositories | [`adapt/inside-a-company.md`](../../adapt/inside-a-company.md) |
 
 ## `RESEARCH`: what it has delivered, and what others do
 

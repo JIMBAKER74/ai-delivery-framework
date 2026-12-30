@@ -34,6 +34,14 @@ ok = got == {"FQ2": (4, 5), "Q41": (3, 5)} and bool(c.ASKED_IN_TABLE().match("| 
 failed += not ok
 print(("ok    " if ok else "FAIL  ") + "two-id-series.md" + ("" if ok else f": read {got}"))
 c.PREFIX = "Q"
+# A series written with a hyphen is read when the prefix names it; questions under a dated heading are "round not known".
+c.PREFIX = "PQ-"
+questions, rounds = c.parse_questions(os.path.join(HERE, "hyphen-ids.md"))
+got = {q["id"]: q["round"] for q in questions}
+ok = got == {"PQ-3": 1, "PQ-2": None, "PQ-1": None} and rounds == [1]
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "hyphen-ids.md" + ("" if ok else f": read {got} in rounds {rounds}"))
+c.PREFIX = "Q"
 # Notes between teams: a note that asks for something has a status; one that only tells has none to keep.
 notes = {n["id"]: (n["status"], n["asks"]) for n in c.read_notes(os.path.join(HERE, "notes-with-status.md"))}
 ok = notes == {"N-4": ("open", True), "N-3": (None, False), "N-2": ("in progress", True), "N-1": (None, True)}

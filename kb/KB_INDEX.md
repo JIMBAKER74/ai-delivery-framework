@@ -36,7 +36,7 @@ Setting a project up for the first time? Don't start here. Start with the [READM
 | `QUALITY` | Quality | `7-quality/` | What counts as done, and what is never traded away? |
 | `CHECKS` | Checks | `8-checks/` | Are the project's files being kept? |
 | `EVALS` | Evals | `9-evals/` | Does the agent do the right thing when it's put to the test? |
-| `ADAPT` | Adapting it | `adapt/` | How does it change for documents, for many teams, for regulated work, and when files stop being enough? |
+| `ADAPT` | Adapting it | `adapt/` | How does it change for documents, for many teams, for regulated work, for a project taken over, inside a company, and when files stop being enough? |
 | `RESEARCH` | Research | `research/` | What has it delivered, how do others approach this, how has it been tested? |
 | `REPOSITORY` | This repository | the top folder, `tools/` | The principles, the glossary, what is being worked on, how to contribute |
 

@@ -21,6 +21,8 @@
 | A company's own website | [0-start: day one](../../0-start/README.md#day-one), step 2 | A different always-list: one answer for each fact, and addresses that keep answering |
 | An internal tool | [0-start: day one](../../0-start/README.md#day-one), step 2 | A shorter always-list; often the first project to feel the set-up's weight ([what is being worked on](../../ROADMAP.md), item 8) |
 | A document or research project | [adapt: software and documents](../../adapt/software-and-documents.md) | Decisions and a few style rules instead of numbered rules; the source record is the authority |
+| A project someone else started, with requirements spread through its code and papers | [adapt: taking over a project](../../adapt/taking-over-a-project.md); [0-start: adopting it on a running project](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) | What the built thing does is a fact about now, not a requirement; a previous owner's decision is inherited, not signed off |
+| Work inside a company, with controls and approvers outside the project | [adapt: inside a company](../../adapt/inside-a-company.md); [stakeholders](../../stakeholders/README.md) | A control is an outside body: quote its text, name who answers for it |
 | Work that an outside body rules on | [adapt: regulated work](../../adapt/regulated-work.md); [7-quality: facts and guesswork](../../7-quality/README.md#facts-and-guesswork) | The body's decision on your own work is a fact; a reading of its pages is not |
 | A product with a model inside it | [9-evals: a model inside the product](../../9-evals/README.md#4-a-model-inside-the-product) | The product's own behaviour needs evals, not only the agent's |
 
