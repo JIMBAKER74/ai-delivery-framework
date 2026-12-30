@@ -39,6 +39,7 @@ Nothing is set up just because it has a line here.
 | A release checklist, then the outcome | A release or a publication is in sight | `docs/RELEASE_CHECKLIST.md`, `docs/OUTCOME.md` | [7-quality: check it](../../7-quality/README.md#check-it) |
 | What is expected after this version: done, or a next one | A product has been released | `docs/PRODUCT.md` | [1-lifecycle: check it](../../1-lifecycle/README.md#check-it) |
 | A hub, pins and a release record | There are several repositories | The hub's index | [adapt: one team to many, check it](../../adapt/one-team-to-many.md#check-it) |
+| The evaluation folder from preparation, linked from the kb's index | The project existed before it took up the framework | The evaluation folder; the kb's index | [0-start: preparing, check it](../../0-start/preparing.md#check-it) |
 | The framework's version, and when the project was last read against it | Always | The `Framework:` line of `AGENTS.md` | [UPGRADING.md](../../UPGRADING.md) |
 
 ## What the file check covers of this

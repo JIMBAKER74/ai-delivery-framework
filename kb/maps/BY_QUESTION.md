@@ -7,7 +7,9 @@
 | What do I do when… | Read |
 |---|---|
 | I'm starting a new project | [0-start: day one](../../0-start/README.md#day-one) |
-| The project is already running | [0-start: adopting it on a project that's already running](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) |
+| The project is already running | [0-start: preparing](../../0-start/preparing.md), then [adopting it on a project that's already running](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) |
+| Which of this project's old documents still matter? | [0-start: preparing, step 6](../../0-start/preparing.md) |
+| One of our projects is a tool for another | [adapt: a project whose tools serve another](../../adapt/one-team-to-many.md#beside-these-a-project-whose-tools-serve-another) |
 | The owner hasn't chosen something yet and the agent has to go on | [0-start: what holds until the owner has chosen](../../0-start/README.md#what-holds-until-the-owner-has-chosen) |
 | I don't know which pieces to add, or when | [0-start: what to add, and when](../../0-start/README.md#what-to-add-and-when) |
 | A new session doesn't know the project | [0-start: day one](../../0-start/README.md#day-one), step 6; [README: where a session starts](../../README.md#where-a-session-starts) |

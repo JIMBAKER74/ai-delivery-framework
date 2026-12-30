@@ -17,6 +17,8 @@ The phases apply to each **product** (or each deliverable in a document project)
 | **5. Release** | The checklist, in the order it can be done. Submission, review, publication | It's live where it was meant to be, and the first sign of real use has been seen arriving. The README's first paragraph and the kb describe the thing as released, and papers that served only the build are moved to an archive |
 | **6. Operate and iterate** | The released version is kept working: updates, faults, what the data and the people who use it say. And the owner says what comes after this version: nothing, or a next one | (A product in use doesn't leave. An update goes back through 3 to 5. A next version is new work, and starts again at the phase it needs: [after a release](#after-a-release-operate-and-iterate)) |
 
+**Before the first phase, on a project that already exists:** preparation, which decides whether and how the framework is taken up ([preparing](../0-start/preparing.md)). It belongs to the project, not to a product, and it has one gate: the owner's yes to adopt. A product it finds already built enters at the phase it is really in, which the owner says.
+
 For a document project the same phases read: gather and ask · a first draft or outline · plan the pieces · write and review · publish · correct, update and revise ([adapt](../adapt/software-and-documents.md)).
 
 ## After a release: operate and iterate

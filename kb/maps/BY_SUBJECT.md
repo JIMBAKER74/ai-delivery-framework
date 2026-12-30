@@ -9,6 +9,8 @@
 | `START.PAGE` | Day one, what holds until the owner has chosen, taking it up on a running project, what to add and when | [`0-start/README.md`](../../0-start/README.md) |
 | `START.AGENTS` | The agent's instructions: a map of the project, and the Always and Never lists | [`0-start/templates/AGENTS.md`](../../0-start/templates/AGENTS.md) |
 | `START.README` | The "Start here" lines for a project's README | [`0-start/templates/PROJECT_README.md`](../../0-start/templates/PROJECT_README.md) |
+| `START.PREPARING` | Preparing to adopt on a project that already exists: the evaluation folder, work in flight, the workspace, related projects, connected tools, the document review (OBE), requirements, the gate | [`0-start/preparing.md`](../../0-start/preparing.md) |
+| `START.PREPARATION` | The index of an evaluation folder | [`0-start/templates/PREPARATION.md`](../../0-start/templates/PREPARATION.md) |
 | `START.CREDENTIALS` | How keys and tokens are named and never printed | [`0-start/templates/CREDENTIALS.md`](../../0-start/templates/CREDENTIALS.md) |
 
 ## `STAKEHOLDERS`: who has a say

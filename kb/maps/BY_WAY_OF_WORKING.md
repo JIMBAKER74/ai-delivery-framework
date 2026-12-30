@@ -37,7 +37,7 @@
 | Released and being kept up | [7-quality: the outcome](../../7-quality/README.md#the-outcome); [1-lifecycle: after a release](../../1-lifecycle/README.md#after-a-release-operate-and-iterate) |
 | Released, and a next version is wanted or expected | [1-lifecycle: after a release](../../1-lifecycle/README.md#after-a-release-operate-and-iterate); then the phase the new version starts at |
 | Finished, with nothing planned | [1-lifecycle: after a release](../../1-lifecycle/README.md#after-a-release-operate-and-iterate): how it is left so that work can start again |
-| Already running without the framework | [0-start: adopting it on a project that's already running](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) |
+| Already running without the framework | [0-start: preparing](../../0-start/preparing.md); [0-start: adopting it on a project that's already running](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) |
 | Taken over from someone else | [3-teams: the rules between teams](../../3-teams/README.md#the-rules-between-teams), rule 6 |
 
 ## By how the record is kept

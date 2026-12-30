@@ -43,6 +43,8 @@ An agent starts every session knowing only what's in front of it, and it fills a
 
 For one person and one agent. About an hour, most of it answering the agent's first questions.
 
+**For a new project.** A project that already exists starts with preparation instead: an evaluation that changes nothing until the owner says yes ([preparing](0-start/preparing.md)).
+
 1. Copy the starting files into your project, or ask your agent to. Each template sits with the part that explains it, in that part's `templates/` folder. From your project's folder, with this repo cloned beside it:
 
    ```bash

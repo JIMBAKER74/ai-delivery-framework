@@ -46,3 +46,7 @@
 | **Project record** | One project's account of how it was run and what happened, such as a published spec. Not instructions | [README](README.md#status-and-known-gaps) |
 | **Standing answer** | An answer of the owner's that settles a kind of question for good, kept at the top of the decisions page so it isn't asked again | [5-decisions](5-decisions/README.md) |
 | **Reading** | What an agent takes the owner's words to mean. It is the agent's until the owner confirms it | [adapt/tools-and-scale](adapt/tools-and-scale.md) |
+| **Preparation** | Before adopting the framework on a project that already exists: an evaluation in a folder of its own that changes nothing until the owner says yes to adopt | [0-start: preparing](0-start/preparing.md) |
+| **Overcome by events (OBE)** | A document or a requirement that was true when written and has been overtaken by a named event. Kept, not followed | [0-start: preparing](0-start/preparing.md) |
+| **Founding document** | An old document, untouched, that is still the source of a goal, a rule or a decision | [0-start: preparing](0-start/preparing.md) |
+| **Parent and child projects** | Two projects where one's tools, skills or data recipes serve the other's work. Each keeps its own kb and owner; a contract covers what crosses | [adapt: one team to many](adapt/one-team-to-many.md) |
