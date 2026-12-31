@@ -2,7 +2,7 @@
 
 *The index of the evaluation folder. Nothing outside this folder is changed until the owner answers. Opened [date]. Framework version [n]. How: the framework's `0-start/preparing.md`. [Looking forward, before adopting / Looking back, on a project that already adopted.]*
 
-**Questions:** [the questions file in this folder]. **Next:** FQ[n], FC[n].
+**Questions:** [the questions file in this folder]. **Next:** [FQ][n], [FC][n]: a series the project doesn't already use.
 
 | Step | Output | Where | State |
 |---|---|---|---|
