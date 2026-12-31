@@ -4,7 +4,7 @@ The framework's parts stay the same for every project. What changes is which of 
 
 | Your project | Read |
 |---|---|
-| Writing, research, analysis, a job search: the output is documents | [Software and documents](software-and-documents.md) |
+| Writing, research, analysis, a proposal: the output is documents | [Software and documents](software-and-documents.md) |
 | One agent or several; one repository or several | [One team to many](one-team-to-many.md) |
 | Wondering whether files are enough, or whether you need scripts or a tool | [Tools and scale](tools-and-scale.md) |
 | A product in a regulated business | [A regulated product](regulated-work.md) |

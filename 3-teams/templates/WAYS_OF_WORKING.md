@@ -6,9 +6,9 @@
 
 *A team is a scope, a folder and its files. A conversation is not the team.*
 
-| Team | Owns | Asks the owner in | Its rounds are recorded in | Its kb |
-|---|---|---|---|---|
-| [team] | `[folder/]`: [what] | `[file]` | `[file]` | `[folder/kb/]` |
+| Team | Owns | Asks the owner in | Its rounds are recorded in | Its kb | Who works there now |
+|---|---|---|---|---|---|
+| [team] | `[folder/]`: [what] | `[file]` | `[file]` | `[folder/kb/]` | [its own session / the hub's session, until the owner assigns one] |
 
 **The hub:** [team], which owns [the shared index, the product page, the release gate].
 

@@ -7,8 +7,11 @@
 | What do I do when… | Read |
 |---|---|
 | I'm starting a new project | [0-start: day one](../../0-start/README.md#day-one) |
-| The project is already running | [0-start: preparing](../../0-start/preparing.md), then [adopting it on a project that's already running](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) |
-| Which of this project's old documents still matter? | [0-start: preparing, step 6](../../0-start/preparing.md) |
+| Someone said "adopt the framework". What happens first? | [0-start: evaluate before adopting](../../0-start/preparing.md) |
+| Should this project adopt it at all, or only part? | [0-start: evaluate before adopting, step 10](../../0-start/preparing.md) |
+| We adopted without evaluating. Is it paying? | [0-start: a project that already adopted](../../0-start/preparing.md#a-project-that-already-adopted) |
+| The project is already running | [0-start: evaluate before adopting](../../0-start/preparing.md), then [adopting it on a project that's already running](../../0-start/README.md#adopting-it-on-a-project-thats-already-running) |
+| Which of this project's old documents still matter? | [0-start: evaluate before adopting, step 6](../../0-start/preparing.md) |
 | One of our projects is a tool for another | [adapt: a project whose tools serve another](../../adapt/one-team-to-many.md#beside-these-a-project-whose-tools-serve-another) |
 | The owner hasn't chosen something yet and the agent has to go on | [0-start: what holds until the owner has chosen](../../0-start/README.md#what-holds-until-the-owner-has-chosen) |
 | I don't know which pieces to add, or when | [0-start: what to add, and when](../../0-start/README.md#what-to-add-and-when) |
@@ -94,3 +97,6 @@
 | Several projects share an owner and some facts | [adapt: several projects, one owner](../../adapt/one-team-to-many.md#beside-these-several-projects-one-owner) |
 | A project or a repository has to move | [adapt: moving a project](../../adapt/one-team-to-many.md#moving-a-project) |
 | Keeping the record by hand costs more than it gives | [adapt: tools and scale](../../adapt/tools-and-scale.md#four-ways-to-keep-it) |
+| An agent can read a credential. What then? | [7-quality: credentials and agents](../../7-quality/README.md#credentials-and-agents) |
+| The project is moving out of another project's folder | [adapt: a project that leaves its parent](../../adapt/one-team-to-many.md#a-project-that-leaves-its-parent) |
+| Does every team need its own session? | [3-teams: what a team is](../../3-teams/README.md#what-a-team-is) |

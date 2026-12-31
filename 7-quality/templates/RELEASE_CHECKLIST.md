@@ -16,6 +16,7 @@
 |---|---|---|---|---|---|
 | 1 | [step] | [step n / the owner's yes / an outside review] | [owner / team] | | ☐ |
 | [n] | [a stakeholder's yes, where the owner made it a condition: their words, and the version they saw] | [the review page] | [the stakeholder] | | ☐ |
+| [n] | [the credentials page read through: every credential still needed, still sized to its job, none found where it shouldn't be] | | [owner / team] | | ☐ |
 
 ## After release
 

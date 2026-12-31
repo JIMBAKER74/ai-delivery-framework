@@ -83,7 +83,11 @@ def col(header, *names):
 
 
 # ---------------------------------------------------------------- start files
-def check_start_files(root, agents, questions, ledger, kb, hub=None, focus=None, index=None):
+# With a hub, these two are the hub's to keep (adapt/one-team-to-many.md, shape 3). The rest are each repository's own.
+HUB_KEEPS = ("PRODUCT.md", "the effort ledger (EFFORT.md)")
+
+
+def check_start_files(root, agents, questions, ledger, kb, hub=None, focus=None, index=None, own=None):
     missing, at_hub = [], []
 
     def need(label, found, candidates):
@@ -100,6 +104,7 @@ def check_start_files(root, agents, questions, ledger, kb, hub=None, focus=None,
     need("a questions file", questions, ["docs/QUESTIONS.md", "QUESTIONS.md"])
     need("the effort ledger (EFFORT.md)", ledger, LEDGER_PLACES)
     given = {"KB_INDEX.md": index, "FOCUS.md": focus}
+    given.update(own or {})
     for name in ["KB_INDEX.md", "FOCUS.md", "DECISIONS.md", "LESSONS.md", "ASSUMPTIONS.md"]:
         found = given.get(name) or (kb and first_existing(kb, [name, name.lower()])) or \
             first_existing(root, [name, "docs/" + name])
@@ -109,6 +114,11 @@ def check_start_files(root, agents, questions, ledger, kb, hub=None, focus=None,
         report("FAIL", "start-files", "missing: " + "; ".join(missing) + hub_part)
     elif at_hub:
         report("PASS", "start-files", f"all nine: {9 - len(at_hub)} here" + hub_part)
+        borrowed = [x for x in at_hub if x not in HUB_KEEPS]
+        if borrowed:
+            report("NOTE", "start-files-at-hub", "counted at the hub, though a repository opened alone needs its own: "
+                   + ", ".join(borrowed) + ". If this repository keeps them under other names, say where "
+                   "(--decisions, --lessons, --assumptions, --focus, --index)")
     else:
         report("PASS", "start-files", "all nine are here")
 
@@ -439,20 +449,27 @@ def looks_like_path(tok):
     return "/" in tok or "." in tok or " " in tok
 
 
+def as_pattern(tok):
+    """A map's path with its placeholders turned into wildcards: <name>, [name], YYYY-MM-DD."""
+    return re.sub(r"<[^>]+>|\[[^\]]+\]|YYYY(?:-MM(?:-DD)?)?", "*", tok)
+
+
 def resolves(root, base, tok):
-    pat = re.sub(r"<[^>]+>|\[[^\]]+\]", "*", tok)
+    """True when the path is on disk; None when it is a pattern that matches nothing yet; False when it is gone."""
+    pat = as_pattern(tok)
+    is_pattern = any(c in pat for c in "*?")
     for start in ([os.path.expanduser(pat)] if pat.startswith(("~", "/")) else
                   [os.path.join(root, base, pat), os.path.join(root, pat)]):
-        if glob.glob(start) if any(c in start for c in "*?") else os.path.exists(start):
+        if glob.glob(start) if is_pattern else os.path.exists(start):
             return True
-    return False
+    return None if is_pattern else False
 
 
-def check_kb(root, kb, questions, focus=None):
+def check_kb(root, kb, questions, focus=None, lessons=None):
     if not kb or not os.path.isdir(kb):
         return
     maps = sorted(glob.glob(os.path.join(kb, "maps", "*.md")))
-    gone, unmapped, rows = [], [], 0
+    gone, unmapped, unmatched, rows = [], [], [], 0
     for mp in maps:
         text = read(mp)
         rel = os.path.relpath(mp, root)
@@ -464,12 +481,17 @@ def check_kb(root, kb, questions, focus=None):
                 continue
             rows += 1
             for tok in TICKED.findall(cells[pc]):
-                if looks_like_path(tok) and not resolves(root, base, tok):
+                if not looks_like_path(tok):
+                    continue
+                found = resolves(root, base, tok)
+                if found is None:
+                    unmatched.append(f"{rel}: {tok}")
+                elif not found:
                     gone.append(f"{rel}: {tok}")
         if base and os.path.isdir(os.path.join(root, base)):
             named = TICKED.findall(text)
             tops = {t.split("/")[0] for t in named}
-            pats = [re.sub(r"<[^>]+>|\[[^\]]+\]", "*", t) for t in named]
+            pats = [as_pattern(t) for t in named]
             for entry in sorted(os.listdir(os.path.join(root, base))):
                 if entry.startswith(".") and entry not in tops:
                     continue
@@ -485,6 +507,10 @@ def check_kb(root, kb, questions, focus=None):
             report("FAIL", "kb-paths-exist", "GONE: " + "; ".join(gone[:15]))
         else:
             report("PASS", "kb-paths-exist", f"{len(maps)} map(s), {rows} rows: every path named is on disk")
+        if unmatched:
+            # A path written as a pattern (a wildcard, a placeholder, a date) says where things will be. Nothing there yet is no fault.
+            report("NOTE", "kb-path-patterns", f"{len(unmatched)} path(s) written as a pattern match nothing on disk yet: "
+                   + "; ".join(unmatched[:8]))
         if unmapped:
             report("FAIL", "kb-nothing-unmapped", "UNMAPPED: " + "; ".join(unmapped[:15]))
         else:
@@ -492,12 +518,19 @@ def check_kb(root, kb, questions, focus=None):
     focus = focus or first_existing(kb, ["FOCUS.md", "focus.md"])
     if focus and questions:
         newest_q = max(questions, key=os.path.getmtime)
-        if os.path.getmtime(newest_q) - os.path.getmtime(focus) > SETTINGS["stale_hours"] * 3600:
+        stale = os.path.getmtime(newest_q) - os.path.getmtime(focus) > SETTINGS["stale_hours"] * 3600
+        newest_round = newest_round_asks(newest_q)[0]
+        # A focus page that names the newest round was written for it. What is newer in the questions
+        # file is then what a person answered since: the normal state at the start of the next round.
+        if stale and newest_round is not None and re.search(rf"\bRound\s+{newest_round}\b", read(focus)):
+            report("NOTE", "focus-is-current", f"{os.path.relpath(newest_q, root)} has changed since the focus page was written "
+                   f"for Round {newest_round}: answers, most likely. Read them, then rewrite the focus page this round")
+        elif stale:
             report("FAIL", "focus-is-current",
                    f"STALE: {os.path.relpath(focus, root)} is older than {os.path.relpath(newest_q, root)}")
         else:
             report("PASS", "focus-is-current", "the focus page is as new as the newest questions file")
-    lessons = first_existing(kb, ["LESSONS.md", "lessons.md"]) or first_existing(root, ["LESSONS.md"])
+    lessons = lessons or first_existing(kb, ["LESSONS.md", "lessons.md"]) or first_existing(root, ["LESSONS.md"])
     if lessons:
         text = re.sub(r"<!--.*?-->", "", read(lessons), flags=re.S)
         blocks = re.split(r"^(?:###\s+|\*\*)[A-Z]?L-?\d+", text, flags=re.M)[1:]  # L-3, or FL-3 with a project's letter
@@ -692,6 +725,9 @@ def main():
     ap.add_argument("--focus")
     ap.add_argument("--index")
     ap.add_argument("--hub")
+    ap.add_argument("--decisions", help="this project's decisions page, when it isn't kb/DECISIONS.md")
+    ap.add_argument("--lessons", help="this project's lessons page, when it isn't kb/LESSONS.md")
+    ap.add_argument("--assumptions", help="this project's assumptions page, when it isn't kb/ASSUMPTIONS.md")
     ap.add_argument("--question-prefix", default="Q", help='what question ids start with; several as "FQ,Q". Concerns are C, and FC for FQ')
     ap.add_argument("--since-round", type=int)
     ap.add_argument("--empty-start-lines", type=int, default=SETTINGS["empty_start_lines"],
@@ -724,13 +760,15 @@ def main():
     focus = full(a.focus) if a.focus else None
     index = full(a.index) if a.index else None
     hub = full(a.hub) if a.hub else None
+    own = {name: full(given) for name, given in (("DECISIONS.md", a.decisions), ("LESSONS.md", a.lessons),
+                                                   ("ASSUMPTIONS.md", a.assumptions)) if given}
     if a.questions:
         questions = [full(q) for q in a.questions]
     else:
         one = first_existing(root, ["docs/QUESTIONS.md", "QUESTIONS.md"])
         questions = [one] if one else sorted(
             p for p in glob.glob(os.path.join(root, "*QUESTIONS*.md")) + glob.glob(os.path.join(root, "docs", "*QUESTIONS*.md")))
-    for named in [q for q in questions if not os.path.exists(q)] + [x for x in (agents, ledger, kb, focus, index, hub) if x and not os.path.exists(x)]:
+    for named in [q for q in questions if not os.path.exists(q)] + [x for x in (agents, ledger, kb, focus, index, hub, *own.values()) if x and not os.path.exists(x)]:
         sys.exit(f"Not found: {named}")
 
     if a.touching is not None:
@@ -741,13 +779,13 @@ def main():
     for named in [n for n in notes_files if not os.path.exists(n)]:
         sys.exit(f"Not found: {named}")
 
-    check_start_files(root, agents, questions, ledger, kb, hub, focus, index)
+    check_start_files(root, agents, questions, ledger, kb, hub, focus, index, own)
     check_readme(root, kb, index)
     check_agent_file(agents)
     check_questions(root, questions, a.since_round)
     # A spoke's rows may be kept in the hub's ledger: read that one when this repository has none.
     check_ledger(root, ledger or (hub and first_existing(hub, LEDGER_PLACES)), questions)
-    check_kb(root, kb, questions, focus)
+    check_kb(root, kb, questions, focus, own.get("LESSONS.md"))
     check_rules(kb)
     check_notes(root, notes_files)
     check_visible_work(root)

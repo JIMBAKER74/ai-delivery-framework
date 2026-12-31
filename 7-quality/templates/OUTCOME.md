@@ -20,6 +20,8 @@
 | [a stakeholder] | "[…]" | |
 | [an outside body: a store, a reviewer, an auditor] | [its decision, and the date] | |
 
+[Where the reader is an outside body that often doesn't answer (an editor, a funder, a selection panel), record what was sent and what came back for each, silence included, and say separately that the owner approved what was sent. Silence is not approval. A verdict from the body's own tool is a fact too: quote it.]
+
 ## 4. Against the alternative
 
 - **The estimate of the other way of doing it:** [what it would have taken: people, time. From the ledger's header. If none was made, say so: the three measures above still stand.]

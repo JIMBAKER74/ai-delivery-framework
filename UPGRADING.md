@@ -10,14 +10,23 @@ Versions are tagged in this repository. A project says which one it follows in t
 
 ## 1.1.0, from 1.0.1
 
-Nothing that passed the check before fails now. New pages: [preparing](0-start/preparing.md), for a project that already exists; [taking over a project](adapt/taking-over-a-project.md); [inside a company](adapt/inside-a-company.md). A project already set up needs none of them unless one describes it.
+Nothing that passed the check before fails now. Three checks that failed wrongly now pass or are notes: a map's path written as a pattern, a focus page older only than a person's answers, and a wrapped `Framework:` line.
+
+**A project that adopted without an evaluation** can do one looking back: what it took, what it gave, what the product delivered meanwhile, and whether to keep it all, keep part, or step back ([evaluate before adopting](0-start/preparing.md#a-project-that-already-adopted)). It is worth a round before moving up a version by the list below.
+
+New pages: [evaluate before adopting](0-start/preparing.md); [taking over a project](adapt/taking-over-a-project.md); [inside a company](adapt/inside-a-company.md). New sections: [credentials and agents](7-quality/README.md#credentials-and-agents); [a project that leaves its parent](adapt/one-team-to-many.md#a-project-that-leaves-its-parent). A project already set up needs none of them unless one describes it.
 
 **Change by hand, when it suits a round:**
 
 1. **`AGENTS.md`, the `Framework:` line:** the version becomes `1.1.0`.
-2. **`docs/PRODUCT.md`:** where a released product's line says "done", say "sustained as it is". Its upkeep is work like any other: estimated, and recorded in the ledger.
-3. **Before your next push to a public place,** run the public check again. It now reads commit messages and the address each commit is by. Add to your private strings any address or domain that must not be published.
-4. **If your questions are numbered with a hyphen** (`PQ-12`), name the series with it: `--question-prefix PQ-`.
+2. **`AGENTS.md`, "Before you do anything", step 3:** add that the agent also looks at what changed in the project's folder since the last round's commit, because a person may have answered outside the questions file.
+3. **`docs/PRODUCT.md`:** where a released product's line says "done", say "sustained as it is". Its upkeep is work like any other: estimated, and recorded in the ledger.
+4. **If your tool keeps a memory of its own:** move anything a session on another machine would need into the project's files, and leave a pointer in the memory.
+5. **If your tool loads a file of its own name and not `AGENTS.md`:** give it that file with one line pointing to `AGENTS.md`.
+6. **Before your next push to a public place,** run the public check again. It now reads commit messages and the address each commit is by. Add to your private strings any address or domain that must not be published.
+7. **If your questions are numbered with a hyphen** (`PQ-12`), name the series with it: `--question-prefix PQ-`.
+8. **If you run the check with `--hub`:** read its new note, `start-files-at-hub`. It names files it counted at the hub that a repository opened alone needs for itself.
+9. **Projects with several teams:** the teams table gains a column, "Who works there now".
 
 ## 1.0.1, from 1.0.0
 

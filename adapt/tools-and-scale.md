@@ -81,6 +81,11 @@ Three things, and they don't move together.
 - **Needs first.** Who needs what, and why, before any tool is named ([5-decisions](../5-decisions/README.md)).
 - **Look at what is already recorded.** The agent tool's session records and git together already hold most of what was said, what changed and what it used. A script that reads both may answer the question before anything new is installed.
 - **Try what exists before writing your own,** on a scratch project with nothing real in it.
+  - **Write what the trial has to answer before anything is installed,** each as a question with what would make it yes or no, and say what ends the trial early. **The owner's meaning of "ready" is asked and written down first.**
+  - **Say what a claim about a tool rests on:** its page, its source, or seen running. A page can be wrong about its own code. A summary of a page is a fourth thing, and the weakest.
+  - **Build or check out a named release, not the working branch.** Keep to one built commit; an update is a new look at what changed.
+  - **A tool doesn't write to the agent's instructions, the agent tool's settings or the git hooks of a real project without the owner's yes.** Switch its set-up of those off first, see what it still does, then switch them on one at a time.
+  - **Compare with what a team already gets from its files and scripts, not with nothing.** Pair the comparison with the same made-up case run with and without the tool.
 - **The repositories the teams have keep working** the day a tool is adopted.
 - **A project can move to it and back.** The tool can write the framework's files from its record and read them in, and the file checks run on either.
 - **Nothing that was said is edited.** A correction is a new entry that names the old one.

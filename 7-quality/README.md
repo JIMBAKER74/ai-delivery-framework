@@ -65,6 +65,17 @@ Guesswork is labelled and nothing is built on it alone. "It can't be done" and "
 
 **An estimate is not a guess.** When the owner, or anyone who has scoped such work and been held to it, says what something would take, that is evidence. It is recorded as theirs, with what it rests on. An agent doesn't call it a guess, set it aside because nothing was built twice, or replace it with a figure of its own.
 
+## Credentials and agents
+
+**What an agent can read, it can print.** Keeping a value out of the project's files lowers the chance of an accident. Only a separate account or machine for the agent, or a store that hands out use without the value, takes it out of reach.
+
+- **Keep the value where no ordinary command prints it:** the system's credential store, never a remote's address, a configuration file or an environment file inside a project.
+- **Size the credential to the job:** one repository, read only where that is enough, and a short life, so that a printed one opens little.
+- **After one is printed:** a row in "Found where it shouldn't be" on the [credentials page](../0-start/templates/CREDENTIALS.md). The owner decides whether it is replaced. The places it now sits are counted, the conversation's saved record included, and the owner says which are overwritten. A conversation record that holds a live credential is never given to a tool that stores sessions.
+- **A review of the credentials page is a step on the release checklist,** so it happens at the project's own cadence and not only after a leak.
+
+Inside a company, the company's store and its rules come first ([inside a company](../adapt/inside-a-company.md)).
+
 ## Rules and their checks
 
 Once rules exist ([5-decisions](../5-decisions/README.md)), each rule names what checks it besides the builder's word, and when that check runs: a requirement becomes an eval ([9-evals](../9-evals/README.md)). The project check lists the rules that name nothing (`rules-checked`). "The owner's review" is an honest thing to name. "None yet" is honest too, while it is said and not hidden.

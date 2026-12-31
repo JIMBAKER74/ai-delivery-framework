@@ -1,6 +1,18 @@
 # Prompts
 
-*Five prompts to paste. Change the bracketed parts.*
+*Six prompts to paste. Change the bracketed parts.*
+
+## Before adopting: the evaluation
+
+*For a project that already exists. Also what an agent does when it is told only "adopt the framework".*
+
+```text
+I'm considering the AI Delivery Framework for this project. Its pages are in [folder]. Don't adopt it yet, and don't copy any of its files.
+Follow its page 0-start/preparing.md. Make an evaluation folder, framework_review/, with an index from the framework's template and a questions file of its own. Change nothing outside that folder.
+Before you list anything, write the credentials page from names only, and print no remote's address, configuration file or environment file.
+Tell me what is here, what adopting would change and cost in stages (each with the product work it arrives with), where it would help and where it wouldn't, and a short list of predictions I can check later.
+Then ask me. My answer may be yes, part of it, later, or no.
+```
 
 ## The first session
 

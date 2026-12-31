@@ -43,7 +43,7 @@ An agent starts every session knowing only what's in front of it, and it fills a
 
 For one person and one agent. About an hour, most of it answering the agent's first questions.
 
-**For a new project.** A project that already exists starts with preparation instead: an evaluation that changes nothing until the owner says yes ([preparing](0-start/preparing.md)).
+**Evaluate first.** "Adopt the framework" is a request to evaluate before anything is copied ([evaluate before adopting](0-start/preparing.md)). On a new, empty project that is a few lines and your yes, and the steps below follow. On a project that already exists it is an evaluation in a folder of its own that changes nothing until you answer, and the answer may be yes, part, later or no.
 
 1. Copy the starting files into your project, or ask your agent to. Each template sits with the part that explains it, in that part's `templates/` folder. From your project's folder, with this repo cloned beside it:
 
@@ -76,6 +76,8 @@ Agent tools load instruction files by rules of their own. Those rules assume a r
 - **The project's `README.md` says where the knowledge base is.**
 - **The knowledge base names and maps everything:** the structure, the documents, the codebases, the other repositories, and who owns each ([4-knowledge-base](4-knowledge-base/README.md)).
 - **The owner's first message to a session names its team and points it there** ([prompts](2-ways-of-working/templates/PROMPTS.md)).
+- **If your tool keeps a memory of its own between sessions, treat it as a cache.** Anything a session on another machine would need is in the project's files, and the memory holds a pointer to it.
+- **If your tool loads a file of its own name and not `AGENTS.md`,** give it that file with one line in it: read `AGENTS.md`. One set of instructions, two ways in.
 
 If your tool also loads `AGENTS.md` by itself, that's a convenience. Nothing here depends on it.
 

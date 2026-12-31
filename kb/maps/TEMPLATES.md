@@ -23,7 +23,7 @@ Each holds its shape and nothing else: replace the bracketed parts. Keep each fi
 | [TEAM_NOTES.md](../../3-teams/templates/TEAM_NOTES.md) | `docs/notes/<FROM>_TO_<TO>.md` | The second team | [3-teams](../../3-teams/README.md) |
 | [CONTRACT.md](../../3-teams/templates/CONTRACT.md) | where both teams read it | Two teams build against each other | [3-teams](../../3-teams/README.md) |
 | [ROUNDS.md](../../2-ways-of-working/templates/ROUNDS.md) | `docs/` | Reports grow long, or the second team | [2-ways-of-working](../../2-ways-of-working/README.md) |
-| [PREPARATION.md](../../0-start/templates/PREPARATION.md) | the evaluation folder (`framework_review/`, say) | Before adopting on a project that already exists | [0-start: preparing](../../0-start/preparing.md) |
+| [PREPARATION.md](../../0-start/templates/PREPARATION.md) | the evaluation folder (`framework_review/`, say) | Before adopting, on a project that already exists; or looking back on one that adopted | [0-start: evaluate before adopting](../../0-start/preparing.md) |
 | [CREDENTIALS.md](../../0-start/templates/CREDENTIALS.md) | `kb/CREDENTIALS.md` | The first key or token the project meets | [0-start](../../0-start/README.md) |
 | [EVAL_CASE.md](../../9-evals/templates/EVAL_CASE.md) | `evals/cases/<name>/CASE.md` | A lesson worth testing for | [9-evals](../../9-evals/README.md) |
 | [EVAL_RESULTS.md](../../9-evals/templates/EVAL_RESULTS.md) | `evals/RESULTS.md` | The first eval case | [9-evals](../../9-evals/README.md) |

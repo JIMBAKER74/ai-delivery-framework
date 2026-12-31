@@ -42,6 +42,11 @@ got = {q["id"]: q["round"] for q in questions}
 ok = got == {"PQ-3": 1, "PQ-2": None, "PQ-1": None} and rounds == [1]
 failed += not ok
 print(("ok    " if ok else "FAIL  ") + "hyphen-ids.md" + ("" if ok else f": read {got} in rounds {rounds}"))
+# A map's path written as a pattern: found when something matches, "not yet" (None) when nothing does, never "gone".
+ok = (c.resolves(HERE, "", "*.md") is True and c.resolves(HERE, "", "logs/*/run.json") is None
+      and c.resolves(HERE, "", "notes/YYYY-MM-DD.md") is None and c.resolves(HERE, "", "no-such-file.md") is False)
+failed += not ok
+print(("ok    " if ok else "FAIL  ") + "a map path written as a pattern is not reported as gone")
 # Its concerns are the same series with C for Q: PC-4 beside PQ-3.
 ok = bool(re.match(c.c_ids() + r"\d", "PC-4")) and "PC\\-" in c.c_ids()
 failed += not ok

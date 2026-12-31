@@ -46,13 +46,15 @@ A product with separately built parts: apps, a server, a website, each in its ow
   | The product page | | yes |
   | The effort ledger | | yes, with a team column; each team writes its own rows |
 
-  Tell the check script where the hub is (`--hub`), and it counts a file kept there as found.
+  Tell the check script where the hub is (`--hub`), and it counts a file kept there as found. The ledger may be one per repository instead, where the teams are assigned and estimate apart.
+- **Who writes a repository's starting files.** The hub's team writes the first draft of each, in one sitting, so they agree with each other and say whose each decision is. It reads the repository's own rules first, and a rule or a test there outranks the template. It writes what the papers show, and marks what it did not run. The draft goes on a branch. The team takes ownership in its first round, which is a takeover round: it runs the thing, corrects the draft, and from then on the files are its own.
+- **A repository the owner directs that someone else still writes to** (a fork you pull from): the team's files go in a folder of their own that the other party doesn't have, nothing of theirs is edited, and the first message of every session names the team's instruction file, because the tool will load the other one.
 - **Talk:** contracts are the interface. A team reads the contract, not the other team's code. Notes go in the hub, one file per direction.
 - **Releases:** each product versions on its own. The contract's version, not the app's, decides what works with what.
 - **What breaks first:**
   - A rule that lives in the hub isn't loaded by a session opened in a code repository. So what must always hold is copied into each repository's own instructions, and the copies are compared at every kb update. No script for that ships here yet. One project wrote its own: it takes each product-wide ground rule from the hub's file and looks for the owner's quoted words in each repository's instructions.
   - A path that reaches from one repository into another breaks when either moves. Paths to a neighbour live in one file per repository, and everything else names the neighbour by a short name that file explains. A whole path from the top of your machine can't go on a public page at all.
-  - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads, and which branch it is on.
+  - Agent tools handle nested repositories unevenly. Before relying on a layout, open a session in each repository and confirm what it loads, and which branch it is on, when a session is first assigned to that repository. Nothing requires the sessions to open together, or at all.
   - The hub starts managing the spokes. It shouldn't: it owns what's shared and the gate, not their work.
 
 ### 4. Several people who answer, and several owners
@@ -94,6 +96,16 @@ When a project or a repository moves to a new folder:
 5. Open a session in the new place and confirm which instruction files it loads.
 6. Start what was stopped, and open one page or run one command from each.
 7. Tell every team that reads from the old place, in one note: where it was, where it is, what you checked. A conversation that was open during the move still holds the old folder: the owner attaches the new one, and that session checks its paths before its first command.
+
+### A project that leaves its parent
+
+A project that began inside another project's folder and moves out to a repository of its own:
+
+1. **List the rules that reached it only by where its folder sat:** a parent's instruction file, a parent's always-list, a tool's memory kept for the parent. Each is written into the project's own instructions before the move, or it stops holding the day the folder moves and nothing says so.
+2. **Take frozen copies of what it leaves behind and still needs:** the questions, decisions and lessons as they stood, in a folder marked as a record and never edited. The live files stay with the project it left.
+3. **Start its own number series** for questions, decisions and ledger rows. Ids it was given keep their numbers.
+4. **Tell the project it left, in one note:** what moved, what was copied, and what now points at nothing there.
+5. **Its first round builds nothing.** It is a takeover round ([3-teams](../3-teams/README.md), set it up, step 6).
 
 ### Retiring a second copy
 

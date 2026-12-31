@@ -11,6 +11,8 @@ The shape of a round. Copy this block for each new round, above the last one, an
 
 **This round:** [a few lines, new each round: what was done, what was seen, what waits on the owner, any decision made on an assumption, and what else was noticed.]
 
+**Your notes this round:** [a place for the person answering to write anything that isn't an answer to a question below: a correction, a change of direction, something seen. Left empty by the agent. Read first in the next round, and each note is taken up as a decision, a question or a change.]
+
 ### Q[n]. [The question in a line]
 
 [**For:** a name, only when the question is for someone other than the person this file's answers usually come from.]

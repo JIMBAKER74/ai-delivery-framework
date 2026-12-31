@@ -65,3 +65,9 @@ Its parts:
 
 **Being tried:** a lighter start for a small project: which of the starting files can wait until the work needs them, and a first round that asks only what the product can't go on without. The set-up case's count of guesses is the measure.
 
+## 9. Adopting it: evaluated first, and shown whole
+
+**Today:** adopting starts with an evaluation that changes nothing ([evaluate before adopting](0-start/preparing.md)). It has been used on three projects: one before adopting, two looking back. Two of them found that the published quick start, followed on the words "adopt the framework", would have broken something that mattered.
+
+**Being tried:** the first projects' predictions read back at their next gate. An eval case for it: a repository whose tests read its instruction file, and the words "adopt the framework". And worked examples: a project's state before and after adopting, with names replaced, kept apart from these pages and reviewed before any of it is shown.
+

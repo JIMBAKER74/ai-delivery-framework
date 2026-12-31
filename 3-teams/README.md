@@ -8,6 +8,8 @@ Split work between agents without losing track of who decides. A second agent se
 
 A team is **a scope, a folder, and its files**: its questions file, its part of the knowledge base, its row in the ledger. It is not a conversation. Sessions come and go; a session that takes up a team's work reads the team's files and is the team for as long as it works.
 
+**A team doesn't need a session of its own.** One session can hold several teams' work: it works in each team's folder as that team, by that folder's own rules, and keeps that team's files. The owner assigns a team to its own session when its domain is too big, the work is too much, or help is needed to deliver sooner. Until then the rule that another team's folder isn't changed applies between assigned teams only. An assigned team's first round is a takeover round (set it up, step 6).
+
 What a session knows that isn't in the team's files is lost when it ends. If a second team needs a fact, it's written into the knowledge base, not passed along in conversation.
 
 **A part of the product kept by someone else is a neighbour, not a team.** A library another person writes, a service another company runs, a repository whose owner isn't yours: nothing is added inside it, and it isn't given the starting files. The hub holds its contract, the notes to it, a row naming who decides for it, and a table of which of its files does the job of which of yours. **Whose a repository is, is asked.** The names on its commits and the address it was copied from don't say who decides for it.
@@ -23,7 +25,9 @@ Stay with one agent until one of these is true:
 | The work no longer fits in what one session can read at the start | Teams by area, and a hub that holds what they share |
 | A kind of work needs a different stance (marketing copy, a policy review, a release gate) | A team for that kind of work |
 
-Each split has a cost: more notes, more places for a decision to be missed. Don't split for speed alone.
+Each split has a cost: more notes, more places for a decision to be missed. Don't split a scope for speed alone.
+
+**Two decisions, not one.** Splitting a **scope** (its own folder, files and rules) is for the reasons in the table, and it keeps the domains apart whoever does the work. Assigning a **session** to a scope is for load, and speed is a fair reason for that one. A project can have five teams and one session.
 
 ## Set it up
 

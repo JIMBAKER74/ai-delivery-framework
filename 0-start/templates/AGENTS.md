@@ -8,7 +8,7 @@ Framework: ai-delivery-framework, version [1.1.0] ([tag or commit, if you have o
 
 1. Read `kb/KB_INDEX.md`, then `kb/FOCUS.md`. Then the map and the rules of the domain your work is in, and no other domain's. Read them again when you are unsure, or after your tool has shortened the conversation.
 2. Read the newest ten entries of `kb/LESSONS.md`.
-3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:** and whose it is. A person sometimes answers without saying so.
+3. Read the newest round of `docs/QUESTIONS.md`, with every answer under **Response:** and whose it is. A person sometimes answers without saying so. Then look at what has changed in the project's folder since the last round's commit: what a person wrote outside the questions file is an answer or a correction too. Quote it in this round's record with the file it was written in, and leave their words where they are.
 4. If the project has `kb/CREDENTIALS.md`, read it before you run a command: it says where credentials are kept, so you know what not to print.
 5. If the owner hasn't said which team you are, and this project has teams, ask before you work.
 
